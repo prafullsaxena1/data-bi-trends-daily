@@ -5,7 +5,7 @@ from pathlib import Path
 from urllib.parse import urlparse
 
 FIELDS = ["date", "rank", "title", "source", "url", "score", "points", "momentum", "topic"]
-LOG_FIELDS = ["date", "github_n", "hackernews_n", "stackoverflow_n", "failed_sources",
+LOG_FIELDS = ["date", "github_n", "hackernews_n", "devto_n", "failed_sources",
               "candidates", "dropped", "published", "partial"]
 START, END = "<!-- TOP10:START -->", "<!-- TOP10:END -->"
 
