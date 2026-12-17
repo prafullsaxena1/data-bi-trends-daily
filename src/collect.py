@@ -6,6 +6,7 @@ Every source is independent: a failure is logged and returned, never raised.
 import datetime as dt
 import json
 import os
+import re
 import time
 import urllib.error
 import urllib.parse
@@ -20,7 +21,9 @@ GITHUB_TOPICS = ["tableau", "power-bi", "dbt", "duckdb", "sql", "data-visualizat
                  "analytics-engineering", "business-intelligence"]
 HN_TERMS = ["tableau", "power bi", "dbt", "duckdb", "sql", "data visualization",
             "business intelligence", "analytics engineering", "data warehouse"]
-SO_TAGS = ["tableau-api", "powerbi", "sql", "dbt", "pandas", "excel-vba", "dax"]
+DEVTO_TAGS = ["tableau", "powerbi", "sql", "dataengineering", "analytics", "datascience", "dbt"]
+RELEVANT = re.compile(r"\b(tableau|power ?bi|dbt|duckdb|sql|postgres(ql)?|data (viz|visuali[sz]ation|warehouse|engineering|analytics|pipeline|lake)|"
+                      r"business intelligence|analytics|dashboards?|bigquery|snowflake|pandas|etl|olap|clickhouse|looker|excel)\b", re.I)
 
 
 def get_json(url, headers=None, retries=3):
@@ -98,37 +101,37 @@ def hackernews(now):
             if h["objectID"] in seen or not h.get("title"):
                 continue
             seen.add(h["objectID"])
+            m = RELEVANT.search(h["title"])
+            if not m:
+                continue  # search hit without a data/BI word in the title
             age = max((now.timestamp() - h["created_at_i"]) / 86400.0, 0.04)
             link = h.get("url") or "https://news.ycombinator.com/item?id=" + h["objectID"]
             items.append(dict(title=h["title"], url=link, source="hackernews",
                               points=(h.get("points") or 0), age_days=age,
                               momentum=(h.get("points") or 0) / age,
-                              topic=_topic_of(term + " " + h["title"])))
+                              topic=_topic_of(m.group(0))))
     return items
 
 
-def stackoverflow(now):
-    day = 86400
-    t1 = int(now.timestamp())
-    t0, tm = t1 - 7 * day, t1 - 14 * day
-    items = []
-    for tag in SO_TAGS:
-        def count(a, b):
-            url = ("https://api.stackexchange.com/2.3/questions?site=stackoverflow&tagged=%s"
-                   "&fromdate=%d&todate=%d&filter=total" % (urllib.parse.quote(tag), a, b))
-            return int(get_json(url).get("total", 0))
-        cur, prev = count(t0, t1), count(tm, t0)
-        mom = (cur - prev) / float(max(prev, 1))
-        items.append(dict(title="Stack Overflow tag: %s (%d questions in 7 days, %+d%% vs prior week)"
-                          % (tag, cur, round(mom * 100)),
-                          url="https://stackoverflow.com/questions/tagged/" + tag,
-                          source="stackoverflow", points=cur, age_days=7.0,
-                          momentum=mom, topic=_topic_of(tag.replace("api", "").replace("powerbi", "power bi"))))
+def devto(now):
+    items, seen = [], set()
+    for tag in DEVTO_TAGS:
+        url = "https://dev.to/api/articles?tag=%s&top=7&per_page=15" % urllib.parse.quote(tag)
+        for a in get_json(url):
+            if a["id"] in seen:
+                continue
+            seen.add(a["id"])
+            pub = dt.datetime.strptime(a["published_at"][:19], "%Y-%m-%dT%H:%M:%S")
+            age = max((now.replace(tzinfo=None) - pub).total_seconds() / 86400.0, 0.25)
+            pts = a.get("public_reactions_count") or 0
+            items.append(dict(title=a["title"], url=a["url"], source="devto", points=pts,
+                              age_days=age, momentum=pts / age,
+                              topic=_topic_of(tag.replace("powerbi", "power bi").replace("dataengineering", "data warehouse") + " " + a["title"])))
         time.sleep(0.5)
     return items
 
 
-SOURCES = [("github", github), ("hackernews", hackernews), ("stackoverflow", stackoverflow)]
+SOURCES = [("github", github), ("hackernews", hackernews), ("devto", devto)]
 
 
 def collect_all(now=None):
