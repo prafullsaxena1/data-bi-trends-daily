@@ -1,10 +1,10 @@
 date,rank,title,source,url,score,points,momentum,topic
-2026-12-17,1,"doorlessai/explainer-video - Recreate the visual styles of 100+ viral YouTube 3D & animation channels (Vox, Kurzgesagt,",github,https://github.com/doorlessai/explainer-video,0.8,2983,270.213,data visualization
-2026-12-17,2,ClickHouse: Add the `KDB` table engine and the `kdb` table function,hackernews,https://github.com/ClickHouse/ClickHouse/pull/140426,0.8,49,69.571,
-2026-12-17,3,The Table Found 1 Bad Row. The Graph Found 4.,devto,https://dev.to/dannwaneri/the-table-found-1-bad-row-the-graph-found-4-3epp,0.5672,25,4.095,
-2026-12-17,4,How Does AI-Written SQL Get Passed On?,devto,https://dev.to/esproc_spl/how-does-ai-written-sql-get-passed-on-18jo,0.5,6,15.323,sql
-2026-12-17,5,"contrastdata/lakeserve - Ultrafast, realtime SQL engine for Apache Iceberg. Faster than ClickHouse, DuckDB and Snow",github,https://github.com/contrastdata/lakeserve,0.4274,167,11.714,sql
-2026-12-17,6,GeeseLabs/goosedb - Analytical SQL engine in Rust with native .goose columnar format and Apache Iceberg suppor,github,https://github.com/GeeseLabs/goosedb,0.3741,83,3.967,sql
-2026-12-17,7,Kuberwastaken/leanvidhan - The Indian Constitution Lean Formalisation Project,github,https://github.com/Kuberwastaken/leanvidhan,0.3667,238,26.718,data visualization
-2026-12-17,8,"AI-Written SQL: Fast, Sure, But Would You Trust That Lump?",devto,https://dev.to/esproc_spl/ai-written-sql-fast-sure-but-would-you-trust-that-lump-5e03,0.2835,7,2.921,sql
-2026-12-17,9,Your Athena Bill Is a File Layout Problem,devto,https://dev.to/aws-builders/your-athena-bill-is-a-file-layout-problem-4il4,0.2549,10,1.684,data warehouse
+2026-12-17,1,"doorlessai/explainer-video - Recreate the visual styles of 100+ viral YouTube 3D & animation channels (Vox, Kurzgesagt,",github,https://github.com/doorlessai/explainer-video,0.8,3050,272.704,data visualization
+2026-12-17,2,ClickHouse: Add the `KDB` table engine and the `kdb` table function,hackernews,https://github.com/ClickHouse/ClickHouse/pull/140426,0.8,52,61.237,
+2026-12-17,3,The Table Found 1 Bad Row. The Graph Found 4.,devto,https://dev.to/dannwaneri/the-table-found-1-bad-row-the-graph-found-4-3epp,0.5401,25,4.0,
+2026-12-17,4,"contrastdata/lakeserve - Ultrafast, realtime SQL engine for Apache Iceberg. Faster than ClickHouse, DuckDB and Snow",github,https://github.com/contrastdata/lakeserve,0.4264,167,11.596,sql
+2026-12-17,5,Can Athena Write to an S3 Tables Table While PutRows Keeps Streaming into It? I Tested It,devto,https://dev.to/aws-builders/can-athena-write-to-an-s3-tables-table-while-putrows-keeps-streaming-into-it-i-tested-it-4fmi,0.4,6,24.0,data warehouse
+2026-12-17,6,GeeseLabs/goosedb - Analytical SQL engine in Rust with native .goose columnar format and Apache Iceberg suppor,github,https://github.com/GeeseLabs/goosedb,0.3734,83,3.939,sql
+2026-12-17,7,Kuberwastaken/leanvidhan - The Indian Constitution Lean Formalisation Project,github,https://github.com/Kuberwastaken/leanvidhan,0.3656,239,26.401,data visualization
+2026-12-17,8,How Does AI-Written SQL Get Passed On?,devto,https://dev.to/esproc_spl/how-does-ai-written-sql-get-passed-on-18jo,0.3334,6,11.185,sql
+2026-12-17,9,"AI-Written SQL: Fast, Sure, But Would You Trust That Lump?",devto,https://dev.to/esproc_spl/ai-written-sql-fast-sure-but-would-you-trust-that-lump-5e03,0.2646,7,2.755,sql
