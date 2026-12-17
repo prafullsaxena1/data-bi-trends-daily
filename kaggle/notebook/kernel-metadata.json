@@ -1,0 +1,13 @@
+{
+  "id": "prafullsdata/data-bi-trends-daily-top-10",
+  "title": "Data & BI Trends Daily - Top 10",
+  "code_file": "trends.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": "false",
+  "enable_gpu": "false",
+  "enable_internet": "false",
+  "dataset_sources": ["prafullsdata/data-bi-trends-daily"],
+  "competition_sources": [],
+  "kernel_sources": []
+}
