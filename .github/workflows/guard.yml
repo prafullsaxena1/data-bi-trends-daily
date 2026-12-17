@@ -1,0 +1,24 @@
+name: freshness-guard
+on:
+  schedule:
+    - cron: "30 9 * * *"   # 15:00 IST, after the daily run
+  workflow_dispatch: {}
+permissions:
+  contents: read
+  issues: write
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Fail loudly if the last successful daily run is older than 36 hours
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          last=$(gh api "repos/${{ github.repository }}/actions/workflows/daily.yml/runs?status=success&per_page=1" --jq '.workflow_runs[0].updated_at')
+          echo "last success: $last"
+          if [ -z "$last" ] || [ "$last" = "null" ]; then age=999999; else age=$(( $(date -u +%s) - $(date -u -d "$last" +%s) )); fi
+          if [ "$age" -gt 129600 ]; then
+            gh issue create --repo "${{ github.repository }}" --title "Daily trends run is stale ($(date -u +%F))" --body "No successful daily run in the last 36 hours. Check the Actions tab."
+            exit 1
+          fi
