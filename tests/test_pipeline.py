@@ -17,14 +17,14 @@ class ScoreTests(unittest.TestCase):
         self.items = (
             [item("gh%d" % i, "github", 10 + i * 20, 5 + i, "tableau") for i in range(6)]
             + [item("hn%d" % i, "hackernews", 15 + i * 30, 20 + i, "sql") for i in range(6)]
-            + [item("so%d" % i, "stackoverflow", 50 + i * 40, 0.1 * i, "sql") for i in range(3)]
+            + [item("so%d" % i, "devto", 50 + i * 40, 0.1 * i, "sql") for i in range(3)]
         )
 
     def test_top10_ranks_and_caps(self):
-        top, drops = score.score_items(self.items, ["github", "hackernews", "stackoverflow"])
+        top, drops = score.score_items(self.items, ["github", "hackernews", "devto"])
         self.assertEqual(len(top), 10)
         self.assertEqual([t["rank"] for t in top], list(range(1, 11)))
-        for src in ("github", "hackernews", "stackoverflow"):
+        for src in ("github", "hackernews", "devto"):
             self.assertLessEqual(sum(1 for t in top if t["source"] == src), score.MAX_PER_SOURCE)
         self.assertIsInstance(drops, list)
         scores = [t["score"] for t in top]
