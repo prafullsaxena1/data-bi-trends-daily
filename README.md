@@ -18,8 +18,8 @@ By **Prafull Saxena** · [Tableau Public](https://public.tableau.com/app/profile
 | 5 | [Can Athena Write to an S3 Tables Table While PutRows Keeps Streaming into It? I Tested It](https://dev.to/aws-builders/can-athena-write-to-an-s3-tables-table-while-putrows-keeps-streaming-into-it-i-tested-it-4fmi) | devto | 0.4 |
 | 6 | [GeeseLabs/goosedb - Analytical SQL engine in Rust with native .goose columnar format and Apache Iceberg suppor](https://github.com/GeeseLabs/goosedb) | github | 0.3734 |
 | 7 | [Kuberwastaken/leanvidhan - The Indian Constitution Lean Formalisation Project](https://github.com/Kuberwastaken/leanvidhan) | github | 0.3654 |
-| 8 | [How Does AI-Written SQL Get Passed On?](https://dev.to/esproc_spl/how-does-ai-written-sql-get-passed-on-18jo) | devto | 0.331 |
-| 9 | [AI-Written SQL: Fast, Sure, But Would You Trust That Lump?](https://dev.to/esproc_spl/ai-written-sql-fast-sure-but-would-you-trust-that-lump-5e03) | devto | 0.2645 |
+| 8 | [How Does AI-Written SQL Get Passed On?](https://dev.to/esproc_spl/how-does-ai-written-sql-get-passed-on-18jo) | devto | 0.3306 |
+| 9 | [AI-Written SQL: Fast, Sure, But Would You Trust That Lump?](https://dev.to/esproc_spl/ai-written-sql-fast-sure-but-would-you-trust-that-lump-5e03) | devto | 0.2644 |
 <!-- TOP10:END -->
 
 ## How the ranking works
