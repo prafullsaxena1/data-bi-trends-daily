@@ -17,9 +17,9 @@ By **Prafull Saxena** · [Live Tableau viz](https://public.tableau.com/app/profi
 | 4 | [contrastdata/lakeserve - Ultrafast, realtime SQL engine for Apache Iceberg. Faster than ClickHouse, DuckDB and Snow](https://github.com/contrastdata/lakeserve) | github | 0.4259 |
 | 5 | [Can Athena Write to an S3 Tables Table While PutRows Keeps Streaming into It? I Tested It](https://dev.to/aws-builders/can-athena-write-to-an-s3-tables-table-while-putrows-keeps-streaming-into-it-i-tested-it-4fmi) | devto | 0.4 |
 | 6 | [GeeseLabs/goosedb - Analytical SQL engine in Rust with native .goose columnar format and Apache Iceberg suppor](https://github.com/GeeseLabs/goosedb) | github | 0.3731 |
-| 7 | [Kuberwastaken/leanvidhan - The Indian Constitution Lean Formalisation Project](https://github.com/Kuberwastaken/leanvidhan) | github | 0.3653 |
-| 8 | [How Does AI-Written SQL Get Passed On?](https://dev.to/esproc_spl/how-does-ai-written-sql-get-passed-on-18jo) | devto | 0.321 |
-| 9 | [AI-Written SQL: Fast, Sure, But Would You Trust That Lump?](https://dev.to/esproc_spl/ai-written-sql-fast-sure-but-would-you-trust-that-lump-5e03) | devto | 0.264 |
+| 7 | [Kuberwastaken/leanvidhan - The Indian Constitution Lean Formalisation Project](https://github.com/Kuberwastaken/leanvidhan) | github | 0.3652 |
+| 8 | [How Does AI-Written SQL Get Passed On?](https://dev.to/esproc_spl/how-does-ai-written-sql-get-passed-on-18jo) | devto | 0.3203 |
+| 9 | [AI-Written SQL: Fast, Sure, But Would You Trust That Lump?](https://dev.to/esproc_spl/ai-written-sql-fast-sure-but-would-you-trust-that-lump-5e03) | devto | 0.2639 |
 <!-- TOP10:END -->
 
 ## How the ranking works
