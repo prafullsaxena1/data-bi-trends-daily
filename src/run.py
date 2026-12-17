@@ -44,7 +44,7 @@ def main(argv):
     total = publish.update_history(data / "history.csv", rows)
     publish.append_log(data / "run_log.csv", dict(
         date=date, github_n=slog["github"]["n"], hackernews_n=slog["hackernews"]["n"],
-        stackoverflow_n=slog["stackoverflow"]["n"],
+        devto_n=slog["devto"]["n"],
         failed_sources=";".join(s for s, v in slog.items() if not v["ok"]),
         candidates=len(items), dropped=len(drops), published=len(rows), partial=partial))
     publish.update_readme(ROOT / "README.md", rows, date, partial)
