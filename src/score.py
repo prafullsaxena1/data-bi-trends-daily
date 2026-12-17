@@ -2,7 +2,7 @@
 
 attention : points (stars / HN points / SO question count), log-scaled, min-max within the source
 breadth   : distinct sources that mention the same topic today / number of sources that worked
-momentum  : points per day (GitHub, HN) or week-over-week change (Stack Overflow),
+momentum  : points per day (GitHub, HN) or reactions per day (DEV),
             clipped to >=0 and min-max scaled within the source
 Minimum signal (items below are dropped and logged): GitHub >=5 stars, Hacker News >=10 points.
 Diversity cap: at most 4 items per source in the top 10.
@@ -10,7 +10,7 @@ Diversity cap: at most 4 items per source in the top 10.
 import math
 from collections import defaultdict
 
-MIN_POINTS = {"github": 5, "hackernews": 10, "stackoverflow": 1}
+MIN_POINTS = {"github": 5, "hackernews": 10, "devto": 5}
 MAX_PER_SOURCE = 4
 W_ATT, W_BRD, W_MOM = 0.4, 0.3, 0.3
 
