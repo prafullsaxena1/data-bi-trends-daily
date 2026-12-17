@@ -1,0 +1,8 @@
+{
+  "title": "Data & BI Trends Daily",
+  "id": "prafullsdata/data-bi-trends-daily",
+  "subtitle": "Daily top 10 of what is trending in data, BI and analytics",
+  "description": "Daily top 10 trending items in data, BI and analytics, built from public sources only (GitHub new repositories, Hacker News, DEV Community). latest.csv is today's top 10; history.csv keeps every day. Columns: date, rank, title, source, url, score, points, momentum, topic. Score = 0.4 attention + 0.3 breadth + 0.3 momentum; method and code: https://github.com/prafullsaxena1/data-bi-trends-daily . Updated daily by GitHub Actions. No employer or client data.",
+  "licenses": [{"name": "CC0-1.0"}],
+  "keywords": ["business", "data visualization", "tableau", "sql", "trends"]
+}
