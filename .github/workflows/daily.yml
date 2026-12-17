@@ -38,7 +38,7 @@ jobs:
       - name: Publish Kaggle dataset
         if: env.KAGGLE_API_TOKEN != ''
         run: |
-          pip install "kaggle>=1.8.0" > /dev/null
+          pip install "kaggle>=1.8.0" six python-slugify > /dev/null
           mkdir -p kaggle_ds
           cp data/latest.csv data/history.csv kaggle_ds/
           cp kaggle/dataset-metadata.json kaggle_ds/
