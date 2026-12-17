@@ -38,13 +38,21 @@ jobs:
       - name: Publish Kaggle dataset
         if: env.KAGGLE_API_TOKEN != ''
         run: |
-          pip install "kaggle>=1.8.0"
+          pip install "kaggle>=1.8.0" > /dev/null
           mkdir -p kaggle_ds
           cp data/latest.csv data/history.csv kaggle_ds/
           cp kaggle/dataset-metadata.json kaggle_ds/
-          kaggle datasets version -p kaggle_ds -m "Daily update $(date -u +%F)" || kaggle datasets create -p kaggle_ds
+          if kaggle datasets version -p kaggle_ds -m "Daily update $(date -u +%F)" > out.txt 2>&1; then cat out.txt; exit 0; fi
+          echo "version failed, trying create"; cat out.txt
+          if kaggle datasets create -p kaggle_ds > out2.txt 2>&1; then cat out2.txt; exit 0; fi
+          cat out2.txt
+          echo "::error::kaggle version: $(tail -c 300 out.txt | tr '\n' ' ') || create: $(tail -c 400 out2.txt | tr '\n' ' ')"
+          exit 1
       - name: Publish Kaggle notebook
         if: env.KAGGLE_API_TOKEN != ''
         run: |
           sleep 60
-          kaggle kernels push -p kaggle/notebook
+          if kaggle kernels push -p kaggle/notebook > out3.txt 2>&1; then cat out3.txt; exit 0; fi
+          cat out3.txt
+          echo "::error::kaggle kernel: $(tail -c 500 out3.txt | tr '\n' ' ')"
+          exit 1
