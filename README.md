@@ -2,7 +2,7 @@
 
 A public top 10 of what is trending in data, BI and analytics, rebuilt every day at 08:00 IST by GitHub Actions. Public sources only; no employer or client data.
 
-By **Prafull Saxena** · [Tableau Public](https://public.tableau.com/app/profile/prafull.saxena1791/vizzes) · [LinkedIn](https://www.linkedin.com/in/prafull-saxena)
+By **Prafull Saxena** · [Live Tableau viz](https://public.tableau.com/app/profile/prafull.saxena1791/viz/DataBITrendsDaily/Top10today) · [Kaggle dataset](https://www.kaggle.com/datasets/prafullsdata/data-bi-trends-daily) · [Kaggle notebook](https://www.kaggle.com/code/prafullsdata/data-bi-trends-daily-top-10) · [LinkedIn](https://www.linkedin.com/in/prafull-saxena)
 
 ## Today
 
