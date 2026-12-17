@@ -1,0 +1,37 @@
+name: daily-trends
+on:
+  schedule:
+    - cron: "30 2 * * *"   # 08:00 IST
+  workflow_dispatch: {}
+permissions:
+  contents: write
+concurrency:
+  group: daily-trends
+  cancel-in-progress: false
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Install Sheets client
+        run: pip install google-auth requests
+      - name: Unit tests
+        run: python -m unittest discover -s tests -v
+      - name: Collect, score, publish
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GOOGLE_SA_JSON: ${{ secrets.GOOGLE_SA_JSON }}
+          SHEET_ID: ${{ secrets.SHEET_ID }}
+        run: python -m src.run
+      - name: Commit data
+        run: |
+          git config user.name "Prafull Saxena"
+          git config user.email "prafullsaxena1@gmail.com"
+          git add data README.md
+          if git diff --cached --quiet; then echo "nothing to commit"; exit 0; fi
+          git commit -m "Daily trends $(date -u +%F)"
+          git push
