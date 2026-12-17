@@ -25,14 +25,14 @@ By **Prafull Saxena** · [Tableau Public](https://public.tableau.com/app/profile
 
 ## How the ranking works
 
-Sources (official public APIs): GitHub repository search (new repos in data/BI topics, last 30 days), Hacker News (stories from the last 24 hours), Stack Overflow (question counts per tag, 7 days vs the prior 7 days).
+Sources (official public APIs): GitHub repository search (new repos in data/BI topics, last 30 days), Hacker News (stories from the last 24 hours), DEV Community (top articles of the week in data and BI tags).
 
 `score = 0.4 x attention + 0.3 x breadth + 0.3 x momentum`, each part scaled 0 to 1:
 - attention: stars, points or question count, log-scaled within its source
 - breadth: how many sources mention the same topic today
-- momentum: growth per day (GitHub, Hacker News) or week-over-week change (Stack Overflow)
+- momentum: growth per day (GitHub, Hacker News) or reactions per day (DEV)
 
-Rules: minimum signal (GitHub 5 stars, Hacker News 10 points), duplicate URLs removed, at most 4 items per source in the top 10. Every drop is printed in the run log. "Trending" here is this score, not an official ranking.
+Rules: minimum signal (GitHub 5 stars, Hacker News 10 points, DEV 5 reactions); Hacker News hits must contain a data/BI word in the title, duplicate URLs removed, at most 4 items per source in the top 10. Every drop is printed in the run log. "Trending" here is this score, not an official ranking.
 
 ## Files
 
