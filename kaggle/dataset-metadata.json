@@ -2,7 +2,7 @@
   "title": "Data & BI Trends Daily",
   "id": "prafullsdata/data-bi-trends-daily",
   "subtitle": "Daily top 10 of what is trending in data, BI and analytics",
-  "description": "Daily top 10 trending items in data, BI and analytics, built from public sources only (GitHub new repositories, Hacker News, DEV Community). latest.csv is today's top 10; history.csv keeps every day. Columns: date, rank, title, source, url, score, points, momentum, topic. Score = 0.4 attention + 0.3 breadth + 0.3 momentum; method and code: https://github.com/prafullsaxena1/data-bi-trends-daily . Updated daily by GitHub Actions. Live Tableau chart: https://public.tableau.com/app/profile/prafull.saxena1791/viz/DataBITrendsDaily/Top10today . No employer or client data.",
+  "description": "Daily top 10 trending items in data, BI and analytics, built from public sources only (GitHub new repositories, Hacker News, DEV Community). latest.csv is today's top 10; history.csv keeps every day. Columns: date, rank, title, source, url, score, points, momentum, topic. Score = 0.4 attention + 0.3 breadth + 0.3 momentum; method and code: https://github.com/prafullsaxena1/data-bi-trends-daily . Updated daily by GitHub Actions. Live Tableau chart: https://public.tableau.com/app/profile/prafull.saxena1791/viz/DataBITrendsDaily/Top10today . No employer or client data. Provenance: public APIs only (GitHub Search, Hacker News Algolia, DEV Community); every row links to its source. Collected daily at 08:00 IST. Coverage note: the top 10 can contain fewer than 10 rows when items fail the minimum-signal or spam filters.",
   "licenses": [
     {
       "name": "CC0-1.0"
@@ -14,5 +14,114 @@
     "tableau",
     "sql",
     "trends"
-  ]
+  ],
+  "resources": [
+    {
+      "path": "latest.csv",
+      "description": "Today's top 10 data, BI and analytics items.",
+      "schema": {
+        "fields": [
+          {
+            "name": "date",
+            "description": "Run date (UTC), YYYY-MM-DD",
+            "type": "string"
+          },
+          {
+            "name": "rank",
+            "description": "Rank within that day's top 10, 1 = highest score",
+            "type": "integer"
+          },
+          {
+            "name": "title",
+            "description": "Item title; GitHub repos are shown as owner/name - description",
+            "type": "string"
+          },
+          {
+            "name": "source",
+            "description": "Where the item came from: github, hackernews or devto",
+            "type": "string"
+          },
+          {
+            "name": "url",
+            "description": "Public link to the item",
+            "type": "string"
+          },
+          {
+            "name": "score",
+            "description": "0.4 x attention + 0.3 x breadth + 0.3 x momentum, each scaled 0 to 1",
+            "type": "number"
+          },
+          {
+            "name": "points",
+            "description": "Raw signal: GitHub stars, Hacker News points or DEV reactions",
+            "type": "integer"
+          },
+          {
+            "name": "momentum",
+            "description": "Raw signal growth per day since the item appeared",
+            "type": "number"
+          },
+          {
+            "name": "topic",
+            "description": "Matched topic keyword, for example sql, tableau, dbt, duckdb",
+            "type": "string"
+          }
+        ]
+      }
+    },
+    {
+      "path": "history.csv",
+      "description": "Every day's top 10, appended daily; use it for trend analysis.",
+      "schema": {
+        "fields": [
+          {
+            "name": "date",
+            "description": "Run date (UTC), YYYY-MM-DD",
+            "type": "string"
+          },
+          {
+            "name": "rank",
+            "description": "Rank within that day's top 10, 1 = highest score",
+            "type": "integer"
+          },
+          {
+            "name": "title",
+            "description": "Item title; GitHub repos are shown as owner/name - description",
+            "type": "string"
+          },
+          {
+            "name": "source",
+            "description": "Where the item came from: github, hackernews or devto",
+            "type": "string"
+          },
+          {
+            "name": "url",
+            "description": "Public link to the item",
+            "type": "string"
+          },
+          {
+            "name": "score",
+            "description": "0.4 x attention + 0.3 x breadth + 0.3 x momentum, each scaled 0 to 1",
+            "type": "number"
+          },
+          {
+            "name": "points",
+            "description": "Raw signal: GitHub stars, Hacker News points or DEV reactions",
+            "type": "integer"
+          },
+          {
+            "name": "momentum",
+            "description": "Raw signal growth per day since the item appeared",
+            "type": "number"
+          },
+          {
+            "name": "topic",
+            "description": "Matched topic keyword, for example sql, tableau, dbt, duckdb",
+            "type": "string"
+          }
+        ]
+      }
+    }
+  ],
+  "expectedUpdateFrequency": "daily"
 }
