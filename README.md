@@ -7,7 +7,20 @@ By **Prafull Saxena** · [Tableau Public](https://public.tableau.com/app/profile
 ## Today
 
 <!-- TOP10:START -->
-Run `python -m src.run` to fill this table.
+**Top 10 on 2026-12-17**
+
+| # | Trend | Source | Score |
+|---|---|---|---|
+| 1 | [AI undermines decades of research on effective problem solving](https://www.fast.ai/posts/2026-12-09-problem-finding/) | hackernews | 1.0 |
+| 2 | [Redis confirms breach: 8.4 MB of backups from 26 customer databases taken](https://redis.io/blog/security-incident-redis-development-systems-122026/) | hackernews | 0.8084 |
+| 3 | [doorlessai/explainer-video - Recreate the visual styles of 100+ viral YouTube 3D & animation channels (Vox, Kurzgesagt,](https://github.com/doorlessai/explainer-video) | github | 0.8 |
+| 4 | [Show HN: I'm 80 and built a wisdom playground with AI](https://wisdomtable.ai/) | hackernews | 0.7411 |
+| 5 | [Stack Overflow tag: sql (3 questions in 7 days, +0% vs prior week)](https://stackoverflow.com/questions/tagged/sql) | stackoverflow | 0.7 |
+| 6 | [What's using all my System Data on iOS?](https://sebastian.io/blog/tracking-ios-storage-system-data) | hackernews | 0.6444 |
+| 7 | [contrastdata/lakeserve - Ultrafast, realtime SQL engine for Apache Iceberg. Faster than ClickHouse, DuckDB and Snow](https://github.com/contrastdata/lakeserve) | github | 0.5274 |
+| 8 | [GeeseLabs/goosedb - Analytical SQL engine in Rust with native .goose columnar format and Apache Iceberg suppor](https://github.com/GeeseLabs/goosedb) | github | 0.4741 |
+| 9 | [stackblitz/query-new - query: open source analytics agent](https://github.com/stackblitz/query-new) | github | 0.4428 |
+| 10 | [Stack Overflow tag: pandas (1 questions in 7 days, -50% vs prior week)](https://stackoverflow.com/questions/tagged/pandas) | stackoverflow | 0.1 |
 <!-- TOP10:END -->
 
 ## How the ranking works
