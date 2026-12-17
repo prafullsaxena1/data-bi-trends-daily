@@ -1,11 +1,10 @@
 date,rank,title,source,url,score,points,momentum,topic
-2026-12-17,1,AI undermines decades of research on effective problem solving,hackernews,https://www.fast.ai/posts/2026-12-09-problem-finding/,1.0,530,645.074,sql
-2026-12-17,2,Redis confirms breach: 8.4 MB of backups from 26 customer databases taken,hackernews,https://redis.io/blog/security-incident-redis-development-systems-122026/,0.8084,380,525.84,dbt
-2026-12-17,3,"doorlessai/explainer-video - Recreate the visual styles of 100+ viral YouTube 3D & animation channels (Vox, Kurzgesagt,",github,https://github.com/doorlessai/explainer-video,0.8,2978,270.141,data visualization
-2026-12-17,4,Show HN: I'm 80 and built a wisdom playground with AI,hackernews,https://wisdomtable.ai/,0.7411,338,620.827,tableau
-2026-12-17,5,"Stack Overflow tag: sql (3 questions in 7 days, +0% vs prior week)",stackoverflow,https://stackoverflow.com/questions/tagged/sql,0.7,3,0.0,sql
-2026-12-17,6,What's using all my System Data on iOS?,hackernews,https://sebastian.io/blog/tracking-ios-storage-system-data,0.6444,238,284.123,dbt
-2026-12-17,7,"contrastdata/lakeserve - Ultrafast, realtime SQL engine for Apache Iceberg. Faster than ClickHouse, DuckDB and Snow",github,https://github.com/contrastdata/lakeserve,0.5274,167,11.727,sql
-2026-12-17,8,GeeseLabs/goosedb - Analytical SQL engine in Rust with native .goose columnar format and Apache Iceberg suppor,github,https://github.com/GeeseLabs/goosedb,0.4741,83,3.97,sql
-2026-12-17,9,stackblitz/query-new - query: open source analytics agent,github,https://github.com/stackblitz/query-new,0.4428,47,8.252,sql
-2026-12-17,10,"Stack Overflow tag: pandas (1 questions in 7 days, -50% vs prior week)",stackoverflow,https://stackoverflow.com/questions/tagged/pandas,0.1,1,-0.5,pandas
+2026-12-17,1,"doorlessai/explainer-video - Recreate the visual styles of 100+ viral YouTube 3D & animation channels (Vox, Kurzgesagt,",github,https://github.com/doorlessai/explainer-video,0.8,2982,270.166,data visualization
+2026-12-17,2,ClickHouse: Add the `KDB` table engine and the `kdb` table function,hackernews,https://github.com/ClickHouse/ClickHouse/pull/140426,0.8,49,69.747,
+2026-12-17,3,The Table Found 1 Bad Row. The Graph Found 4.,devto,https://dev.to/dannwaneri/the-table-found-1-bad-row-the-graph-found-4-3epp,0.5669,25,4.096,
+2026-12-17,4,How Does AI-Written SQL Get Passed On?,devto,https://dev.to/esproc_spl/how-does-ai-written-sql-get-passed-on-18jo,0.5,6,15.393,sql
+2026-12-17,5,"contrastdata/lakeserve - Ultrafast, realtime SQL engine for Apache Iceberg. Faster than ClickHouse, DuckDB and Snow",github,https://github.com/contrastdata/lakeserve,0.4274,167,11.715,sql
+2026-12-17,6,GeeseLabs/goosedb - Analytical SQL engine in Rust with native .goose columnar format and Apache Iceberg suppor,github,https://github.com/GeeseLabs/goosedb,0.3741,83,3.967,sql
+2026-12-17,7,Kuberwastaken/leanvidhan - The Indian Constitution Lean Formalisation Project,github,https://github.com/Kuberwastaken/leanvidhan,0.3668,238,26.723,data visualization
+2026-12-17,8,"AI-Written SQL: Fast, Sure, But Would You Trust That Lump?",devto,https://dev.to/esproc_spl/ai-written-sql-fast-sure-but-would-you-trust-that-lump-5e03,0.2833,7,2.923,sql
+2026-12-17,9,Your Athena Bill Is a File Layout Problem,devto,https://dev.to/aws-builders/your-athena-bill-is-a-file-layout-problem-4il4,0.2549,10,1.685,data warehouse
