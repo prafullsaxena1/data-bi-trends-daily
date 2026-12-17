@@ -13,12 +13,12 @@ By **Prafull Saxena** · [Tableau Public](https://public.tableau.com/app/profile
 |---|---|---|---|
 | 1 | [doorlessai/explainer-video - Recreate the visual styles of 100+ viral YouTube 3D & animation channels (Vox, Kurzgesagt,](https://github.com/doorlessai/explainer-video) | github | 0.8 |
 | 2 | [ClickHouse: Add the `KDB` table engine and the `kdb` table function](https://github.com/ClickHouse/ClickHouse/pull/140426) | hackernews | 0.8 |
-| 3 | [The Table Found 1 Bad Row. The Graph Found 4.](https://dev.to/dannwaneri/the-table-found-1-bad-row-the-graph-found-4-3epp) | devto | 0.5669 |
+| 3 | [The Table Found 1 Bad Row. The Graph Found 4.](https://dev.to/dannwaneri/the-table-found-1-bad-row-the-graph-found-4-3epp) | devto | 0.5672 |
 | 4 | [How Does AI-Written SQL Get Passed On?](https://dev.to/esproc_spl/how-does-ai-written-sql-get-passed-on-18jo) | devto | 0.5 |
 | 5 | [contrastdata/lakeserve - Ultrafast, realtime SQL engine for Apache Iceberg. Faster than ClickHouse, DuckDB and Snow](https://github.com/contrastdata/lakeserve) | github | 0.4274 |
 | 6 | [GeeseLabs/goosedb - Analytical SQL engine in Rust with native .goose columnar format and Apache Iceberg suppor](https://github.com/GeeseLabs/goosedb) | github | 0.3741 |
-| 7 | [Kuberwastaken/leanvidhan - The Indian Constitution Lean Formalisation Project](https://github.com/Kuberwastaken/leanvidhan) | github | 0.3668 |
-| 8 | [AI-Written SQL: Fast, Sure, But Would You Trust That Lump?](https://dev.to/esproc_spl/ai-written-sql-fast-sure-but-would-you-trust-that-lump-5e03) | devto | 0.2833 |
+| 7 | [Kuberwastaken/leanvidhan - The Indian Constitution Lean Formalisation Project](https://github.com/Kuberwastaken/leanvidhan) | github | 0.3667 |
+| 8 | [AI-Written SQL: Fast, Sure, But Would You Trust That Lump?](https://dev.to/esproc_spl/ai-written-sql-fast-sure-but-would-you-trust-that-lump-5e03) | devto | 0.2835 |
 | 9 | [Your Athena Bill Is a File Layout Problem](https://dev.to/aws-builders/your-athena-bill-is-a-file-layout-problem-4il4) | devto | 0.2549 |
 <!-- TOP10:END -->
 
