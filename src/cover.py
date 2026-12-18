@@ -31,7 +31,7 @@ def render(rows, out):
     top = 200
     left, maxw = 190, 960
     for i, r in enumerate(rows):
-        y = top + i * 40
+        y = top + i * 37
         d.text((64, y + 4), "#%s" % r["rank"], font=font(22), fill=(31, 41, 51))
         bw = max(float(r["score"]), 0) * maxw
         d.rounded_rectangle((left, y, left + bw, y + 30), radius=4, fill=COLORS.get(r["source"], (90, 90, 90)))
