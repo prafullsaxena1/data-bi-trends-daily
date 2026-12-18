@@ -9,9 +9,9 @@
       "title": "One PostgreSQL Table. From 100 to 1 Billion Requests per Second.",
       "source": "devto",
       "url": "https://dev.to/adamthedeveloper/one-postgresql-table-from-100-to-1-billion-requests-per-second-57cl",
-      "score": 0.8406,
+      "score": 0.8413,
       "points": 23,
-      "momentum": 7.857,
+      "momentum": 7.842,
       "topic": "sql"
     },
     {
@@ -22,7 +22,7 @@
       "url": "https://github.com/abdiraimov-otabek/dashboard-design-skill",
       "score": 0.8,
       "points": 1520,
-      "momentum": 25.668,
+      "momentum": 25.666,
       "topic": "data visualization"
     },
     {
@@ -33,7 +33,7 @@
       "url": "https://github.com/ClickHouse/ClickHouse/pull/140426",
       "score": 0.7595,
       "points": 55,
-      "momentum": 33.022,
+      "momentum": 32.911,
       "topic": ""
     },
     {
@@ -44,7 +44,7 @@
       "url": "https://github.com/contrastdata/lakeserve",
       "score": 0.6695,
       "points": 168,
-      "momentum": 11.04,
+      "momentum": 11.036,
       "topic": "sql"
     },
     {
@@ -53,9 +53,9 @@
       "title": "stackblitz/query-new - query: open source analytics agent",
       "source": "github",
       "url": "https://github.com/stackblitz/query-new",
-      "score": 0.6222,
+      "score": 0.6221,
       "points": 78,
-      "momentum": 11.69,
+      "momentum": 11.68,
       "topic": "sql"
     },
     {
@@ -66,7 +66,7 @@
       "url": "https://dev.to/aws-builders/can-athena-write-to-an-s3-tables-table-while-putrows-keeps-streaming-into-it-i-tested-it-4fmi",
       "score": 0.6109,
       "points": 12,
-      "momentum": 13.502,
+      "momentum": 13.417,
       "topic": "data warehouse"
     },
     {
@@ -75,9 +75,9 @@
       "title": "The Table Found 1 Bad Row. The Graph Found 4.",
       "source": "devto",
       "url": "https://dev.to/dannwaneri/the-table-found-1-bad-row-the-graph-found-4-3epp",
-      "score": 0.5571,
+      "score": 0.5575,
       "points": 25,
-      "momentum": 3.538,
+      "momentum": 3.535,
       "topic": ""
     },
     {
@@ -88,7 +88,7 @@
       "url": "https://github.com/GeeseLabs/goosedb",
       "score": 0.5394,
       "points": 87,
-      "momentum": 3.975,
+      "momentum": 3.974,
       "topic": "sql"
     },
     {
@@ -99,7 +99,7 @@
       "url": "https://github.com/duskly-jpg/data-agent",
       "score": 0.5357,
       "points": 101,
-      "momentum": 2.748,
+      "momentum": 2.747,
       "topic": "sql"
     },
     {
@@ -108,9 +108,9 @@
       "title": "Kyber – An OSS in-database reactivity engine for live queries in Postgres",
       "source": "hackernews",
       "url": "https://kybersql.com/whitepaper",
-      "score": 0.5236,
+      "score": 0.5286,
       "points": 65,
-      "momentum": 23.336,
+      "momentum": 23.289,
       "topic": ""
     }
   ]
