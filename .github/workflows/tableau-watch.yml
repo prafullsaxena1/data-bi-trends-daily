@@ -1,0 +1,42 @@
+name: tableau-watch
+on:
+  schedule:
+    - cron: "30 4 * * *"   # 10:00 IST, after Tableau's daily refresh window
+  workflow_dispatch: {}
+permissions:
+  contents: write
+  issues: write
+concurrency:
+  group: tableau-watch
+  cancel-in-progress: false
+jobs:
+  watch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Check when each Tableau viz was last published
+        id: check
+        run: |
+          set +e
+          python -m src.tableau_watch data/tableau_status.json
+          echo "code=$?" >> "$GITHUB_OUTPUT"
+      - name: Open an issue if a viz is stale
+        if: steps.check.outputs.code == '1'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          gh issue create --title "Tableau viz is stale $(date -u +%F)" \
+            --body "A Tableau Public viz was not refreshed for more than 2 days. See data/tableau_status.json. Fix: republish from Tableau Public Desktop with the Google Sheets connector."
+      - name: Commit status
+        run: |
+          git config user.name "Prafull Saxena"
+          git config user.email "prafullsaxena1@gmail.com"
+          git add data/tableau_status.json
+          if git diff --cached --quiet; then echo "nothing to commit"; exit 0; fi
+          git commit -m "Tableau status $(date -u +%F)"
+          git pull --rebase -q || true
+          git push
