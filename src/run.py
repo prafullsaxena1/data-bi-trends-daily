@@ -9,7 +9,7 @@ from pathlib import Path
 
 import os
 
-from src import collect, metrics, publish, score, sheets, site
+from src import collect, metrics, publish, score, sheets, site, skills
 
 ROOT = Path(__file__).resolve().parent.parent
 
@@ -51,6 +51,12 @@ def main(argv):
         candidates=len(items), dropped=len(drops), published=len(rows), partial=partial))
     publish.update_readme(ROOT / "README.md", rows, date, partial)
     print("wrote latest.csv (%d rows), history.csv (%d rows)" % (len(rows), total))
+    try:
+        srows = skills.collect(date)
+        n = skills.write(ROOT, srows)
+        print("skills: %d skills from '%s' (%d history rows)" % (len(srows), srows[0]["thread"], n))
+    except Exception as e:  # source is optional: log loudly, keep the daily run going
+        print("WARN skills snapshot failed: %s" % str(e)[:200])
     site.build(ROOT, rows, date, partial)
     print("built docs/ (index.html, latest.json, feed.xml)")
     m = metrics.collect(date, os.environ.get("GITHUB_TOKEN", ""))
