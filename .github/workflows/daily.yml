@@ -64,3 +64,20 @@ jobs:
           cat out3.txt
           echo "::error::kaggle kernel: $(tail -c 500 out3.txt | tr '\n' ' ')"
           exit 1
+      - name: Capture Kaggle remote metadata (diagnostic)
+        if: env.KAGGLE_API_TOKEN != ''
+        continue-on-error: true
+        run: |
+          mkdir -p kaggle_remote
+          kaggle datasets metadata -p kaggle_remote prafullsdata/data-bi-trends-daily > kaggle_remote/out.txt 2>&1 || true
+          tail -3 kaggle_remote/out.txt
+          if [ -f kaggle_remote/dataset-metadata.json ]; then cp kaggle_remote/dataset-metadata.json data/kaggle_remote_metadata.json; fi
+      - name: Commit status files
+        run: |
+          git config user.name "Prafull Saxena"
+          git config user.email "prafullsaxena1@gmail.com"
+          git add data docs
+          if git diff --cached --quiet; then echo "nothing to commit"; exit 0; fi
+          git commit -m "Status files $(date -u +%F)"
+          git pull --rebase -q || true
+          git push
