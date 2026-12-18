@@ -65,7 +65,8 @@ def main(argv):
     metrics.append(data / "metrics.csv", m)
     print("metrics:", {k: v for k, v in m.items() if v != ""})
     try:
-        msg = sheets.push(data / "latest.csv", data / "history.csv")
+        extra = {"skills_latest": str(data / "skills_latest.csv"), "skills_history": str(data / "skills_history.csv")}
+        msg = sheets.push(data / "latest.csv", data / "history.csv", extra)
         print(msg)
     except sheets.NotConfigured as e:
         print("sheets: skipped (%s)" % e)
