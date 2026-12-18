@@ -38,16 +38,23 @@ jobs:
       - name: Publish Kaggle dataset
         if: env.KAGGLE_API_TOKEN != ''
         run: |
-          pip install "kaggle>=1.8.0" six python-slugify > /dev/null
+          pip install "kaggle>=1.8.0" six python-slugify pillow > /dev/null
+          python -m src.cover data/latest.csv kaggle/dataset-cover-image.png
           mkdir -p kaggle_ds
           cp data/latest.csv data/history.csv kaggle_ds/
-          cp kaggle/dataset-metadata.json kaggle_ds/
+          cp kaggle/dataset-metadata.json kaggle/dataset-cover-image.png kaggle_ds/
           if kaggle datasets version -p kaggle_ds -m "Daily update $(date -u +%F)" > out.txt 2>&1; then cat out.txt; exit 0; fi
           echo "version failed, trying create"; cat out.txt
           if kaggle datasets create --public -p kaggle_ds > out2.txt 2>&1; then cat out2.txt; exit 0; fi
           cat out2.txt
           echo "::error::kaggle version: $(tail -c 300 out.txt | tr '\n' ' ') || create: $(tail -c 400 out2.txt | tr '\n' ' ')"
           exit 1
+      - name: Update Kaggle metadata (cover, frequency, sources)
+        if: env.KAGGLE_API_TOKEN != ''
+        continue-on-error: true
+        run: |
+          sleep 20
+          kaggle datasets metadata --update -p kaggle_ds prafullsdata/data-bi-trends-daily 2>&1 | tail -5
       - name: Publish Kaggle notebook
         if: env.KAGGLE_API_TOKEN != ''
         continue-on-error: true
