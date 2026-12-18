@@ -33,7 +33,7 @@ class SkillsTest(unittest.TestCase):
     def test_write_replaces_same_day(self):
         rows = skills.count(skills.posts_from_item(THREAD))
         for r in rows:
-            r.update(date="2026-12-18", thread="Ask HN: Who is hiring? (December 2026)")
+            r.update(date="2026-12-18", source="hackernews", thread="Ask HN: Who is hiring? (December 2026)")
         with tempfile.TemporaryDirectory() as d:
             skills.write(d, rows)
             self.assertEqual(skills.write(d, rows), len(rows))
@@ -48,8 +48,44 @@ class SiteSkillsTest(unittest.TestCase):
         from src import site
         rows = skills.count(skills.posts_from_item(THREAD))
         for r in rows:
-            r.update(date="2026-12-18", thread="Ask HN: Who is hiring? (December 2026)")
+            r.update(date="2026-12-18", source="hackernews", thread="Ask HN: Who is hiring? (December 2026)")
         page = site.index_html([dict(rank=1, title="t", source="github", url="https://e.com", score=0.5)], "2026-12-18", False, rows)
         self.assertIn("Skills demand", page)
         self.assertIn("aria-label=\"Share of data-role", page)
         self.assertNotIn("Skills demand", site.index_html([dict(rank=1, title="t", source="github", url="https://e.com", score=0.5)], "2026-12-18", False))
+
+
+class TwoSourceTest(unittest.TestCase):
+    def test_write_keeps_other_source_and_fills_legacy_source(self):
+        import csv
+        rows_hn = skills.count(skills.posts_from_item(THREAD))
+        for r in rows_hn:
+            r.update(date="2026-12-18", source="hackernews", thread="t")
+        rows_ar = [dict(r, source="arbeitnow", thread="a") for r in rows_hn]
+        with tempfile.TemporaryDirectory() as d:
+            os.makedirs(os.path.join(d, "data"))
+            with open(os.path.join(d, "data", "skills_history.csv"), "w", newline="") as f:  # legacy file: no source column
+                w = csv.writer(f)
+                w.writerow([k for k in skills.FIELDS if k != "source"])
+                w.writerow(["2026-12-17", "old", "SQL", 1, 2, 50.0, 1, 1, 100.0])
+            skills.write(d, rows_hn)
+            n = skills.write(d, rows_ar)
+            with open(os.path.join(d, "data", "skills_history.csv"), newline="") as f:
+                got = list(csv.DictReader(f))
+            self.assertEqual(n, 1 + 2 * len(rows_hn))
+            self.assertEqual({r["source"] for r in got}, {"hackernews", "arbeitnow"})
+            self.assertEqual(got[0]["source"], "hackernews")
+
+    def test_arbeitnow_posts_dedupe_and_clean(self):
+        calls = []
+        def fake(url):
+            calls.append(url)
+            return {"data": [{"slug": "a", "title": "Data Analyst", "description": "<p>SQL &amp; Tableau</p>"},
+                             {"slug": "a", "title": "dup", "description": "x"}]} if url.endswith("page=1") else {"data": []}
+        orig, skills._get, skills.time.sleep = skills._get, fake, (lambda s: None)
+        try:
+            posts = skills.arbeitnow_posts(pages=3)
+        finally:
+            skills._get = orig
+        self.assertEqual(posts, ["Data Analyst SQL & Tableau"])
+        self.assertEqual(len(calls), 2)
