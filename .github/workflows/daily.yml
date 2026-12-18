@@ -54,7 +54,10 @@ jobs:
         continue-on-error: true
         run: |
           sleep 20
-          kaggle datasets metadata --update -p kaggle_ds prafullsdata/data-bi-trends-daily 2>&1 | tail -5
+          kaggle --version > data/kaggle_update_out.txt 2>&1 || true
+          ls kaggle_ds >> data/kaggle_update_out.txt
+          kaggle datasets metadata --update -p kaggle_ds prafullsdata/data-bi-trends-daily >> data/kaggle_update_out.txt 2>&1 || echo "exit $?" >> data/kaggle_update_out.txt
+          tail -8 data/kaggle_update_out.txt
       - name: Publish Kaggle notebook
         if: env.KAGGLE_API_TOKEN != ''
         continue-on-error: true
