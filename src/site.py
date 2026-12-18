@@ -1,5 +1,6 @@
 """Build the public site (docs/): index.html with an inline SVG chart + JSON-LD Dataset,
 latest.json and feed.xml (RSS). Standard library only; no external fonts, scripts or CDN."""
+import csv
 import html
 import json
 from datetime import datetime, timezone
@@ -43,7 +44,41 @@ def chart_svg(rows):
     return "".join(parts)
 
 
-def index_html(rows, date, partial):
+def skills_svg(skills):
+    """Bar chart of the data-role share per skill (top 12). Empty string when no snapshot."""
+    top = sorted(skills, key=lambda r: -float(r["data_role_share_pct"]))[:12]
+    if not top:
+        return ""
+    w, left, right, row_h = 960, 200, 80, 30
+    h = 12 + row_h * len(top)
+    mx = max(float(r["data_role_share_pct"]) for r in top) or 1.0
+    inner = w - left - right
+    parts = ['<svg role="img" aria-label="Share of data-role job posts mentioning each skill" viewBox="0 0 %d %d" '
+             'width="100%%" xmlns="http://www.w3.org/2000/svg">' % (w, h)]
+    for i, r in enumerate(top):
+        y = 6 + i * row_h
+        v = float(r["data_role_share_pct"])
+        parts.append('<text x="%d" y="%d" font-size="14" text-anchor="end" fill="#1f2933">%s</text>'
+                     % (left - 10, y + 17, html.escape(r["skill"])))
+        parts.append('<rect x="%d" y="%d" width="%.1f" height="20" rx="3" fill="#0072B2"/>' % (left, y + 2, v / mx * inner))
+        parts.append('<text x="%.1f" y="%d" font-size="13" fill="#1f2933">%g%%</text>'
+                     % (left + v / mx * inner + 6, y + 17, v))
+    parts.append("</svg>")
+    return "".join(parts)
+
+
+def skills_block(skills):
+    if not skills:
+        return ""
+    r0 = skills[0]
+    return ("<h2>Skills demand: what data and BI job posts ask for</h2>%s"
+            '<p class="meta">Share of %s data/BI/analytics-role posts that mention each skill, from the %s thread '
+            "(keyword matching, approximate). Dataset: <a href=\"%s\">Kaggle</a>.</p>"
+            % (skills_svg(skills), html.escape(str(r0["data_role_posts"])), html.escape(r0["thread"]),
+               "https://www.kaggle.com/datasets/prafullsdata/data-bi-skills-demand"))
+
+
+def index_html(rows, date, partial, skills=None):
     items = "".join(
         '<li><a href="%s" rel="noopener">%s</a> <span class="src" style="color:%s">%s</span> '
         '<span class="sc">score %s</span></li>'
@@ -77,11 +112,11 @@ a{color:#0b5cad}nav a{margin-right:16px}footer{margin-top:40px;color:#52606d;fon
 <main><h2>Score by trend</h2>%(chart)s
 <p class="meta">Colours: <span style="color:#0072B2">GitHub</span>, <span style="color:#D55E00">Hacker News</span>, <span style="color:#009E73">DEV Community</span>.</p>
 <h2>Today&rsquo;s list</h2><ol>%(items)s</ol>
-<h2>How the score works</h2><p>score = 0.4 &times; attention + 0.3 &times; breadth + 0.3 &times; momentum, each scaled 0 to 1. Attention is stars, points or reactions (log-scaled within its source). Breadth is how many sources mention the same topic. Momentum is growth per day. &ldquo;Trending&rdquo; here is this score, not an official ranking. Public sources only; no employer or client data.</p></main>
+%(skills)s<h2>How the score works</h2><p>score = 0.4 &times; attention + 0.3 &times; breadth + 0.3 &times; momentum, each scaled 0 to 1. Attention is stars, points or reactions (log-scaled within its source). Breadth is how many sources mention the same topic. Momentum is growth per day. &ldquo;Trending&rdquo; here is this score, not an official ranking. Public sources only; no employer or client data.</p></main>
 <footer>By <a href="%(li)s">Prafull Saxena</a>, Data Visualization &amp; MIS Analyst. Data licence: CC0.</footer></body></html>
 """ % dict(title=html.escape(TITLE), desc=html.escape(DESC, quote=True), site=SITE_URL, ld=ld_json, n=len(rows),
            date=date, note=html.escape(note), repo=REPO_URL, kaggle=KAGGLE_URL, tableau=TABLEAU_URL,
-           chart=chart_svg(rows), items=items, li=LINKEDIN_URL)
+           chart=chart_svg(rows), items=items, li=LINKEDIN_URL, skills=skills_block(skills))
 
 
 def latest_json(rows, date, partial):
@@ -127,7 +162,12 @@ def post_text(rows, date):
 def build(root, rows, date, partial):
     out = Path(root) / "docs"
     out.mkdir(exist_ok=True)
-    (out / "index.html").write_text(index_html(rows, date, partial), encoding="utf-8")
+    skills = []
+    sp = Path(root) / "data" / "skills_latest.csv"
+    if sp.exists():
+        with open(sp, newline="", encoding="utf-8") as f:
+            skills = list(csv.DictReader(f))
+    (out / "index.html").write_text(index_html(rows, date, partial, skills), encoding="utf-8")
     (out / "latest.json").write_text(latest_json(rows, date, partial), encoding="utf-8")
     (out / "feed.xml").write_text(feed_xml(rows, date), encoding="utf-8")
     (out / "sitemap.xml").write_text(sitemap_xml(date), encoding="utf-8")
