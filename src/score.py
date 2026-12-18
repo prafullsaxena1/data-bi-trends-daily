@@ -5,13 +5,13 @@ breadth   : distinct sources that mention the same topic today / number of sourc
 momentum  : points per day (GitHub, HN) or reactions per day (DEV),
             clipped to >=0 and min-max scaled within the source
 Minimum signal (items below are dropped and logged): GitHub >=5 stars, Hacker News >=10 points.
-Diversity cap: at most 4 items per source in the top 10.
+Diversity cap: at most 5 items (backfilled past the cap if fewer than 10 remain) per source in the top 10.
 """
 import math
 from collections import defaultdict
 
 MIN_POINTS = {"github": 5, "hackernews": 10, "devto": 5}
-MAX_PER_SOURCE = 4
+MAX_PER_SOURCE = 5
 W_ATT, W_BRD, W_MOM = 0.4, 0.3, 0.3
 
 
@@ -59,15 +59,21 @@ def score_items(items, working_sources):
         brd = len(topic_sources.get(it["topic"], {it["source"]})) / float(n_src)
         it["score"] = round(W_ATT * it["_att"] + W_BRD * min(brd, 1.0) + W_MOM * it["_mom"], 4)
     kept.sort(key=lambda x: (-x["score"], -x["points"], x["title"]))
-    top, count = [], defaultdict(int)
+    top, count, over = [], defaultdict(int), []
     for it in kept:
         if len(top) == 10:
             break
         if count[it["source"]] >= MAX_PER_SOURCE:
-            drops.append(("source cap (max %d in top 10)" % MAX_PER_SOURCE, it["title"]))
+            over.append(it)
             continue
         count[it["source"]] += 1
         top.append(it)
+    for it in over:  # backfill so the list reaches 10 when candidates exist
+        if len(top) == 10:
+            drops.append(("source cap (max %d in top 10)" % MAX_PER_SOURCE, it["title"]))
+            continue
+        top.append(it)
+    top.sort(key=lambda x: (-x["score"], -x["points"], x["title"]))
     for rank, it in enumerate(top, 1):
         it["rank"] = rank
     return top, drops
