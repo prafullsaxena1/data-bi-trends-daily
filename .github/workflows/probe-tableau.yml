@@ -1,0 +1,32 @@
+name: probe-tableau
+on:
+  workflow_dispatch: {}
+permissions:
+  contents: write
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Probe candidate endpoints
+        run: |
+          W=DataBITrendsDaily; P=prafull.saxena1791
+          : > probe.txt
+          for u in \
+            "https://public.tableau.com/profile/api/single_workbook/$W" \
+            "https://public.tableau.com/public/apis/workbooks/$W" \
+            "https://public.tableau.com/profile/api/$P/workbook/$W" \
+            "https://public.tableau.com/profile/api/workbook/$W" \
+            "https://public.tableau.com/public/apis/oembed?url=https%3A%2F%2Fpublic.tableau.com%2Fviews%2F$W%2FTop10today" \
+            "https://public.tableau.com/app/profile/$P/viz/$W/Top10today" ; do
+            echo "== $u" >> probe.txt
+            curl -s -m 25 -A "Mozilla/5.0" -w "\nHTTP %{http_code}\n" "$u" | head -c 1500 >> probe.txt
+            echo >> probe.txt
+          done
+          mkdir -p data && cp probe.txt data/probe_tableau.txt
+          git config user.name "Prafull Saxena"
+          git config user.email "prafullsaxena1@gmail.com"
+          git add data/probe_tableau.txt
+          git commit -q -m "probe" && git pull --rebase -q || true
+          git push -q
