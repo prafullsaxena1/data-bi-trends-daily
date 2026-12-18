@@ -11,16 +11,16 @@ By **Prafull Saxena** · [Live site](https://prafullsaxena1.github.io/data-bi-tr
 
 | # | Trend | Source | Score |
 |---|---|---|---|
-| 1 | [One PostgreSQL Table. From 100 to 1 Billion Requests per Second.](https://dev.to/adamthedeveloper/one-postgresql-table-from-100-to-1-billion-requests-per-second-57cl) | devto | 0.8443 |
+| 1 | [One PostgreSQL Table. From 100 to 1 Billion Requests per Second.](https://dev.to/adamthedeveloper/one-postgresql-table-from-100-to-1-billion-requests-per-second-57cl) | devto | 0.8463 |
 | 2 | [abdiraimov-otabek/dashboard-design-skill - A Claude Code skill for clean, honest dashboard UI: KPI tiles, charts, date pickers, ranke](https://github.com/abdiraimov-otabek/dashboard-design-skill) | github | 0.8 |
 | 3 | [ClickHouse: Add the `KDB` table engine and the `kdb` table function](https://github.com/ClickHouse/ClickHouse/pull/140426) | hackernews | 0.7614 |
-| 4 | [contrastdata/lakeserve - Ultrafast, realtime SQL engine for Apache Iceberg. Faster than ClickHouse, DuckDB and Snow](https://github.com/contrastdata/lakeserve) | github | 0.6707 |
-| 5 | [stackblitz/query-new - query: open source analytics agent](https://github.com/stackblitz/query-new) | github | 0.6243 |
+| 4 | [contrastdata/lakeserve - Ultrafast, realtime SQL engine for Apache Iceberg. Faster than ClickHouse, DuckDB and Snow](https://github.com/contrastdata/lakeserve) | github | 0.6706 |
+| 5 | [stackblitz/query-new - query: open source analytics agent](https://github.com/stackblitz/query-new) | github | 0.6241 |
 | 6 | [Can Athena Write to an S3 Tables Table While PutRows Keeps Streaming into It? I Tested It](https://dev.to/aws-builders/can-athena-write-to-an-s3-tables-table-while-putrows-keeps-streaming-into-it-i-tested-it-4fmi) | devto | 0.5891 |
-| 7 | [The Table Found 1 Bad Row. The Graph Found 4.](https://dev.to/dannwaneri/the-table-found-1-bad-row-the-graph-found-4-3epp) | devto | 0.5572 |
+| 7 | [The Table Found 1 Bad Row. The Graph Found 4.](https://dev.to/dannwaneri/the-table-found-1-bad-row-the-graph-found-4-3epp) | devto | 0.558 |
 | 8 | [GeeseLabs/goosedb - Analytical SQL engine in Rust with native .goose columnar format and Apache Iceberg suppor](https://github.com/GeeseLabs/goosedb) | github | 0.5385 |
 | 9 | [duskly-jpg/data-agent - 业务 DataAgent：自然语言问数 → 自动出 SQL 和结论；四道闸+三裁判把 LLM 幻觉治理做实（ODS→ADS 分层 + 10 指标口径收口，零凭证可跑）](https://github.com/duskly-jpg/data-agent) | github | 0.536 |
-| 10 | [Kyber – An OSS in-database reactivity engine for live queries in Postgres](https://kybersql.com/whitepaper) | hackernews | 0.5 |
+| 10 | [Kyber – An OSS in-database reactivity engine for live queries in Postgres](https://kybersql.com/whitepaper) | hackernews | 0.5076 |
 <!-- TOP10:END -->
 
 ## How the ranking works

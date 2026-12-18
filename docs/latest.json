@@ -9,9 +9,9 @@
       "title": "One PostgreSQL Table. From 100 to 1 Billion Requests per Second.",
       "source": "devto",
       "url": "https://dev.to/adamthedeveloper/one-postgresql-table-from-100-to-1-billion-requests-per-second-57cl",
-      "score": 0.8443,
+      "score": 0.8463,
       "points": 23,
-      "momentum": 8.079,
+      "momentum": 8.044,
       "topic": "sql"
     },
     {
@@ -22,7 +22,7 @@
       "url": "https://github.com/abdiraimov-otabek/dashboard-design-skill",
       "score": 0.8,
       "points": 1514,
-      "momentum": 25.602,
+      "momentum": 25.596,
       "topic": "data visualization"
     },
     {
@@ -33,7 +33,7 @@
       "url": "https://github.com/ClickHouse/ClickHouse/pull/140426",
       "score": 0.7614,
       "points": 55,
-      "momentum": 34.69,
+      "momentum": 34.426,
       "topic": ""
     },
     {
@@ -42,9 +42,9 @@
       "title": "contrastdata/lakeserve - Ultrafast, realtime SQL engine for Apache Iceberg. Faster than ClickHouse, DuckDB and Snow",
       "source": "github",
       "url": "https://github.com/contrastdata/lakeserve",
-      "score": 0.6707,
+      "score": 0.6706,
       "points": 168,
-      "momentum": 11.098,
+      "momentum": 11.089,
       "topic": "sql"
     },
     {
@@ -53,9 +53,9 @@
       "title": "stackblitz/query-new - query: open source analytics agent",
       "source": "github",
       "url": "https://github.com/stackblitz/query-new",
-      "score": 0.6243,
+      "score": 0.6241,
       "points": 78,
-      "momentum": 11.832,
+      "momentum": 11.81,
       "topic": "sql"
     },
     {
@@ -66,7 +66,7 @@
       "url": "https://dev.to/aws-builders/can-athena-write-to-an-s3-tables-table-while-putrows-keeps-streaming-into-it-i-tested-it-4fmi",
       "score": 0.5891,
       "points": 11,
-      "momentum": 13.603,
+      "momentum": 13.401,
       "topic": "data warehouse"
     },
     {
@@ -75,9 +75,9 @@
       "title": "The Table Found 1 Bad Row. The Graph Found 4.",
       "source": "devto",
       "url": "https://dev.to/dannwaneri/the-table-found-1-bad-row-the-graph-found-4-3epp",
-      "score": 0.5572,
+      "score": 0.558,
       "points": 25,
-      "momentum": 3.579,
+      "momentum": 3.572,
       "topic": ""
     },
     {
@@ -88,7 +88,7 @@
       "url": "https://github.com/GeeseLabs/goosedb",
       "score": 0.5385,
       "points": 86,
-      "momentum": 3.944,
+      "momentum": 3.942,
       "topic": "sql"
     },
     {
@@ -99,7 +99,7 @@
       "url": "https://github.com/duskly-jpg/data-agent",
       "score": 0.536,
       "points": 101,
-      "momentum": 2.754,
+      "momentum": 2.753,
       "topic": "sql"
     },
     {
@@ -108,9 +108,9 @@
       "title": "Kyber – An OSS in-database reactivity engine for live queries in Postgres",
       "source": "hackernews",
       "url": "https://kybersql.com/whitepaper",
-      "score": 0.5,
+      "score": 0.5076,
       "points": 65,
-      "momentum": 24.027,
+      "momentum": 23.919,
       "topic": ""
     }
   ]
