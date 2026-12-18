@@ -2,7 +2,7 @@
 
 A public top 10 of what is trending in data, BI and analytics, rebuilt every day at 08:00 IST by GitHub Actions. Public sources only; no employer or client data.
 
-By **Prafull Saxena** · [Live Tableau viz](https://public.tableau.com/app/profile/prafull.saxena1791/viz/DataBITrendsDaily/Top10today) · [Kaggle dataset](https://www.kaggle.com/datasets/prafullsdata/data-bi-trends-daily) · [Kaggle notebook](https://www.kaggle.com/code/prafullsdata/data-bi-trends-daily-top-10) · [LinkedIn](https://www.linkedin.com/in/prafull-saxena)
+By **Prafull Saxena** · [Live site](https://prafullsaxena1.github.io/data-bi-trends-daily/) · [Live Tableau viz](https://public.tableau.com/app/profile/prafull.saxena1791/viz/DataBITrendsDaily/Top10today) · [Kaggle dataset](https://www.kaggle.com/datasets/prafullsdata/data-bi-trends-daily) · [Kaggle notebook](https://www.kaggle.com/code/prafullsdata/data-bi-trends-daily-top-10) · [LinkedIn](https://www.linkedin.com/in/prafull-saxena)
 
 ## Today
 
@@ -11,15 +11,15 @@ By **Prafull Saxena** · [Live Tableau viz](https://public.tableau.com/app/profi
 
 | # | Trend | Source | Score |
 |---|---|---|---|
-| 1 | [One PostgreSQL Table. From 100 to 1 Billion Requests per Second.](https://dev.to/adamthedeveloper/one-postgresql-table-from-100-to-1-billion-requests-per-second-57cl) | devto | 0.8405 |
+| 1 | [One PostgreSQL Table. From 100 to 1 Billion Requests per Second.](https://dev.to/adamthedeveloper/one-postgresql-table-from-100-to-1-billion-requests-per-second-57cl) | devto | 0.8277 |
 | 2 | [abdiraimov-otabek/dashboard-design-skill - A Claude Code skill for clean, honest dashboard UI: KPI tiles, charts, date pickers, ranke](https://github.com/abdiraimov-otabek/dashboard-design-skill) | github | 0.8 |
-| 3 | [ClickHouse: Add the `KDB` table engine and the `kdb` table function](https://github.com/ClickHouse/ClickHouse/pull/140426) | hackernews | 0.7614 |
-| 4 | [contrastdata/lakeserve - Ultrafast, realtime SQL engine for Apache Iceberg. Faster than ClickHouse, DuckDB and Snow](https://github.com/contrastdata/lakeserve) | github | 0.6711 |
-| 5 | [stackblitz/query-new - query: open source analytics agent](https://github.com/stackblitz/query-new) | github | 0.625 |
+| 3 | [ClickHouse: Add the `KDB` table engine and the `kdb` table function](https://github.com/ClickHouse/ClickHouse/pull/140426) | hackernews | 0.7633 |
+| 4 | [contrastdata/lakeserve - Ultrafast, realtime SQL engine for Apache Iceberg. Faster than ClickHouse, DuckDB and Snow](https://github.com/contrastdata/lakeserve) | github | 0.6719 |
+| 5 | [stackblitz/query-new - query: open source analytics agent](https://github.com/stackblitz/query-new) | github | 0.6186 |
 | 6 | [Can Athena Write to an S3 Tables Table While PutRows Keeps Streaming into It? I Tested It](https://dev.to/aws-builders/can-athena-write-to-an-s3-tables-table-while-putrows-keeps-streaming-into-it-i-tested-it-4fmi) | devto | 0.5891 |
-| 7 | [The Table Found 1 Bad Row. The Graph Found 4.](https://dev.to/dannwaneri/the-table-found-1-bad-row-the-graph-found-4-3epp) | devto | 0.5555 |
-| 8 | [GeeseLabs/goosedb - Analytical SQL engine in Rust with native .goose columnar format and Apache Iceberg suppor](https://github.com/GeeseLabs/goosedb) | github | 0.5386 |
-| 9 | [duskly-jpg/data-agent - 业务 DataAgent：自然语言问数 → 自动出 SQL 和结论；四道闸+三裁判把 LLM 幻觉治理做实（ODS→ADS 分层 + 10 指标口径收口，零凭证可跑）](https://github.com/duskly-jpg/data-agent) | github | 0.5361 |
+| 7 | [The Table Found 1 Bad Row. The Graph Found 4.](https://dev.to/dannwaneri/the-table-found-1-bad-row-the-graph-found-4-3epp) | devto | 0.55 |
+| 8 | [GeeseLabs/goosedb - Analytical SQL engine in Rust with native .goose columnar format and Apache Iceberg suppor](https://github.com/GeeseLabs/goosedb) | github | 0.5375 |
+| 9 | [duskly-jpg/data-agent - 业务 DataAgent：自然语言问数 → 自动出 SQL 和结论；四道闸+三裁判把 LLM 幻觉治理做实（ODS→ADS 分层 + 10 指标口径收口，零凭证可跑）](https://github.com/duskly-jpg/data-agent) | github | 0.5352 |
 | 10 | [Kyber – An OSS in-database reactivity engine for live queries in Postgres](https://kybersql.com/whitepaper) | hackernews | 0.5 |
 <!-- TOP10:END -->
 
