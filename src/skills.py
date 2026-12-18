@@ -8,6 +8,7 @@ import csv
 import html
 import json
 import re
+import time
 import urllib.parse
 import urllib.request
 from pathlib import Path
@@ -24,7 +25,7 @@ SKILLS = [
 ]
 DATA_ROLE = re.compile(r"data (analyst|engineer|scientist|platform|analytics|infrastructure)|analytics engineer|"
                        r"business intelligence|\bbi (analyst|developer|engineer)\b", re.I)
-FIELDS = ["date", "thread", "skill", "posts_with_skill", "total_posts", "share_pct",
+FIELDS = ["date", "source", "thread", "skill", "posts_with_skill", "total_posts", "share_pct",
           "data_role_posts_with_skill", "data_role_posts", "data_role_share_pct"]
 
 
@@ -73,7 +74,7 @@ def count(posts):
     return rows
 
 
-def collect(date):
+def collect_hn(date):
     tid, title = latest_thread()
     item = _get("https://hn.algolia.com/api/v1/items/%s" % tid)
     posts = posts_from_item(item)
@@ -81,8 +82,49 @@ def collect(date):
         raise RuntimeError("thread %s has only %d posts; refusing to publish a thin snapshot" % (tid, len(posts)))
     rows = count(posts)
     for r in rows:
-        r.update(date=date, thread=title)
+        r.update(date=date, source="hackernews", thread=title)
     return rows
+
+
+def arbeitnow_posts(pages=4):
+    """Latest jobs from the free Arbeitnow job-board API (Germany/EU, 300 per page, de-duplicated by slug)."""
+    seen, posts = set(), []
+    for page in range(1, pages + 1):
+        data = _get("https://www.arbeitnow.com/api/job-board-api?page=%d" % page).get("data", [])
+        if not data:
+            break
+        for j in data:
+            if j.get("slug") in seen:
+                continue
+            seen.add(j.get("slug"))
+            t = clean("%s %s" % (j.get("title", ""), j.get("description", "")))
+            if t:
+                posts.append(t)
+        time.sleep(1)
+    return posts
+
+
+def collect_arbeitnow(date):
+    posts = arbeitnow_posts()
+    if len(posts) < 100:
+        raise RuntimeError("arbeitnow returned only %d jobs; refusing to publish a thin snapshot" % len(posts))
+    rows = count(posts)
+    for r in rows:
+        r.update(date=date, source="arbeitnow", thread="Arbeitnow job board (Germany/EU), latest %d jobs" % len(posts))
+    return rows
+
+
+def collect(date):
+    """Return (rows, errors). Each source is independent: one failing never blocks the other."""
+    rows, errors = [], []
+    for name, fn in (("hackernews", collect_hn), ("arbeitnow", collect_arbeitnow)):
+        try:
+            rows.extend(fn(date))
+        except Exception as e:
+            errors.append("%s: %s" % (name, str(e)[:160]))
+    if not rows:
+        raise RuntimeError("; ".join(errors) or "no skills sources worked")
+    return rows, errors
 
 
 def write(root, rows):
@@ -96,7 +138,12 @@ def write(root, rows):
     old = []
     if hist.exists():
         with open(hist, newline="", encoding="utf-8") as f:
-            old = [r for r in csv.DictReader(f) if r["date"] != rows[0]["date"]]
+            for r in csv.DictReader(f):
+                r.setdefault("source", "hackernews")  # rows written before the second source existed
+                if not r.get("source"):
+                    r["source"] = "hackernews"
+                if not (r["date"] == rows[0]["date"] and r["source"] in {x["source"] for x in rows}):
+                    old.append(r)
     with open(hist, "w", newline="", encoding="utf-8") as f:
         w = csv.DictWriter(f, fieldnames=FIELDS)
         w.writeheader()
