@@ -2,7 +2,7 @@
   "title": "Data & BI Trends Daily",
   "id": "prafullsdata/data-bi-trends-daily",
   "subtitle": "Daily top 10 of what is trending in data, BI and analytics",
-  "description": "Daily top 10 trending items in data, BI and analytics, built from public sources only (GitHub new repositories, Hacker News, DEV Community). latest.csv is today's top 10; history.csv keeps every day. Columns: date, rank, title, source, url, score, points, momentum, topic. Score = 0.4 attention + 0.3 breadth + 0.3 momentum; method and code: https://github.com/prafullsaxena1/data-bi-trends-daily . Updated daily by GitHub Actions. Live Tableau chart: https://public.tableau.com/app/profile/prafull.saxena1791/viz/DataBITrendsDaily/Top10today . No employer or client data. Provenance: public APIs only (GitHub Search, Hacker News Algolia, DEV Community); every row links to its source. Collected daily at 08:00 IST. Coverage note: the top 10 can contain fewer than 10 rows when items fail the minimum-signal or spam filters.",
+  "description": "Daily top 10 trending items in data, BI and analytics, built from public sources only (GitHub new repositories, Hacker News, DEV Community). latest.csv is today's top 10; history.csv keeps every day. Columns: date, rank, title, source, url, score, points, momentum, topic. Score = 0.4 attention + 0.3 breadth + 0.3 momentum; method and code: https://github.com/prafullsaxena1/data-bi-trends-daily . Updated daily by GitHub Actions. Live Tableau chart: https://public.tableau.com/app/profile/prafull.saxena1791/viz/DataBITrendsDaily/Top10today . No employer or client data. Provenance: public APIs only (GitHub Search, Hacker News Algolia, DEV Community); every row links to its source. Collected daily at 08:00 IST. Coverage note: on a day when a source is unavailable the list can have fewer than 10 rows and the run log marks it partial.",
   "licenses": [
     {
       "name": "CC0-1.0"
@@ -13,7 +13,9 @@
     "data visualization",
     "tableau",
     "sql",
-    "trends"
+    "trends",
+    "data analytics",
+    "time series analysis"
   ],
   "resources": [
     {
@@ -123,5 +125,7 @@
       }
     }
   ],
-  "expectedUpdateFrequency": "daily"
+  "expectedUpdateFrequency": "daily",
+  "userSpecifiedSources": "Public APIs only: GitHub Search API, Hacker News Algolia API, DEV Community API. Code and method: [GitHub](https://github.com/prafullsaxena1/data-bi-trends-daily). Live view: [Tableau Public](https://public.tableau.com/app/profile/prafull.saxena1791/viz/DataBITrendsDaily/Top10today).",
+  "image": "dataset-cover-image.png"
 }
