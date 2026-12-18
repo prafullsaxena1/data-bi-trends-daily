@@ -70,6 +70,14 @@ jobs:
           cat data/kaggle_skills_out.txt | tail -5
           kaggle datasets create --public -p kaggle_skills >> data/kaggle_skills_out.txt 2>&1 || { tail -5 data/kaggle_skills_out.txt; exit 1; }
           tail -3 data/kaggle_skills_out.txt
+      - name: Update Kaggle skills metadata
+        if: env.KAGGLE_API_TOKEN != ''
+        continue-on-error: true
+        run: |
+          if [ ! -d kaggle_skills ]; then exit 0; fi
+          sleep 20
+          kaggle datasets metadata --update -p kaggle_skills prafullsdata/data-bi-skills-demand > data/kaggle_skills_update_out.txt 2>&1 || echo "exit $?" >> data/kaggle_skills_update_out.txt
+          tail -5 data/kaggle_skills_update_out.txt
       - name: Publish Kaggle notebook
         if: env.KAGGLE_API_TOKEN != ''
         continue-on-error: true
