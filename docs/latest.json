@@ -9,9 +9,9 @@
       "title": "One PostgreSQL Table. From 100 to 1 Billion Requests per Second.",
       "source": "devto",
       "url": "https://dev.to/adamthedeveloper/one-postgresql-table-from-100-to-1-billion-requests-per-second-57cl",
-      "score": 0.8413,
+      "score": 0.864,
       "points": 23,
-      "momentum": 7.842,
+      "momentum": 7.826,
       "topic": "sql"
     },
     {
@@ -22,7 +22,7 @@
       "url": "https://github.com/abdiraimov-otabek/dashboard-design-skill",
       "score": 0.8,
       "points": 1520,
-      "momentum": 25.666,
+      "momentum": 25.663,
       "topic": "data visualization"
     },
     {
@@ -31,9 +31,9 @@
       "title": "ClickHouse: Add the `KDB` table engine and the `kdb` table function",
       "source": "hackernews",
       "url": "https://github.com/ClickHouse/ClickHouse/pull/140426",
-      "score": 0.7595,
+      "score": 0.7576,
       "points": 55,
-      "momentum": 32.911,
+      "momentum": 32.792,
       "topic": ""
     },
     {
@@ -42,58 +42,47 @@
       "title": "contrastdata/lakeserve - Ultrafast, realtime SQL engine for Apache Iceberg. Faster than ClickHouse, DuckDB and Snow",
       "source": "github",
       "url": "https://github.com/contrastdata/lakeserve",
-      "score": 0.6695,
+      "score": 0.6694,
       "points": 168,
-      "momentum": 11.036,
+      "momentum": 11.031,
       "topic": "sql"
     },
     {
       "date": "2026-12-18",
       "rank": 5,
-      "title": "stackblitz/query-new - query: open source analytics agent",
-      "source": "github",
-      "url": "https://github.com/stackblitz/query-new",
-      "score": 0.6221,
-      "points": 78,
-      "momentum": 11.68,
-      "topic": "sql"
-    },
-    {
-      "date": "2026-12-18",
-      "rank": 6,
       "title": "Can Athena Write to an S3 Tables Table While PutRows Keeps Streaming into It? I Tested It",
       "source": "devto",
       "url": "https://dev.to/aws-builders/can-athena-write-to-an-s3-tables-table-while-putrows-keeps-streaming-into-it-i-tested-it-4fmi",
-      "score": 0.6109,
+      "score": 0.6231,
       "points": 12,
-      "momentum": 13.417,
+      "momentum": 13.327,
       "topic": "data warehouse"
     },
     {
       "date": "2026-12-18",
-      "rank": 7,
-      "title": "The Table Found 1 Bad Row. The Graph Found 4.",
-      "source": "devto",
-      "url": "https://dev.to/dannwaneri/the-table-found-1-bad-row-the-graph-found-4-3epp",
-      "score": 0.5575,
-      "points": 25,
-      "momentum": 3.535,
-      "topic": ""
+      "rank": 6,
+      "title": "stackblitz/query-new - query: open source analytics agent",
+      "source": "github",
+      "url": "https://github.com/stackblitz/query-new",
+      "score": 0.622,
+      "points": 78,
+      "momentum": 11.669,
+      "topic": "sql"
     },
     {
       "date": "2026-12-18",
-      "rank": 8,
+      "rank": 7,
       "title": "GeeseLabs/goosedb - Analytical SQL engine in Rust with native .goose columnar format and Apache Iceberg suppor",
       "source": "github",
       "url": "https://github.com/GeeseLabs/goosedb",
       "score": 0.5394,
       "points": 87,
-      "momentum": 3.974,
+      "momentum": 3.973,
       "topic": "sql"
     },
     {
       "date": "2026-12-18",
-      "rank": 9,
+      "rank": 8,
       "title": "duskly-jpg/data-agent - 业务 DataAgent：自然语言问数 → 自动出 SQL 和结论；四道闸+三裁判把 LLM 幻觉治理做实（ODS→ADS 分层 + 10 指标口径收口，零凭证可跑）",
       "source": "github",
       "url": "https://github.com/duskly-jpg/data-agent",
@@ -104,14 +93,25 @@
     },
     {
       "date": "2026-12-18",
-      "rank": 10,
+      "rank": 9,
       "title": "Kyber – An OSS in-database reactivity engine for live queries in Postgres",
       "source": "hackernews",
       "url": "https://kybersql.com/whitepaper",
-      "score": 0.5286,
+      "score": 0.5,
       "points": 65,
-      "momentum": 23.289,
+      "momentum": 23.238,
       "topic": ""
+    },
+    {
+      "date": "2026-12-18",
+      "rank": 10,
+      "title": "How Does AI-Written SQL Get Passed On?",
+      "source": "devto",
+      "url": "https://dev.to/esproc_spl/how-does-ai-written-sql-get-passed-on-18jo",
+      "score": 0.4237,
+      "points": 6,
+      "momentum": 4.397,
+      "topic": "sql"
     }
   ]
 }
