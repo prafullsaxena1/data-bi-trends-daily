@@ -105,5 +105,12 @@ class PublishTests(unittest.TestCase):
             self.assertTrue(txt.startswith("a\n") and txt.rstrip().endswith("b"))
 
 
+class BackfillTest(unittest.TestCase):
+    def test_reaches_ten_when_one_source_dominates(self):
+        items = [item("repo %d sql" % i, "github", 50 + i, 5 + i, url="https://github.com/x/r%d" % i) for i in range(12)]
+        top, _ = score.score_items(items, ["github"])
+        self.assertEqual(len(top), 10)
+
+
 if __name__ == "__main__":
     unittest.main()
