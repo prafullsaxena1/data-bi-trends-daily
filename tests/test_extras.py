@@ -27,3 +27,35 @@ class ExtrasTest(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class SheetsExtraTest(unittest.TestCase):
+    def test_push_includes_extra_tabs(self):
+        import json
+        import tempfile
+        import urllib.request
+        from src import sheets
+        sent = {}
+
+        class R:
+            def __enter__(self): return self
+            def __exit__(self, *a): return False
+            def read(self): return b"ok 2 2"
+
+        def fake(req, timeout=0):
+            sent.update(json.loads(req.data.decode()))
+            return R()
+        with tempfile.TemporaryDirectory() as d:
+            paths = {}
+            for n in ("l", "h", "s"):
+                paths[n] = os.path.join(d, n + ".csv")
+                open(paths[n], "w").write("a,b\n1,2\n")
+            os.environ["SHEET_WEBAPP_URL"], os.environ["SHEET_SECRET"] = "http://x", "s"
+            orig = urllib.request.urlopen
+            urllib.request.urlopen = fake
+            try:
+                sheets.push(paths["l"], paths["h"], {"skills_latest": paths["s"], "skills_missing": os.path.join(d, "nope.csv")})
+            finally:
+                urllib.request.urlopen = orig
+        self.assertIn("skills_latest", sent)
+        self.assertNotIn("skills_missing", sent)
