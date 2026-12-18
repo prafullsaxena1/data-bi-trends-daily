@@ -1,0 +1,117 @@
+{
+  "date": "2026-12-18",
+  "partial": false,
+  "count": 10,
+  "items": [
+    {
+      "date": "2026-12-18",
+      "rank": 1,
+      "title": "One PostgreSQL Table. From 100 to 1 Billion Requests per Second.",
+      "source": "devto",
+      "url": "https://dev.to/adamthedeveloper/one-postgresql-table-from-100-to-1-billion-requests-per-second-57cl",
+      "score": 0.8405,
+      "points": 23,
+      "momentum": 8.147,
+      "topic": "sql"
+    },
+    {
+      "date": "2026-12-18",
+      "rank": 2,
+      "title": "abdiraimov-otabek/dashboard-design-skill - A Claude Code skill for clean, honest dashboard UI: KPI tiles, charts, date pickers, ranke",
+      "source": "github",
+      "url": "https://github.com/abdiraimov-otabek/dashboard-design-skill",
+      "score": 0.8,
+      "points": 1512,
+      "momentum": 25.578,
+      "topic": "data visualization"
+    },
+    {
+      "date": "2026-12-18",
+      "rank": 3,
+      "title": "ClickHouse: Add the `KDB` table engine and the `kdb` table function",
+      "source": "hackernews",
+      "url": "https://github.com/ClickHouse/ClickHouse/pull/140426",
+      "score": 0.7614,
+      "points": 55,
+      "momentum": 35.219,
+      "topic": ""
+    },
+    {
+      "date": "2026-12-18",
+      "rank": 4,
+      "title": "contrastdata/lakeserve - Ultrafast, realtime SQL engine for Apache Iceberg. Faster than ClickHouse, DuckDB and Snow",
+      "source": "github",
+      "url": "https://github.com/contrastdata/lakeserve",
+      "score": 0.6711,
+      "points": 168,
+      "momentum": 11.116,
+      "topic": "sql"
+    },
+    {
+      "date": "2026-12-18",
+      "rank": 5,
+      "title": "stackblitz/query-new - query: open source analytics agent",
+      "source": "github",
+      "url": "https://github.com/stackblitz/query-new",
+      "score": 0.625,
+      "points": 78,
+      "momentum": 11.874,
+      "topic": "sql"
+    },
+    {
+      "date": "2026-12-18",
+      "rank": 6,
+      "title": "Can Athena Write to an S3 Tables Table While PutRows Keeps Streaming into It? I Tested It",
+      "source": "devto",
+      "url": "https://dev.to/aws-builders/can-athena-write-to-an-s3-tables-table-while-putrows-keeps-streaming-into-it-i-tested-it-4fmi",
+      "score": 0.5891,
+      "points": 11,
+      "momentum": 14.015,
+      "topic": "data warehouse"
+    },
+    {
+      "date": "2026-12-18",
+      "rank": 7,
+      "title": "The Table Found 1 Bad Row. The Graph Found 4.",
+      "source": "devto",
+      "url": "https://dev.to/dannwaneri/the-table-found-1-bad-row-the-graph-found-4-3epp",
+      "score": 0.5555,
+      "points": 25,
+      "momentum": 3.591,
+      "topic": ""
+    },
+    {
+      "date": "2026-12-18",
+      "rank": 8,
+      "title": "GeeseLabs/goosedb - Analytical SQL engine in Rust with native .goose columnar format and Apache Iceberg suppor",
+      "source": "github",
+      "url": "https://github.com/GeeseLabs/goosedb",
+      "score": 0.5386,
+      "points": 86,
+      "momentum": 3.948,
+      "topic": "sql"
+    },
+    {
+      "date": "2026-12-18",
+      "rank": 9,
+      "title": "duskly-jpg/data-agent - 业务 DataAgent：自然语言问数 → 自动出 SQL 和结论；四道闸+三裁判把 LLM 幻觉治理做实（ODS→ADS 分层 + 10 指标口径收口，零凭证可跑）",
+      "source": "github",
+      "url": "https://github.com/duskly-jpg/data-agent",
+      "score": 0.5361,
+      "points": 101,
+      "momentum": 2.756,
+      "topic": "sql"
+    },
+    {
+      "date": "2026-12-18",
+      "rank": 10,
+      "title": "Kyber – An OSS in-database reactivity engine for live queries in Postgres",
+      "source": "hackernews",
+      "url": "https://kybersql.com/whitepaper",
+      "score": 0.5,
+      "points": 65,
+      "momentum": 24.24,
+      "topic": ""
+    }
+  ]
+}
