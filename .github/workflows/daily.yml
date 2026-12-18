@@ -31,7 +31,7 @@ jobs:
         run: |
           git config user.name "Prafull Saxena"
           git config user.email "prafullsaxena1@gmail.com"
-          git add data README.md
+          git add data docs README.md
           if git diff --cached --quiet; then echo "nothing to commit"; exit 0; fi
           git commit -m "Daily trends $(date -u +%F)"
           git push
