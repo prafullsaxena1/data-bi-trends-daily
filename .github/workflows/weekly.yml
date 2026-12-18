@@ -1,0 +1,24 @@
+name: weekly-metrics
+on:
+  schedule:
+    - cron: "30 3 * * 1"   # Monday 09:00 IST
+  workflow_dispatch: {}
+permissions:
+  contents: read
+  issues: write
+jobs:
+  summary:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Build and post the weekly summary
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          python -m src.weekly data/metrics.csv > weekly.md
+          cat weekly.md
+          gh issue create --title "Weekly metrics $(date -u +%F)" --body-file weekly.md
