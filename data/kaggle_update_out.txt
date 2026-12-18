@@ -1,0 +1,11 @@
+Kaggle CLI 2.2.5
+dataset-cover-image.png
+dataset-metadata.json
+history.csv
+latest.csv
+updating dataset metadata
+Starting upload for file dataset-cover-image.png
+  0%|          | 0.00/61.5k [00:00<?, ?B/s]100%|██████████| 61.5k/61.5k [00:00<00:00, 144kB/s]
+Upload successful: dataset-cover-image.png (62KB)
+The following keywords are invalid: "tableau", "trends"
+exit 1
