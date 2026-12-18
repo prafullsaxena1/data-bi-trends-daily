@@ -64,7 +64,8 @@ def main(out_path):
         payload = fetch()
         found = last_published(payload)
         if not found:
-            note = "no workbook dates found; payload starts: " + json.dumps(payload)[:300]
+            first = (payload.get("contents") or [{}])[0] if isinstance(payload, dict) else {}
+            note = "no workbook dates found; fields: " + json.dumps({k: v for k, v in first.items() if k != "title"})[:900]
         rows = evaluate(found, now)
     except Exception as e:  # an unreachable endpoint must not look like a stale viz
         note = "endpoint error: %s" % str(e)[:200]
