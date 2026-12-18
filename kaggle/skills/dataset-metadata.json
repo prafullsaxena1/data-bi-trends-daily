@@ -2,7 +2,7 @@
   "title": "Data & BI Skills Demand Daily",
   "id": "prafullsdata/data-bi-skills-demand",
   "subtitle": "Which data and BI skills job posts ask for, refreshed daily",
-  "description": "Counts how many job posts in the latest monthly Hacker News 'Ask HN: Who is hiring?' thread mention each data and BI skill (SQL, Python, Tableau, Power BI, dbt, Snowflake, BigQuery, Databricks, Spark, Airflow, Excel, Looker, Kafka, Postgres, ETL/ELT, dashboards, machine learning, LLM). skills_latest.csv is today's snapshot; skills_history.csv keeps every daily snapshot, so you can watch the demand move as the thread fills up. share_pct covers all posts; data_role_share_pct covers only posts that name a data/BI/analytics role. Use it to decide what to learn next. Method: case-insensitive keyword matching on public post text, so ambiguous words (for example 'spark') can over-count; treat the numbers as an approximation, not a census. Data is a self-selected sample of companies that post on Hacker News. Coverage warning: Hacker News hiring threads lean towards software engineering, so only a small share of posts (for example 17 of 234 in December 2026) name a data or BI role and BI-tool counts such as Tableau and Power BI are often near zero. Read data_role_posts before trusting any percentage. Code and method: https://github.com/prafullsaxena1/data-bi-trends-daily . Live site: https://prafullsaxena1.github.io/data-bi-trends-daily/ . Public Hacker News Algolia API only; no employer or client data. Updated daily by GitHub Actions.",
+  "description": "Counts how many job posts mention each data and BI skill (SQL, Python, Tableau, Power BI, dbt, Snowflake, BigQuery, Databricks, Spark, Airflow, Excel, Looker, Kafka, Postgres, ETL/ELT, dashboards, machine learning, LLM). Two public sources, kept separate in the source column: (1) hackernews = the latest monthly Hacker News 'Ask HN: Who is hiring?' thread; (2) arbeitnow = the latest ~1,200 jobs from the free Arbeitnow job-board API (Germany/EU, link: https://www.arbeitnow.com). skills_latest.csv is today's snapshot; skills_history.csv keeps every daily snapshot. share_pct covers all posts; data_role_share_pct covers only posts that name a data/BI/analytics role (data analyst/engineer/scientist, analytics engineer, BI). Use it to decide what to learn next. Method: case-insensitive keyword matching on public post text, so ambiguous words (for example 'spark') can over-count; treat numbers as an approximation. Coverage warning: Hacker News skews to software engineering (few posts name a data or BI role) and Arbeitnow is a Germany/EU sample; read data_role_posts before trusting a percentage. Only aggregate counts are published, no job text. Code and method: https://github.com/prafullsaxena1/data-bi-trends-daily . Live site: https://prafullsaxena1.github.io/data-bi-trends-daily/ . Updated daily by GitHub Actions.",
   "licenses": [
     {
       "name": "CC0-1.0"
@@ -16,7 +16,7 @@
     "time series analysis"
   ],
   "expectedUpdateFrequency": "daily",
-  "userSpecifiedSources": "Hacker News Algolia API (https://hn.algolia.com/api), monthly 'Ask HN: Who is hiring?' threads. Code: [GitHub](https://github.com/prafullsaxena1/data-bi-trends-daily).",
+  "userSpecifiedSources": "Hacker News Algolia API (https://hn.algolia.com/api), monthly 'Ask HN: Who is hiring?' threads; Arbeitnow free job-board API ([arbeitnow.com](https://www.arbeitnow.com), used with attribution, aggregate counts only). Code: [GitHub](https://github.com/prafullsaxena1/data-bi-trends-daily).",
   "resources": [
     {
       "path": "skills_latest.csv",
@@ -29,8 +29,13 @@
             "type": "string"
           },
           {
+            "name": "source",
+            "description": "Where the posts came from: hackernews or arbeitnow",
+            "type": "string"
+          },
+          {
             "name": "thread",
-            "description": "Title of the Hacker News 'Who is hiring?' thread counted",
+            "description": "Scope counted: the Hacker News thread title, or the Arbeitnow job-board snapshot size",
             "type": "string"
           },
           {
@@ -82,8 +87,13 @@
             "type": "string"
           },
           {
+            "name": "source",
+            "description": "Where the posts came from: hackernews or arbeitnow",
+            "type": "string"
+          },
+          {
             "name": "thread",
-            "description": "Title of the Hacker News 'Who is hiring?' thread counted",
+            "description": "Scope counted: the Hacker News thread title, or the Arbeitnow job-board snapshot size",
             "type": "string"
           },
           {
