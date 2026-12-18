@@ -58,6 +58,18 @@ jobs:
           ls kaggle_ds >> data/kaggle_update_out.txt
           kaggle datasets metadata --update -p kaggle_ds prafullsdata/data-bi-trends-daily >> data/kaggle_update_out.txt 2>&1 || echo "exit $?" >> data/kaggle_update_out.txt
           tail -8 data/kaggle_update_out.txt
+      - name: Publish Kaggle skills dataset
+        if: env.KAGGLE_API_TOKEN != ''
+        continue-on-error: true
+        run: |
+          if [ ! -f data/skills_latest.csv ]; then echo "no skills snapshot today"; exit 0; fi
+          pip install "kaggle>=1.8.0" six python-slugify > /dev/null
+          mkdir -p kaggle_skills
+          cp data/skills_latest.csv data/skills_history.csv kaggle/skills/dataset-metadata.json kaggle_skills/
+          if kaggle datasets version -p kaggle_skills -m "Daily update $(date -u +%F)" > data/kaggle_skills_out.txt 2>&1; then tail -3 data/kaggle_skills_out.txt; exit 0; fi
+          cat data/kaggle_skills_out.txt | tail -5
+          kaggle datasets create --public -p kaggle_skills >> data/kaggle_skills_out.txt 2>&1 || { tail -5 data/kaggle_skills_out.txt; exit 1; }
+          tail -3 data/kaggle_skills_out.txt
       - name: Publish Kaggle notebook
         if: env.KAGGLE_API_TOKEN != ''
         continue-on-error: true
