@@ -8,11 +8,9 @@ import sys
 import urllib.request
 from datetime import datetime, timezone
 
-PROFILE = "prafull.saxena1791"
 VIZZES = {"DataBITrendsDaily": "Data & BI Trends, Daily",
           "DataBISkillsDemandWhatToLearnNext": "Data & BI Skills Demand"}
 STALE_DAYS = 2
-URL = "https://public.tableau.com/public/apis/workbooks?profileName=%s&start=0&count=50&visibility=NON_HIDDEN" % PROFILE
 
 
 def parse_ts(v):
@@ -51,25 +49,27 @@ def evaluate(published, now, vizzes=VIZZES, stale_days=STALE_DAYS):
     return rows
 
 
-def fetch():
-    req = urllib.request.Request(URL, headers={"User-Agent": "data-bi-trends-daily watchdog", "Accept": "application/json"})
+def fetch_one(repo):
+    url = "https://public.tableau.com/profile/api/single_workbook/%s" % repo
+    req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (data-bi-trends-daily watchdog)", "Accept": "application/json"})
     with urllib.request.urlopen(req, timeout=30) as r:
         return json.loads(r.read().decode("utf-8"))
 
 
 def main(out_path):
     now = datetime.now(timezone.utc)
-    note = ""
-    try:
-        payload = fetch()
-        found = last_published(payload)
-        if not found:
-            first = (payload.get("contents") or [{}])[0] if isinstance(payload, dict) else {}
-            note = "no workbook dates found; fields: " + json.dumps({k: v for k, v in first.items() if k != "title"})[:900]
-        rows = evaluate(found, now)
-    except Exception as e:  # an unreachable endpoint must not look like a stale viz
-        note = "endpoint error: %s" % str(e)[:200]
-        rows = evaluate({}, now)
+    found, notes = {}, []
+    for repo in VIZZES:
+        try:
+            ts = parse_ts(fetch_one(repo).get("lastPublishDate"))
+            if ts is None:
+                notes.append("%s: no lastPublishDate in response" % repo)
+            else:
+                found[repo] = ts
+        except Exception as e:  # an unreachable endpoint must not look like a stale viz
+            notes.append("%s: endpoint error %s" % (repo, str(e)[:120]))
+    rows = evaluate(found, now)
+    note = "; ".join(notes)
     print(note)
     doc = {"checked": now.strftime("%Y-%m-%d %H:%M UTC"), "stale_after_days": STALE_DAYS, "note": note, "vizzes": rows}
     with open(out_path, "w", encoding="utf-8") as f:
