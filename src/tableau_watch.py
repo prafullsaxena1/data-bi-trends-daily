@@ -59,12 +59,18 @@ def fetch():
 
 def main(out_path):
     now = datetime.now(timezone.utc)
+    note = ""
     try:
-        rows = evaluate(last_published(fetch()), now)
+        payload = fetch()
+        found = last_published(payload)
+        if not found:
+            note = "no workbook dates found; payload starts: " + json.dumps(payload)[:300]
+        rows = evaluate(found, now)
     except Exception as e:  # an unreachable endpoint must not look like a stale viz
-        print("endpoint error: %s" % str(e)[:200])
+        note = "endpoint error: %s" % str(e)[:200]
         rows = evaluate({}, now)
-    doc = {"checked": now.strftime("%Y-%m-%d %H:%M UTC"), "stale_after_days": STALE_DAYS, "vizzes": rows}
+    print(note)
+    doc = {"checked": now.strftime("%Y-%m-%d %H:%M UTC"), "stale_after_days": STALE_DAYS, "note": note, "vizzes": rows}
     with open(out_path, "w", encoding="utf-8") as f:
         json.dump(doc, f, indent=2)
     for r in rows:
