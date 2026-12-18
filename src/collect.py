@@ -20,8 +20,10 @@ TOPICS = ["tableau", "power bi", "dbt", "duckdb", "sql", "data visualization",
 GITHUB_TOPICS = ["tableau", "power-bi", "dbt", "duckdb", "sql", "data-visualization",
                  "analytics-engineering", "business-intelligence"]
 HN_TERMS = ["tableau", "power bi", "dbt", "duckdb", "sql", "data visualization",
-            "business intelligence", "analytics engineering", "data warehouse"]
-DEVTO_TAGS = ["tableau", "powerbi", "sql", "dataengineering", "analytics", "datascience", "dbt"]
+            "business intelligence", "analytics engineering", "data warehouse", "data engineering",
+            "bigquery", "snowflake", "postgres", "clickhouse", "data analytics", "looker"]
+DEVTO_TAGS = ["tableau", "powerbi", "sql", "dataengineering", "analytics", "datascience", "dbt",
+            "bigquery", "snowflake", "datavisualization", "postgres", "etl", "excel", "duckdb"]
 RELEVANT = re.compile(r"\b(tableau|power ?bi|dbt|duckdb|sql|postgres(ql)?|data (viz|visuali[sz]ation|warehouse|engineering|analytics|pipeline|lake)|"
                       r"business intelligence|analytics|dashboards?|bigquery|snowflake|pandas|etl|olap|clickhouse|looker|excel)\b", re.I)
 
@@ -70,7 +72,7 @@ def spam_reason(r):
 
 
 def github(now):
-    since = (now - dt.timedelta(days=30)).strftime("%Y-%m-%d")
+    since = (now - dt.timedelta(days=60)).strftime("%Y-%m-%d")
     token = os.environ.get("GITHUB_TOKEN", "")
     hdr = {"Authorization": "Bearer " + token} if token else {}
     items = []
@@ -82,6 +84,9 @@ def github(now):
             created = dt.datetime.strptime(r["created_at"], "%Y-%m-%dT%H:%M:%SZ")
             age = max((now.replace(tzinfo=None) - created).total_seconds() / 86400.0, 0.25)
             title = r["full_name"] + (" - " + r["description"][:90] if r.get("description") else "")
+            blob = title
+            if not RELEVANT.search(blob.replace("-", " ")):
+                continue  # topic-search hit that is not about data/BI/analytics
             items.append(dict(title=title, url=r["html_url"], source="github",
                               points=r["stargazers_count"], age_days=age,
                               momentum=r["stargazers_count"] / age,
@@ -91,12 +96,12 @@ def github(now):
 
 
 def hackernews(now):
-    ts = int((now - dt.timedelta(days=1)).timestamp())
+    ts = int((now - dt.timedelta(days=3)).timestamp())
     items, seen = [], set()
     for term in HN_TERMS:
         q = urllib.parse.quote(term)
         url = ("https://hn.algolia.com/api/v1/search?query=%s&tags=story"
-               "&numericFilters=created_at_i>%d&hitsPerPage=10" % (q, ts))
+               "&numericFilters=created_at_i>%d&hitsPerPage=20" % (q, ts))
         for h in get_json(url).get("hits", []):
             if h["objectID"] in seen or not h.get("title"):
                 continue
@@ -116,7 +121,7 @@ def hackernews(now):
 def devto(now):
     items, seen = [], set()
     for tag in DEVTO_TAGS:
-        url = "https://dev.to/api/articles?tag=%s&top=7&per_page=15" % urllib.parse.quote(tag)
+        url = "https://dev.to/api/articles?tag=%s&top=7&per_page=30" % urllib.parse.quote(tag)
         for a in get_json(url):
             if a["id"] in seen:
                 continue
