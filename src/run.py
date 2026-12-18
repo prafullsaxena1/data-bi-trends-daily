@@ -7,7 +7,9 @@ import datetime as dt
 import sys
 from pathlib import Path
 
-from src import collect, publish, score, sheets
+import os
+
+from src import collect, metrics, publish, score, sheets, site
 
 ROOT = Path(__file__).resolve().parent.parent
 
@@ -49,6 +51,11 @@ def main(argv):
         candidates=len(items), dropped=len(drops), published=len(rows), partial=partial))
     publish.update_readme(ROOT / "README.md", rows, date, partial)
     print("wrote latest.csv (%d rows), history.csv (%d rows)" % (len(rows), total))
+    site.build(ROOT, rows, date, partial)
+    print("built docs/ (index.html, latest.json, feed.xml)")
+    m = metrics.collect(date, os.environ.get("GITHUB_TOKEN", ""))
+    metrics.append(data / "metrics.csv", m)
+    print("metrics:", {k: v for k, v in m.items() if v != ""})
     try:
         msg = sheets.push(data / "latest.csv", data / "history.csv")
         print(msg)
