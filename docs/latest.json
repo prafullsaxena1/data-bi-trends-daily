@@ -9,9 +9,9 @@
       "title": "One PostgreSQL Table. From 100 to 1 Billion Requests per Second.",
       "source": "devto",
       "url": "https://dev.to/adamthedeveloper/one-postgresql-table-from-100-to-1-billion-requests-per-second-57cl",
-      "score": 0.8405,
+      "score": 0.8439,
       "points": 23,
-      "momentum": 8.147,
+      "momentum": 8.087,
       "topic": "sql"
     },
     {
@@ -21,8 +21,8 @@
       "source": "github",
       "url": "https://github.com/abdiraimov-otabek/dashboard-design-skill",
       "score": 0.8,
-      "points": 1512,
-      "momentum": 25.578,
+      "points": 1513,
+      "momentum": 25.586,
       "topic": "data visualization"
     },
     {
@@ -33,7 +33,7 @@
       "url": "https://github.com/ClickHouse/ClickHouse/pull/140426",
       "score": 0.7614,
       "points": 55,
-      "momentum": 35.219,
+      "momentum": 34.754,
       "topic": ""
     },
     {
@@ -42,9 +42,9 @@
       "title": "contrastdata/lakeserve - Ultrafast, realtime SQL engine for Apache Iceberg. Faster than ClickHouse, DuckDB and Snow",
       "source": "github",
       "url": "https://github.com/contrastdata/lakeserve",
-      "score": 0.6711,
+      "score": 0.6708,
       "points": 168,
-      "momentum": 11.116,
+      "momentum": 11.1,
       "topic": "sql"
     },
     {
@@ -53,9 +53,9 @@
       "title": "stackblitz/query-new - query: open source analytics agent",
       "source": "github",
       "url": "https://github.com/stackblitz/query-new",
-      "score": 0.625,
+      "score": 0.6245,
       "points": 78,
-      "momentum": 11.874,
+      "momentum": 11.837,
       "topic": "sql"
     },
     {
@@ -66,7 +66,7 @@
       "url": "https://dev.to/aws-builders/can-athena-write-to-an-s3-tables-table-while-putrows-keeps-streaming-into-it-i-tested-it-4fmi",
       "score": 0.5891,
       "points": 11,
-      "momentum": 14.015,
+      "momentum": 13.652,
       "topic": "data warehouse"
     },
     {
@@ -75,9 +75,9 @@
       "title": "The Table Found 1 Bad Row. The Graph Found 4.",
       "source": "devto",
       "url": "https://dev.to/dannwaneri/the-table-found-1-bad-row-the-graph-found-4-3epp",
-      "score": 0.5555,
+      "score": 0.557,
       "points": 25,
-      "momentum": 3.591,
+      "momentum": 3.58,
       "topic": ""
     },
     {
@@ -86,9 +86,9 @@
       "title": "GeeseLabs/goosedb - Analytical SQL engine in Rust with native .goose columnar format and Apache Iceberg suppor",
       "source": "github",
       "url": "https://github.com/GeeseLabs/goosedb",
-      "score": 0.5386,
+      "score": 0.5385,
       "points": 86,
-      "momentum": 3.948,
+      "momentum": 3.945,
       "topic": "sql"
     },
     {
@@ -97,9 +97,9 @@
       "title": "duskly-jpg/data-agent - 业务 DataAgent：自然语言问数 → 自动出 SQL 和结论；四道闸+三裁判把 LLM 幻觉治理做实（ODS→ADS 分层 + 10 指标口径收口，零凭证可跑）",
       "source": "github",
       "url": "https://github.com/duskly-jpg/data-agent",
-      "score": 0.5361,
+      "score": 0.536,
       "points": 101,
-      "momentum": 2.756,
+      "momentum": 2.754,
       "topic": "sql"
     },
     {
@@ -110,7 +110,7 @@
       "url": "https://kybersql.com/whitepaper",
       "score": 0.5,
       "points": 65,
-      "momentum": 24.24,
+      "momentum": 24.053,
       "topic": ""
     }
   ]

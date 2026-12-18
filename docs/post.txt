@@ -1,0 +1,13 @@
+Data & BI trends for 2026-12-18: what practitioners are reading and building today.
+
+1. One PostgreSQL Table. From 100 to 1 Billion Requests per Second. (devto)
+2. abdiraimov-otabek/dashboard-design-skill - A Claude Code skill for clean, honest dashboard UI: KPI tiles, char (github)
+3. ClickHouse: Add the `KDB` table engine and the `kdb` table function (hackernews)
+
+Full top 10, refreshed every morning from public sources (GitHub, Hacker News, DEV Community):
+https://prafullsaxena1.github.io/data-bi-trends-daily/
+
+Data on Kaggle: https://www.kaggle.com/datasets/prafullsdata/data-bi-trends-daily
+Chart on Tableau Public: https://public.tableau.com/app/profile/prafull.saxena1791/viz/DataBITrendsDaily/Top10today
+
+#DataAnalytics #BusinessIntelligence #Tableau #SQL #DataVisualization

@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://prafullsaxena1.github.io/data-bi-trends-daily/sitemap.xml
