@@ -101,11 +101,37 @@ def feed_xml(rows, date):
             % (xml_escape(TITLE), SITE_URL, xml_escape(DESC), pub, items))
 
 
+def sitemap_xml(date):
+    return ('<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'
+            "<url><loc>%s</loc><lastmod>%s</lastmod><changefreq>daily</changefreq></url>"
+            "<url><loc>%slatest.json</loc><lastmod>%s</lastmod><changefreq>daily</changefreq></url></urlset>\n"
+            % (SITE_URL, date, SITE_URL, date))
+
+
+def robots_txt():
+    return "User-agent: *\nAllow: /\nSitemap: %ssitemap.xml\n" % SITE_URL
+
+
+def post_text(rows, date):
+    """Paste-ready LinkedIn post (plain text). Posting itself stays manual."""
+    lines = ["Data & BI trends for %s: what practitioners are reading and building today." % date, ""]
+    for r in rows[:3]:
+        lines.append("%d. %s (%s)" % (int(r["rank"]), " ".join(r["title"].split())[:110], r["source"]))
+    lines += ["", "Full top 10, refreshed every morning from public sources (GitHub, Hacker News, DEV Community):",
+              SITE_URL, "",
+              "Data on Kaggle: " + KAGGLE_URL, "Chart on Tableau Public: " + TABLEAU_URL, "",
+              "#DataAnalytics #BusinessIntelligence #Tableau #SQL #DataVisualization"]
+    return "\n".join(lines) + "\n"
+
+
 def build(root, rows, date, partial):
     out = Path(root) / "docs"
     out.mkdir(exist_ok=True)
     (out / "index.html").write_text(index_html(rows, date, partial), encoding="utf-8")
     (out / "latest.json").write_text(latest_json(rows, date, partial), encoding="utf-8")
     (out / "feed.xml").write_text(feed_xml(rows, date), encoding="utf-8")
+    (out / "sitemap.xml").write_text(sitemap_xml(date), encoding="utf-8")
+    (out / "robots.txt").write_text(robots_txt(), encoding="utf-8")
+    (out / "post.txt").write_text(post_text(rows, date), encoding="utf-8")
     (out / ".nojekyll").write_text("", encoding="utf-8")
     return out
