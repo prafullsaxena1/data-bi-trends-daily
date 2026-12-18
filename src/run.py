@@ -52,9 +52,11 @@ def main(argv):
     publish.update_readme(ROOT / "README.md", rows, date, partial)
     print("wrote latest.csv (%d rows), history.csv (%d rows)" % (len(rows), total))
     try:
-        srows = skills.collect(date)
+        srows, serrs = skills.collect(date)
         n = skills.write(ROOT, srows)
-        print("skills: %d skills from '%s' (%d history rows)" % (len(srows), srows[0]["thread"], n))
+        print("skills: %d rows from %s (%d history rows)" % (len(srows), sorted({r["source"] for r in srows}), n))
+        for e in serrs:
+            print("WARN skills source failed:", e)
     except Exception as e:  # source is optional: log loudly, keep the daily run going
         print("WARN skills snapshot failed: %s" % str(e)[:200])
     site.build(ROOT, rows, date, partial)
