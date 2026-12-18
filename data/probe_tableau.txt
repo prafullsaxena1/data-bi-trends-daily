@@ -1,0 +1,32 @@
+== https://public.tableau.com/profile/api/single_workbook/DataBITrendsDaily
+{"showInProfile":true,"allowDataAccess":true,"showByline":true,"showShareOptions":true,"showTabs":false,"showToolbar":true,"showWatermark":true,"warnDataAccess":false,"id":19430605,"ownerId":6696073,"firstPublishDate":1797526639653,"lastPublishDate":1797580134414,"createdAt":1797526639657,"lastUpdateDate":1797580135098,"size":15155,"description":"Data & BI Trends, Daily","luid":"dc4af224-9e16-4176-b46b-fed7b2f64054","permalink":null,"revision":"1.1","title":"Data & BI Trends, Daily","workbookRepoUrl":"DataBITrendsDaily","extractInfo":null,"viewCount":14,"defaultViewName":"Top 10 today","defaultViewRepoUrl":"DataBITrendsDaily/sheets/Top10today","defaultViewLuid":"ab890a3c-89ea-460c-80aa-a034e914a751","authorProfileName":"prafull.saxena1791","authorDisplayName":"Prafull Saxena","externalLink":null,"numberOfFavorites":1,"attributions":[]}
+HTTP 200
+
+== https://public.tableau.com/public/apis/workbooks/DataBITrendsDaily
+
+HTTP 404
+
+== https://public.tableau.com/profile/api/prafull.saxena1791/workbook/DataBITrendsDaily
+
+HTTP 404
+
+== https://public.tableau.com/profile/api/workbook/DataBITrendsDaily
+{"defaultViewName":"Top 10 today","authorName":"Prafull Saxena","profileName":"prafull.saxena1791","viewCount":14,"lastUpdateDate":1797580135098,"title":"Data & BI Trends, Daily","blogUrl":"https://github.com/prafullsaxena1","description":"Data & BI Trends, Daily","viewInfos":[{"sheetRepoUrl":"DataBITrendsDaily/sheets/Top10today","sheetTitle":"Top 10 today"}]}
+HTTP 200
+
+== https://public.tableau.com/public/apis/oembed?url=https%3A%2F%2Fpublic.tableau.com%2Fviews%2FDataBITrendsDaily%2FTop10today
+
+HTTP 404
+
+== https://public.tableau.com/app/profile/prafull.saxena1791/viz/DataBITrendsDaily/Top10today
+<!DOCTYPE html><html lang=en><head>
+  <script type="module" crossorigin src="/app/assets/polyfills-DrXOjM9m.js"></script>
+<script id=AwsWAFScript src=https://c17315bd03da.edge.captcha-sdk.awswaf.com/c17315bd03da/jsapi.js defer></script><script charset=UTF-8 src=https://a.sfdcstatic.com/enterprise/tableau/prod/20260410/v1/oneTrust/scripttemplates/otSDKStub.js data-domain-script=2d08f29e-0ede-4e8c-997c-f7ef5be8d4e7 id=one-trust-script></script><script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-WP98PN');</script><meta charset=utf-8><link rel=icon href=/app/favicon.ico><meta name=viewport content="width=device-width,initial-scale=1"><meta name=referrer content=origin-when-cross-origin><style>:root{--lightningcss-light:initial;--lightningcss-dark: ;color-scheme:light}:root[data-theme=dark]{--lightningcss-light: ;--lightningcss-dark:initial;color-scheme:dark}@media (prefers-color-scheme:dark){:root[data-theme=system]{--lightningcss-light: ;--lightningcss-dark:initial;color-scheme:dark}}</style><script>(function () {
+        try {
+          var theme = localStorage.getItem('color_theme_chrome');
+          if (theme === 'light' || theme === 'dark' || theme === 'system') {
+            document.document
