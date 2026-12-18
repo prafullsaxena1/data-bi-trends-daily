@@ -67,15 +67,27 @@ def skills_svg(skills):
     return "".join(parts)
 
 
+SKILL_SOURCES = {
+    "hackernews": ('<a href="https://news.ycombinator.com/">Hacker News</a> "Who is hiring?"', "software-engineering heavy"),
+    "arbeitnow": ('<a href="https://www.arbeitnow.com/">Arbeitnow</a> job board (Germany/EU)', "regional sample"),
+}
+
+
 def skills_block(skills):
     if not skills:
         return ""
-    r0 = skills[0]
-    return ("<h2>Skills demand: what data and BI job posts ask for</h2>%s"
-            '<p class="meta">Share of %s data/BI/analytics-role posts that mention each skill, from the %s thread '
-            "(keyword matching, approximate). Dataset: <a href=\"%s\">Kaggle</a>.</p>"
-            % (skills_svg(skills), html.escape(str(r0["data_role_posts"])), html.escape(r0["thread"]),
-               "https://www.kaggle.com/datasets/prafullsdata/data-bi-skills-demand"))
+    out = ["<h2>Skills demand: what data and BI job posts ask for</h2>"]
+    for src in ("arbeitnow", "hackernews"):
+        grp = [r for r in skills if r.get("source", "hackernews") == src]
+        if not grp:
+            continue
+        label, note = SKILL_SOURCES[src]
+        out.append("<h3>%s</h3>%s" % (label, skills_svg(grp)))
+        out.append('<p class="meta">Share of %s data/BI/analytics-role posts that mention each skill (%s; %s; keyword matching, approximate).</p>'
+                   % (html.escape(str(grp[0]["data_role_posts"])), html.escape(grp[0]["thread"]), note))
+    out.append('<p class="meta">Dataset: <a href="https://www.kaggle.com/datasets/prafullsdata/data-bi-skills-demand">Kaggle</a>. '
+               'Job data via the free <a href="https://www.arbeitnow.com/">Arbeitnow</a> API and the Hacker News Algolia API; aggregate counts only.</p>')
+    return "".join(out)
 
 
 def index_html(rows, date, partial, skills=None):
