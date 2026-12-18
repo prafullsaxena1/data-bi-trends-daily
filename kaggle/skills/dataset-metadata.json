@@ -1,0 +1,128 @@
+{
+  "title": "Data & BI Skills Demand Daily",
+  "id": "prafullsdata/data-bi-skills-demand",
+  "subtitle": "Which data and BI skills job posts ask for, refreshed daily",
+  "description": "Counts how many job posts in the latest monthly Hacker News 'Ask HN: Who is hiring?' thread mention each data and BI skill (SQL, Python, Tableau, Power BI, dbt, Snowflake, BigQuery, Databricks, Spark, Airflow, Excel, Looker, Kafka, Postgres, ETL/ELT, dashboards, machine learning, LLM). skills_latest.csv is today's snapshot; skills_history.csv keeps every daily snapshot, so you can watch the demand move as the thread fills up. share_pct covers all posts; data_role_share_pct covers only posts that name a data/BI/analytics role. Use it to decide what to learn next. Method: case-insensitive keyword matching on public post text, so ambiguous words (for example 'spark') can over-count; treat the numbers as an approximation, not a census. Data is a self-selected sample of companies that post on Hacker News. Code and method: https://github.com/prafullsaxena1/data-bi-trends-daily . Live site: https://prafullsaxena1.github.io/data-bi-trends-daily/ . Public Hacker News Algolia API only; no employer or client data. Updated daily by GitHub Actions.",
+  "licenses": [
+    {
+      "name": "CC0-1.0"
+    }
+  ],
+  "keywords": [
+    "business",
+    "data analytics",
+    "sql",
+    "data visualization",
+    "time series analysis"
+  ],
+  "expectedUpdateFrequency": "daily",
+  "userSpecifiedSources": "Hacker News Algolia API (https://hn.algolia.com/api), monthly 'Ask HN: Who is hiring?' threads. Code: [GitHub](https://github.com/prafullsaxena1/data-bi-trends-daily).",
+  "resources": [
+    {
+      "path": "skills_latest.csv",
+      "description": "Skill mention counts from the latest 'Who is hiring?' thread, today's snapshot.",
+      "schema": {
+        "fields": [
+          {
+            "name": "date",
+            "description": "Run date (UTC), YYYY-MM-DD",
+            "type": "string"
+          },
+          {
+            "name": "thread",
+            "description": "Title of the Hacker News 'Who is hiring?' thread counted",
+            "type": "string"
+          },
+          {
+            "name": "skill",
+            "description": "Skill or tool name (keyword match, see description)",
+            "type": "string"
+          },
+          {
+            "name": "posts_with_skill",
+            "description": "Job posts in the thread that mention the skill",
+            "type": "integer"
+          },
+          {
+            "name": "total_posts",
+            "description": "All job posts counted in the thread (top-level comments)",
+            "type": "integer"
+          },
+          {
+            "name": "share_pct",
+            "description": "posts_with_skill / total_posts x 100",
+            "type": "number"
+          },
+          {
+            "name": "data_role_posts_with_skill",
+            "description": "Data/BI/analytics-role posts that mention the skill",
+            "type": "integer"
+          },
+          {
+            "name": "data_role_posts",
+            "description": "Posts whose text names a data/BI/analytics role (data analyst/engineer/scientist, analytics engineer, BI)",
+            "type": "integer"
+          },
+          {
+            "name": "data_role_share_pct",
+            "description": "data_role_posts_with_skill / data_role_posts x 100",
+            "type": "number"
+          }
+        ]
+      }
+    },
+    {
+      "path": "skills_history.csv",
+      "description": "Every daily snapshot appended, for trend analysis.",
+      "schema": {
+        "fields": [
+          {
+            "name": "date",
+            "description": "Run date (UTC), YYYY-MM-DD",
+            "type": "string"
+          },
+          {
+            "name": "thread",
+            "description": "Title of the Hacker News 'Who is hiring?' thread counted",
+            "type": "string"
+          },
+          {
+            "name": "skill",
+            "description": "Skill or tool name (keyword match, see description)",
+            "type": "string"
+          },
+          {
+            "name": "posts_with_skill",
+            "description": "Job posts in the thread that mention the skill",
+            "type": "integer"
+          },
+          {
+            "name": "total_posts",
+            "description": "All job posts counted in the thread (top-level comments)",
+            "type": "integer"
+          },
+          {
+            "name": "share_pct",
+            "description": "posts_with_skill / total_posts x 100",
+            "type": "number"
+          },
+          {
+            "name": "data_role_posts_with_skill",
+            "description": "Data/BI/analytics-role posts that mention the skill",
+            "type": "integer"
+          },
+          {
+            "name": "data_role_posts",
+            "description": "Posts whose text names a data/BI/analytics role (data analyst/engineer/scientist, analytics engineer, BI)",
+            "type": "integer"
+          },
+          {
+            "name": "data_role_share_pct",
+            "description": "data_role_posts_with_skill / data_role_posts x 100",
+            "type": "number"
+          }
+        ]
+      }
+    }
+  ]
+}
