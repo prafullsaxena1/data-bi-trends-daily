@@ -1,7 +1,7 @@
 {
-  "checked": "2026-12-18 16:51 UTC",
+  "checked": "2026-12-18 16:52 UTC",
   "stale_after_days": 2,
-  "note": "no workbook dates found; payload starts: {\"contents\": [{\"workbookRepoUrl\": \"DataBISkillsDemandWhatToLearnNext\", \"title\": \"Data & BI Skills Demand: What To Learn Next\", \"defaultViewName\": \"Sheet 1\", \"viewCount\": 6, \"numberOfFavorites\": 0, \"authorDisplayName\": \"Prafull Saxena\", \"authorProfileName\": \"prafull.saxena1791\", \"defaultViewRepoUrl\":",
+  "note": "no workbook dates found; fields: {\"workbookRepoUrl\": \"DataBISkillsDemandWhatToLearnNext\", \"defaultViewName\": \"Sheet 1\", \"viewCount\": 6, \"numberOfFavorites\": 0, \"authorDisplayName\": \"Prafull Saxena\", \"authorProfileName\": \"prafull.saxena1791\", \"defaultViewRepoUrl\": \"DataBISkillsDemandWhatToLearnNext/sheets/Sheet1\"}",
   "vizzes": [
     {
       "viz": "DataBITrendsDaily",
