@@ -12,6 +12,7 @@ SITE_URL = "https://prafullsaxena1.github.io/data-bi-trends-daily/"
 REPO_URL = "https://github.com/prafullsaxena1/data-bi-trends-daily"
 KAGGLE_URL = "https://www.kaggle.com/datasets/prafullsdata/data-bi-trends-daily"
 TABLEAU_URL = "https://public.tableau.com/app/profile/prafull.saxena1791/viz/DataBITrendsDaily/Top10today"
+SKILLS_VIZ_URL = "https://public.tableau.com/app/profile/prafull.saxena1791/viz/DataBISkillsDemandWhatToLearnNext/Sheet1"
 LINKEDIN_URL = "https://www.linkedin.com/in/prafull-saxena"
 TITLE = "Data & BI Trends, Daily: Top 10 Trending Tools and Posts"
 DESC = ("A daily top 10 of what is trending in data, BI and analytics (SQL, Tableau, Power BI, dbt, DuckDB), "
@@ -86,7 +87,7 @@ def skills_block(skills):
         out.append('<p class="meta">Share of %s data/BI/analytics-role posts that mention each skill (%s; %s; keyword matching, approximate).</p>'
                    % (html.escape(str(grp[0]["data_role_posts"])), html.escape(grp[0]["thread"]), note))
     out.append('<p class="meta">Dataset: <a href="https://www.kaggle.com/datasets/prafullsdata/data-bi-skills-demand">Kaggle</a>. '
-               'Job data via the free <a href="https://www.arbeitnow.com/">Arbeitnow</a> API and the Hacker News Algolia API; aggregate counts only.</p>')
+               'Chart: <a href="%s">Tableau Public</a>. Job data via the free <a href="https://www.arbeitnow.com/">Arbeitnow</a> API and the Hacker News Algolia API; aggregate counts only.</p>' % SKILLS_VIZ_URL)
     return "".join(out)
 
 
