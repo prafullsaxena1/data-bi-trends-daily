@@ -1,7 +1,7 @@
-Data & BI trends for 2026-12-18: what practitioners are reading and building today.
+Data & BI trends for 2026-12-19: what practitioners are reading and building today.
 
-1. One PostgreSQL Table. From 100 to 1 Billion Requests per Second. (devto)
-2. abdiraimov-otabek/dashboard-design-skill - A Claude Code skill for clean, honest dashboard UI: KPI tiles, char (github)
+1. contrastdata/lakeserve - Ultrafast, realtime SQL engine for Apache Iceberg. Faster than ClickHouse, DuckDB and (github)
+2. stackblitz/query-new - query: open source analytics agent (github)
 3. ClickHouse: Add the `KDB` table engine and the `kdb` table function (hackernews)
 
 Full top 10, refreshed every morning from public sources (GitHub, Hacker News, DEV Community):
