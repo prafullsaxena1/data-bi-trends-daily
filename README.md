@@ -7,20 +7,20 @@ By **Prafull Saxena** · [Live site](https://prafullsaxena1.github.io/data-bi-tr
 ## Today
 
 <!-- TOP10:START -->
-**Top 10 on 2026-12-19**
+**Top 10 on 2026-12-20**
 
 | # | Trend | Source | Score |
 |---|---|---|---|
-| 1 | [contrastdata/lakeserve - Ultrafast, realtime SQL engine for Apache Iceberg. Faster than ClickHouse, DuckDB and Snow](https://github.com/contrastdata/lakeserve) | github | 0.8858 |
-| 2 | [stackblitz/query-new - query: open source analytics agent](https://github.com/stackblitz/query-new) | github | 0.8417 |
-| 3 | [ClickHouse: Add the `KDB` table engine and the `kdb` table function](https://github.com/ClickHouse/ClickHouse/pull/140426) | hackernews | 0.8 |
-| 4 | [One PostgreSQL Table. From 100 to 1 Billion Requests per Second.](https://dev.to/adamthedeveloper/one-postgresql-table-from-100-to-1-billion-requests-per-second-57cl) | devto | 0.75 |
-| 5 | [hugues31/duckpad - The data transformation tool the open-source community deserves.  Build visual DuckDB pipe](https://github.com/hugues31/duckpad) | github | 0.7272 |
-| 6 | [Postgres Is Healthy. Can My Agent Use Its Database Yet?](https://dev.to/gde/postgres-is-healthy-can-my-agent-use-its-database-yet-3133) | devto | 0.717 |
-| 7 | [Deploy an Express app with PostgreSQL then verify the deployment](https://dev.to/robertpaschal/deploy-an-express-app-with-postgresql-then-verify-the-deployment-4e6) | devto | 0.6695 |
-| 8 | [GeeseLabs/goosedb - Analytical SQL engine in Rust with native .goose columnar format and Apache Iceberg suppor](https://github.com/GeeseLabs/goosedb) | github | 0.655 |
-| 9 | [duskly-jpg/data-agent - 业务 DataAgent：自然语言问数 → 自动出 SQL 和结论；四道闸+三裁判把 LLM 幻觉治理做实（ODS→ADS 分层 + 10 指标口径收口，零凭证可跑）](https://github.com/duskly-jpg/data-agent) | github | 0.6303 |
-| 10 | [Can Athena Write to an S3 Tables Table While PutRows Keeps Streaming into It? I Tested It](https://dev.to/aws-builders/can-athena-write-to-an-s3-tables-table-while-putrows-keeps-streaming-into-it-i-tested-it-4fmi) | devto | 0.4132 |
+| 1 | [Show HN: Dotplane, SQL editor with built-in data analysis](https://dotplane.ai/app) | hackernews | 1.0 |
+| 2 | [contrastdata/lakeserve - Ultrafast, realtime SQL engine for Apache Iceberg. Faster than ClickHouse, DuckDB and Snow](https://github.com/contrastdata/lakeserve) | github | 0.8915 |
+| 3 | [stackblitz/query-new - query: open source analytics agent](https://github.com/stackblitz/query-new) | github | 0.8461 |
+| 4 | [One PostgreSQL Table. From 100 to 1 Billion Requests per Second.](https://dev.to/adamthedeveloper/one-postgresql-table-from-100-to-1-billion-requests-per-second-57cl) | devto | 0.7737 |
+| 5 | [hugues31/duckpad - The data transformation tool the open-source community deserves.  Build visual DuckDB pipe](https://github.com/hugues31/duckpad) | github | 0.7416 |
+| 6 | [Postgres Is Healthy. Can My Agent Use Its Database Yet?](https://dev.to/gde/postgres-is-healthy-can-my-agent-use-its-database-yet-3133) | devto | 0.7305 |
+| 7 | [GeeseLabs/goosedb - Analytical SQL engine in Rust with native .goose columnar format and Apache Iceberg suppor](https://github.com/GeeseLabs/goosedb) | github | 0.6658 |
+| 8 | [duskly-jpg/data-agent - 业务 DataAgent：自然语言问数 → 自动出 SQL 和结论；四道闸+三裁判把 LLM 幻觉治理做实（ODS→ADS 分层 + 10 指标口径收口，零凭证可跑）](https://github.com/duskly-jpg/data-agent) | github | 0.6344 |
+| 9 | [Deploy an Express app with PostgreSQL then verify the deployment](https://dev.to/robertpaschal/deploy-an-express-app-with-postgresql-then-verify-the-deployment-4e6) | devto | 0.6309 |
+| 10 | [Thread level Memory for AI Agents with Langchain, Aurora Postgres, and Amazon Bedrock](https://dev.to/aws-builders/langchain-memory-with-aws-aurora-postgres-377o) | devto | 0.5943 |
 <!-- TOP10:END -->
 
 ## How the ranking works
