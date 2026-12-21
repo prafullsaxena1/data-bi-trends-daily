@@ -132,22 +132,22 @@ date,source,thread,skill,posts_with_skill,total_posts,share_pct,data_role_posts_
 2026-12-21,hackernews,Ask HN: Who is hiring? (December 2026),Power BI,0,229,0.0,0,17,0.0
 2026-12-21,hackernews,Ask HN: Who is hiring? (December 2026),Redshift,0,229,0.0,0,17,0.0
 2026-12-21,hackernews,Ask HN: Who is hiring? (December 2026),Tableau,0,229,0.0,0,17,0.0
-2026-12-21,arbeitnow,"Arbeitnow job board (Germany/EU), latest 1200 jobs",Python,197,1200,16.4,51,104,49.0
-2026-12-21,arbeitnow,"Arbeitnow job board (Germany/EU), latest 1200 jobs",LLM,110,1200,9.2,18,104,17.3
-2026-12-21,arbeitnow,"Arbeitnow job board (Germany/EU), latest 1200 jobs",Machine learning,90,1200,7.5,24,104,23.1
-2026-12-21,arbeitnow,"Arbeitnow job board (Germany/EU), latest 1200 jobs",SQL,86,1200,7.2,37,104,35.6
-2026-12-21,arbeitnow,"Arbeitnow job board (Germany/EU), latest 1200 jobs",Excel,79,1200,6.6,9,104,8.7
-2026-12-21,arbeitnow,"Arbeitnow job board (Germany/EU), latest 1200 jobs",Postgres,44,1200,3.7,11,104,10.6
-2026-12-21,arbeitnow,"Arbeitnow job board (Germany/EU), latest 1200 jobs",Dashboards,40,1200,3.3,10,104,9.6
-2026-12-21,arbeitnow,"Arbeitnow job board (Germany/EU), latest 1200 jobs",ETL/ELT,37,1200,3.1,23,104,22.1
-2026-12-21,arbeitnow,"Arbeitnow job board (Germany/EU), latest 1200 jobs",Kafka,28,1200,2.3,10,104,9.6
-2026-12-21,arbeitnow,"Arbeitnow job board (Germany/EU), latest 1200 jobs",Snowflake,21,1200,1.8,10,104,9.6
-2026-12-21,arbeitnow,"Arbeitnow job board (Germany/EU), latest 1200 jobs",Databricks,18,1200,1.5,13,104,12.5
-2026-12-21,arbeitnow,"Arbeitnow job board (Germany/EU), latest 1200 jobs",Spark,18,1200,1.5,9,104,8.7
-2026-12-21,arbeitnow,"Arbeitnow job board (Germany/EU), latest 1200 jobs",Airflow,13,1200,1.1,11,104,10.6
-2026-12-21,arbeitnow,"Arbeitnow job board (Germany/EU), latest 1200 jobs",Power BI,13,1200,1.1,8,104,7.7
-2026-12-21,arbeitnow,"Arbeitnow job board (Germany/EU), latest 1200 jobs",Tableau,13,1200,1.1,8,104,7.7
-2026-12-21,arbeitnow,"Arbeitnow job board (Germany/EU), latest 1200 jobs",dbt,12,1200,1.0,11,104,10.6
-2026-12-21,arbeitnow,"Arbeitnow job board (Germany/EU), latest 1200 jobs",BigQuery,11,1200,0.9,9,104,8.7
-2026-12-21,arbeitnow,"Arbeitnow job board (Germany/EU), latest 1200 jobs",Looker,7,1200,0.6,3,104,2.9
-2026-12-21,arbeitnow,"Arbeitnow job board (Germany/EU), latest 1200 jobs",Redshift,0,1200,0.0,0,104,0.0
+2026-12-21,arbeitnow,"Arbeitnow job board (Germany/EU), latest 1200 jobs",Python,204,1200,17.0,58,112,51.8
+2026-12-21,arbeitnow,"Arbeitnow job board (Germany/EU), latest 1200 jobs",LLM,116,1200,9.7,20,112,17.9
+2026-12-21,arbeitnow,"Arbeitnow job board (Germany/EU), latest 1200 jobs",Machine learning,100,1200,8.3,34,112,30.4
+2026-12-21,arbeitnow,"Arbeitnow job board (Germany/EU), latest 1200 jobs",SQL,84,1200,7.0,37,112,33.0
+2026-12-21,arbeitnow,"Arbeitnow job board (Germany/EU), latest 1200 jobs",Excel,79,1200,6.6,11,112,9.8
+2026-12-21,arbeitnow,"Arbeitnow job board (Germany/EU), latest 1200 jobs",Postgres,47,1200,3.9,12,112,10.7
+2026-12-21,arbeitnow,"Arbeitnow job board (Germany/EU), latest 1200 jobs",Dashboards,40,1200,3.3,9,112,8.0
+2026-12-21,arbeitnow,"Arbeitnow job board (Germany/EU), latest 1200 jobs",ETL/ELT,36,1200,3.0,22,112,19.6
+2026-12-21,arbeitnow,"Arbeitnow job board (Germany/EU), latest 1200 jobs",Kafka,28,1200,2.3,10,112,8.9
+2026-12-21,arbeitnow,"Arbeitnow job board (Germany/EU), latest 1200 jobs",Snowflake,25,1200,2.1,13,112,11.6
+2026-12-21,arbeitnow,"Arbeitnow job board (Germany/EU), latest 1200 jobs",Databricks,21,1200,1.8,16,112,14.3
+2026-12-21,arbeitnow,"Arbeitnow job board (Germany/EU), latest 1200 jobs",Spark,20,1200,1.7,9,112,8.0
+2026-12-21,arbeitnow,"Arbeitnow job board (Germany/EU), latest 1200 jobs",Airflow,15,1200,1.2,13,112,11.6
+2026-12-21,arbeitnow,"Arbeitnow job board (Germany/EU), latest 1200 jobs",dbt,14,1200,1.2,13,112,11.6
+2026-12-21,arbeitnow,"Arbeitnow job board (Germany/EU), latest 1200 jobs",BigQuery,12,1200,1.0,10,112,8.9
+2026-12-21,arbeitnow,"Arbeitnow job board (Germany/EU), latest 1200 jobs",Tableau,11,1200,0.9,7,112,6.2
+2026-12-21,arbeitnow,"Arbeitnow job board (Germany/EU), latest 1200 jobs",Power BI,10,1200,0.8,6,112,5.4
+2026-12-21,arbeitnow,"Arbeitnow job board (Germany/EU), latest 1200 jobs",Looker,6,1200,0.5,2,112,1.8
+2026-12-21,arbeitnow,"Arbeitnow job board (Germany/EU), latest 1200 jobs",Redshift,0,1200,0.0,0,112,0.0

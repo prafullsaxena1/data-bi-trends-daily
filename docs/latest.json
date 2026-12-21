@@ -9,9 +9,9 @@
       "title": "hugues31/duckpad - The data transformation tool the open-source community deserves.  Build visual DuckDB pipe",
       "source": "github",
       "url": "https://github.com/hugues31/duckpad",
-      "score": 0.8621,
+      "score": 0.8645,
       "points": 470,
-      "momentum": 8.274,
+      "momentum": 8.239,
       "topic": "duckdb"
     },
     {
@@ -22,29 +22,29 @@
       "url": "https://github.com/contrastdata/lakeserve",
       "score": 0.8066,
       "points": 169,
-      "momentum": 9.455,
+      "momentum": 9.33,
       "topic": "sql"
     },
     {
       "date": "2026-12-21",
       "rank": 3,
-      "title": "My Thoughts on the Rust Rewrite of Postgres",
-      "source": "hackernews",
-      "url": "https://philippemnoel.posthaven.com/my-thoughts-on-the-rust-rewrite-of-postgres",
+      "title": "Postgres Is Healthy. Can My Agent Use Its Database Yet?",
+      "source": "devto",
+      "url": "https://dev.to/gde/postgres-is-healthy-can-my-agent-use-its-database-yet-3133",
       "score": 0.8,
-      "points": 16,
-      "momentum": 54.231,
+      "points": 27,
+      "momentum": 9.801,
       "topic": ""
     },
     {
       "date": "2026-12-21",
       "rank": 4,
-      "title": "Postgres Is Healthy. Can My Agent Use Its Database Yet?",
-      "source": "devto",
-      "url": "https://dev.to/gde/postgres-is-healthy-can-my-agent-use-its-database-yet-3133",
-      "score": 0.7717,
-      "points": 26,
-      "momentum": 10.336,
+      "title": "My Thoughts on the Rust Rewrite of Postgres",
+      "source": "hackernews",
+      "url": "https://philippemnoel.posthaven.com/my-thoughts-on-the-rust-rewrite-of-postgres",
+      "score": 0.8,
+      "points": 18,
+      "momentum": 33.695,
       "topic": ""
     },
     {
@@ -53,9 +53,9 @@
       "title": "stackblitz/query-new - query: open source analytics agent",
       "source": "github",
       "url": "https://github.com/stackblitz/query-new",
-      "score": 0.7421,
+      "score": 0.7385,
       "points": 87,
-      "momentum": 9.326,
+      "momentum": 9.093,
       "topic": "sql"
     },
     {
@@ -64,9 +64,9 @@
       "title": "One PostgreSQL Table. From 100 to 1 Billion Requests per Second.",
       "source": "devto",
       "url": "https://dev.to/adamthedeveloper/one-postgresql-table-from-100-to-1-billion-requests-per-second-57cl",
-      "score": 0.6804,
-      "points": 24,
-      "momentum": 4.299,
+      "score": 0.6956,
+      "points": 25,
+      "momentum": 4.294,
       "topic": "sql"
     },
     {
@@ -75,9 +75,9 @@
       "title": "GeeseLabs/goosedb - Analytical SQL engine in Rust with native .goose columnar format and Apache Iceberg suppor",
       "source": "github",
       "url": "https://github.com/GeeseLabs/goosedb",
-      "score": 0.5773,
-      "points": 96,
-      "momentum": 3.912,
+      "score": 0.5867,
+      "points": 100,
+      "momentum": 4.035,
       "topic": "sql"
     },
     {
@@ -86,9 +86,9 @@
       "title": "Deploy an Express app with PostgreSQL then verify the deployment",
       "source": "devto",
       "url": "https://dev.to/robertpaschal/deploy-an-express-app-with-postgresql-then-verify-the-deployment-4e6",
-      "score": 0.5474,
+      "score": 0.5457,
       "points": 13,
-      "momentum": 5.047,
+      "momentum": 4.618,
       "topic": "sql"
     },
     {
@@ -97,9 +97,9 @@
       "title": "duskly-jpg/data-agent - 业务 DataAgent：自然语言问数 → 自动出 SQL 和结论；四道闸+三裁判把 LLM 幻觉治理做实（ODS→ADS 分层 + 10 指标口径收口，零凭证可跑）",
       "source": "github",
       "url": "https://github.com/duskly-jpg/data-agent",
-      "score": 0.5454,
-      "points": 105,
-      "momentum": 2.664,
+      "score": 0.5443,
+      "points": 104,
+      "momentum": 2.623,
       "topic": "sql"
     },
     {
@@ -108,9 +108,9 @@
       "title": "Understanding compression trade-offs with Apache Parquet and DuckDB",
       "source": "devto",
       "url": "https://dev.to/nishikantaray/understanding-compression-trade-offs-with-apache-parquet-and-duckdb-5ccf",
-      "score": 0.5,
+      "score": 0.4176,
       "points": 5,
-      "momentum": 11.338,
+      "momentum": 7.351,
       "topic": "duckdb"
     }
   ]
