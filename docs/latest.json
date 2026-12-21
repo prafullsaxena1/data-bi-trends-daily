@@ -22,7 +22,7 @@
       "url": "https://github.com/contrastdata/lakeserve",
       "score": 0.8066,
       "points": 169,
-      "momentum": 9.33,
+      "momentum": 9.329,
       "topic": "sql"
     },
     {
@@ -33,7 +33,7 @@
       "url": "https://dev.to/gde/postgres-is-healthy-can-my-agent-use-its-database-yet-3133",
       "score": 0.8,
       "points": 27,
-      "momentum": 9.801,
+      "momentum": 9.789,
       "topic": ""
     },
     {
@@ -44,7 +44,7 @@
       "url": "https://philippemnoel.posthaven.com/my-thoughts-on-the-rust-rewrite-of-postgres",
       "score": 0.8,
       "points": 18,
-      "momentum": 33.695,
+      "momentum": 33.485,
       "topic": ""
     },
     {
@@ -53,9 +53,9 @@
       "title": "stackblitz/query-new - query: open source analytics agent",
       "source": "github",
       "url": "https://github.com/stackblitz/query-new",
-      "score": 0.7385,
+      "score": 0.7384,
       "points": 87,
-      "momentum": 9.093,
+      "momentum": 9.09,
       "topic": "sql"
     },
     {
@@ -66,7 +66,7 @@
       "url": "https://dev.to/adamthedeveloper/one-postgresql-table-from-100-to-1-billion-requests-per-second-57cl",
       "score": 0.6956,
       "points": 25,
-      "momentum": 4.294,
+      "momentum": 4.291,
       "topic": "sql"
     },
     {
@@ -88,7 +88,7 @@
       "url": "https://dev.to/robertpaschal/deploy-an-express-app-with-postgresql-then-verify-the-deployment-4e6",
       "score": 0.5457,
       "points": 13,
-      "momentum": 4.618,
+      "momentum": 4.613,
       "topic": "sql"
     },
     {
@@ -108,9 +108,9 @@
       "title": "Understanding compression trade-offs with Apache Parquet and DuckDB",
       "source": "devto",
       "url": "https://dev.to/nishikantaray/understanding-compression-trade-offs-with-apache-parquet-and-duckdb-5ccf",
-      "score": 0.4176,
+      "score": 0.4167,
       "points": 5,
-      "momentum": 7.351,
+      "momentum": 7.315,
       "topic": "duckdb"
     }
   ]
