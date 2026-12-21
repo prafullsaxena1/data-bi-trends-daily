@@ -95,6 +95,31 @@ jobs:
           kaggle datasets metadata -p kaggle_remote prafullsdata/data-bi-trends-daily > kaggle_remote/out.txt 2>&1 || true
           tail -3 kaggle_remote/out.txt
           if [ -f kaggle_remote/dataset-metadata.json ]; then cp kaggle_remote/dataset-metadata.json data/kaggle_remote_metadata.json; fi
+      - name: Kaggle health check (cover, score, notebook)
+        if: env.KAGGLE_API_TOKEN != ''
+        continue-on-error: true
+        run: |
+          kaggle kernels status prafullsdata/data-bi-trends-daily-top-10 > data/kaggle_notebook_status.txt 2>&1 || true
+          python3 - <<'PY'
+          import json, sys
+          problems = []
+          try:
+              m = json.load(open("data/kaggle_remote_metadata.json"))["info"]
+              if m.get("usabilityRating", 0) < 0.9:
+                  problems.append("usability score %.2f below 0.90" % m.get("usabilityRating", 0))
+          except Exception as e:
+              problems.append("dataset metadata unreadable: %s" % e)
+          upd = open("data/kaggle_update_out.txt").read() if __import__("os").path.exists("data/kaggle_update_out.txt") else ""
+          if "Upload successful: dataset-cover-image.png" not in upd:
+              problems.append("cover image upload not confirmed in today's run")
+          nb = open("data/kaggle_notebook_status.txt").read().lower()
+          if "complete" not in nb:
+              problems.append("notebook status: " + nb.strip()[:120])
+          json.dump({"problems": problems}, open("data/kaggle_check.json", "w"))
+          print("Kaggle check:", problems or "OK")
+          if problems:
+              print("::warning::Kaggle check: " + "; ".join(problems))
+          PY
       - name: Commit status files
         run: |
           git config user.name "Prafull Saxena"
