@@ -38,3 +38,13 @@ date,rank,title,source,url,score,points,momentum,topic
 2026-12-20,8,duskly-jpg/data-agent - 业务 DataAgent：自然语言问数 → 自动出 SQL 和结论；四道闸+三裁判把 LLM 幻觉治理做实（ODS→ADS 分层 + 10 指标口径收口，零凭证可跑）,github,https://github.com/duskly-jpg/data-agent,0.6344,102,2.656,sql
 2026-12-20,9,Deploy an Express app with PostgreSQL then verify the deployment,devto,https://dev.to/robertpaschal/deploy-an-express-app-with-postgresql-then-verify-the-deployment-4e6,0.6309,12,7.651,sql
 2026-12-20,10,"Thread level Memory for AI Agents with Langchain, Aurora Postgres, and Amazon Bedrock",devto,https://dev.to/aws-builders/langchain-memory-with-aws-aurora-postgres-377o,0.5943,11,18.708,
+2026-12-21,1,hugues31/duckpad - The data transformation tool the open-source community deserves.  Build visual DuckDB pipe,github,https://github.com/hugues31/duckpad,0.8621,470,8.274,duckdb
+2026-12-21,2,"contrastdata/lakeserve - Ultrafast, realtime SQL engine for Apache Iceberg. Faster than ClickHouse, DuckDB and Snow",github,https://github.com/contrastdata/lakeserve,0.8066,169,9.455,sql
+2026-12-21,3,My Thoughts on the Rust Rewrite of Postgres,hackernews,https://philippemnoel.posthaven.com/my-thoughts-on-the-rust-rewrite-of-postgres,0.8,16,54.231,
+2026-12-21,4,Postgres Is Healthy. Can My Agent Use Its Database Yet?,devto,https://dev.to/gde/postgres-is-healthy-can-my-agent-use-its-database-yet-3133,0.7717,26,10.336,
+2026-12-21,5,stackblitz/query-new - query: open source analytics agent,github,https://github.com/stackblitz/query-new,0.7421,87,9.326,sql
+2026-12-21,6,One PostgreSQL Table. From 100 to 1 Billion Requests per Second.,devto,https://dev.to/adamthedeveloper/one-postgresql-table-from-100-to-1-billion-requests-per-second-57cl,0.6804,24,4.299,sql
+2026-12-21,7,GeeseLabs/goosedb - Analytical SQL engine in Rust with native .goose columnar format and Apache Iceberg suppor,github,https://github.com/GeeseLabs/goosedb,0.5773,96,3.912,sql
+2026-12-21,8,Deploy an Express app with PostgreSQL then verify the deployment,devto,https://dev.to/robertpaschal/deploy-an-express-app-with-postgresql-then-verify-the-deployment-4e6,0.5474,13,5.047,sql
+2026-12-21,9,duskly-jpg/data-agent - 业务 DataAgent：自然语言问数 → 自动出 SQL 和结论；四道闸+三裁判把 LLM 幻觉治理做实（ODS→ADS 分层 + 10 指标口径收口，零凭证可跑）,github,https://github.com/duskly-jpg/data-agent,0.5454,105,2.664,sql
+2026-12-21,10,Understanding compression trade-offs with Apache Parquet and DuckDB,devto,https://dev.to/nishikantaray/understanding-compression-trade-offs-with-apache-parquet-and-duckdb-5ccf,0.5,5,11.338,duckdb
