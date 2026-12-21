@@ -99,7 +99,11 @@ jobs:
         if: env.KAGGLE_API_TOKEN != ''
         continue-on-error: true
         run: |
-          kaggle kernels status prafullsdata/data-bi-trends-daily-top-10 > data/kaggle_notebook_status.txt 2>&1 || true
+          for i in 1 2 3 4 5 6 7 8 9; do
+            kaggle kernels status prafullsdata/data-bi-trends-daily-top-10 > data/kaggle_notebook_status.txt 2>&1 || true
+            grep -qiE "complete|error|cancel" data/kaggle_notebook_status.txt && break
+            sleep 20
+          done
           python3 - <<'PY'
           import json, sys
           problems = []
