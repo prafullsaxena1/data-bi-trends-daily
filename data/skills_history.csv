@@ -151,3 +151,41 @@ date,source,thread,skill,posts_with_skill,total_posts,share_pct,data_role_posts_
 2026-12-21,arbeitnow,"Arbeitnow job board (Germany/EU), latest 1200 jobs",Power BI,10,1200,0.8,6,112,5.4
 2026-12-21,arbeitnow,"Arbeitnow job board (Germany/EU), latest 1200 jobs",Looker,6,1200,0.5,2,112,1.8
 2026-12-21,arbeitnow,"Arbeitnow job board (Germany/EU), latest 1200 jobs",Redshift,0,1200,0.0,0,112,0.0
+2026-12-22,hackernews,Ask HN: Who is hiring? (December 2026),Python,59,228,25.9,7,17,41.2
+2026-12-22,hackernews,Ask HN: Who is hiring? (December 2026),Postgres,43,228,18.9,3,17,17.6
+2026-12-22,hackernews,Ask HN: Who is hiring? (December 2026),LLM,38,228,16.7,4,17,23.5
+2026-12-22,hackernews,Ask HN: Who is hiring? (December 2026),Machine learning,37,228,16.2,7,17,41.2
+2026-12-22,hackernews,Ask HN: Who is hiring? (December 2026),SQL,14,228,6.1,4,17,23.5
+2026-12-22,hackernews,Ask HN: Who is hiring? (December 2026),ETL/ELT,8,228,3.5,5,17,29.4
+2026-12-22,hackernews,Ask HN: Who is hiring? (December 2026),Snowflake,5,228,2.2,3,17,17.6
+2026-12-22,hackernews,Ask HN: Who is hiring? (December 2026),Dashboards,4,228,1.8,0,17,0.0
+2026-12-22,hackernews,Ask HN: Who is hiring? (December 2026),Excel,4,228,1.8,0,17,0.0
+2026-12-22,hackernews,Ask HN: Who is hiring? (December 2026),Kafka,3,228,1.3,1,17,5.9
+2026-12-22,hackernews,Ask HN: Who is hiring? (December 2026),Databricks,2,228,0.9,1,17,5.9
+2026-12-22,hackernews,Ask HN: Who is hiring? (December 2026),Spark,2,228,0.9,0,17,0.0
+2026-12-22,hackernews,Ask HN: Who is hiring? (December 2026),dbt,2,228,0.9,1,17,5.9
+2026-12-22,hackernews,Ask HN: Who is hiring? (December 2026),Airflow,1,228,0.4,0,17,0.0
+2026-12-22,hackernews,Ask HN: Who is hiring? (December 2026),BigQuery,1,228,0.4,0,17,0.0
+2026-12-22,hackernews,Ask HN: Who is hiring? (December 2026),Looker,0,228,0.0,0,17,0.0
+2026-12-22,hackernews,Ask HN: Who is hiring? (December 2026),Power BI,0,228,0.0,0,17,0.0
+2026-12-22,hackernews,Ask HN: Who is hiring? (December 2026),Redshift,0,228,0.0,0,17,0.0
+2026-12-22,hackernews,Ask HN: Who is hiring? (December 2026),Tableau,0,228,0.0,0,17,0.0
+2026-12-22,arbeitnow,"Arbeitnow job board (Germany/EU), latest 1185 jobs",Python,183,1185,15.4,56,121,46.3
+2026-12-22,arbeitnow,"Arbeitnow job board (Germany/EU), latest 1185 jobs",LLM,114,1185,9.6,20,121,16.5
+2026-12-22,arbeitnow,"Arbeitnow job board (Germany/EU), latest 1185 jobs",Machine learning,104,1185,8.8,40,121,33.1
+2026-12-22,arbeitnow,"Arbeitnow job board (Germany/EU), latest 1185 jobs",SQL,86,1185,7.3,42,121,34.7
+2026-12-22,arbeitnow,"Arbeitnow job board (Germany/EU), latest 1185 jobs",Excel,83,1185,7.0,8,121,6.6
+2026-12-22,arbeitnow,"Arbeitnow job board (Germany/EU), latest 1185 jobs",Postgres,44,1185,3.7,7,121,5.8
+2026-12-22,arbeitnow,"Arbeitnow job board (Germany/EU), latest 1185 jobs",Dashboards,39,1185,3.3,8,121,6.6
+2026-12-22,arbeitnow,"Arbeitnow job board (Germany/EU), latest 1185 jobs",Kafka,35,1185,3.0,16,121,13.2
+2026-12-22,arbeitnow,"Arbeitnow job board (Germany/EU), latest 1185 jobs",ETL/ELT,34,1185,2.9,21,121,17.4
+2026-12-22,arbeitnow,"Arbeitnow job board (Germany/EU), latest 1185 jobs",Spark,24,1185,2.0,11,121,9.1
+2026-12-22,arbeitnow,"Arbeitnow job board (Germany/EU), latest 1185 jobs",Snowflake,23,1185,1.9,11,121,9.1
+2026-12-22,arbeitnow,"Arbeitnow job board (Germany/EU), latest 1185 jobs",Databricks,19,1185,1.6,16,121,13.2
+2026-12-22,arbeitnow,"Arbeitnow job board (Germany/EU), latest 1185 jobs",BigQuery,13,1185,1.1,9,121,7.4
+2026-12-22,arbeitnow,"Arbeitnow job board (Germany/EU), latest 1185 jobs",Power BI,13,1185,1.1,6,121,5.0
+2026-12-22,arbeitnow,"Arbeitnow job board (Germany/EU), latest 1185 jobs",dbt,12,1185,1.0,11,121,9.1
+2026-12-22,arbeitnow,"Arbeitnow job board (Germany/EU), latest 1185 jobs",Airflow,10,1185,0.8,7,121,5.8
+2026-12-22,arbeitnow,"Arbeitnow job board (Germany/EU), latest 1185 jobs",Looker,9,1185,0.8,3,121,2.5
+2026-12-22,arbeitnow,"Arbeitnow job board (Germany/EU), latest 1185 jobs",Tableau,6,1185,0.5,4,121,3.3
+2026-12-22,arbeitnow,"Arbeitnow job board (Germany/EU), latest 1185 jobs",Redshift,0,1185,0.0,0,121,0.0

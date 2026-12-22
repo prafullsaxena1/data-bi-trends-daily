@@ -7,20 +7,20 @@ By **Prafull Saxena** · [Live site](https://prafullsaxena1.github.io/data-bi-tr
 ## Today
 
 <!-- TOP10:START -->
-**Top 10 on 2026-12-21**
+**Top 10 on 2026-12-22**
 
 | # | Trend | Source | Score |
 |---|---|---|---|
-| 1 | [hugues31/duckpad - The data transformation tool the open-source community deserves.  Build visual DuckDB pipe](https://github.com/hugues31/duckpad) | github | 0.8645 |
+| 1 | [hugues31/duckpad - The data transformation tool the open-source community deserves.  Build visual DuckDB pipe](https://github.com/hugues31/duckpad) | github | 0.8721 |
 | 2 | [contrastdata/lakeserve - Ultrafast, realtime SQL engine for Apache Iceberg. Faster than ClickHouse, DuckDB and Snow](https://github.com/contrastdata/lakeserve) | github | 0.8066 |
-| 3 | [Postgres Is Healthy. Can My Agent Use Its Database Yet?](https://dev.to/gde/postgres-is-healthy-can-my-agent-use-its-database-yet-3133) | devto | 0.8 |
-| 4 | [My Thoughts on the Rust Rewrite of Postgres](https://philippemnoel.posthaven.com/my-thoughts-on-the-rust-rewrite-of-postgres) | hackernews | 0.8 |
-| 5 | [stackblitz/query-new - query: open source analytics agent](https://github.com/stackblitz/query-new) | github | 0.7384 |
-| 6 | [One PostgreSQL Table. From 100 to 1 Billion Requests per Second.](https://dev.to/adamthedeveloper/one-postgresql-table-from-100-to-1-billion-requests-per-second-57cl) | devto | 0.6956 |
-| 7 | [GeeseLabs/goosedb - Analytical SQL engine in Rust with native .goose columnar format and Apache Iceberg suppor](https://github.com/GeeseLabs/goosedb) | github | 0.5867 |
-| 8 | [Deploy an Express app with PostgreSQL then verify the deployment](https://dev.to/robertpaschal/deploy-an-express-app-with-postgresql-then-verify-the-deployment-4e6) | devto | 0.5457 |
-| 9 | [duskly-jpg/data-agent - 业务 DataAgent：自然语言问数 → 自动出 SQL 和结论；四道闸+三裁判把 LLM 幻觉治理做实（ODS→ADS 分层 + 10 指标口径收口，零凭证可跑）](https://github.com/duskly-jpg/data-agent) | github | 0.5443 |
-| 10 | [Understanding compression trade-offs with Apache Parquet and DuckDB](https://dev.to/nishikantaray/understanding-compression-trade-offs-with-apache-parquet-and-duckdb-5ccf) | devto | 0.4167 |
+| 3 | [My Thoughts on the Rust Rewrite of Postgres](https://philippemnoel.posthaven.com/my-thoughts-on-the-rust-rewrite-of-postgres) | hackernews | 0.8 |
+| 4 | [stackblitz/query-new - query: open source analytics agent](https://github.com/stackblitz/query-new) | github | 0.7325 |
+| 5 | [How to Run a Postgres Job Queue Alongside an Axum API](https://dev.to/encore/how-to-run-a-postgres-job-queue-alongside-an-axum-api-8pf) | devto | 0.7181 |
+| 6 | [One PostgreSQL Table. From 100 to 1 Billion Requests per Second.](https://dev.to/adamthedeveloper/one-postgresql-table-from-100-to-1-billion-requests-per-second-57cl) | devto | 0.5928 |
+| 7 | [GeeseLabs/goosedb - Analytical SQL engine in Rust with native .goose columnar format and Apache Iceberg suppor](https://github.com/GeeseLabs/goosedb) | github | 0.5881 |
+| 8 | [How to Retry a FastAPI Background Job Without Duplicating a Write](https://dev.to/encore/how-to-retry-a-fastapi-background-job-without-duplicating-a-write-54d2) | devto | 0.5601 |
+| 9 | [duskly-jpg/data-agent - 业务 DataAgent：自然语言问数 → 自动出 SQL 和结论；四道闸+三裁判把 LLM 幻觉治理做实（ODS→ADS 分层 + 10 指标口径收口，零凭证可跑）](https://github.com/duskly-jpg/data-agent) | github | 0.5546 |
+| 10 | [Postgres Is Healthy. Can My Agent Use Its Database Yet?](https://dev.to/gde/postgres-is-healthy-can-my-agent-use-its-database-yet-3133) | devto | 0.5485 |
 <!-- TOP10:END -->
 
 ## How the ranking works

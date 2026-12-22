@@ -1,8 +1,8 @@
-Data & BI trends for 2026-12-21: what practitioners are reading and building today.
+Data & BI trends for 2026-12-22: what practitioners are reading and building today.
 
 1. hugues31/duckpad - The data transformation tool the open-source community deserves. Build visual DuckDB pipe (github)
 2. contrastdata/lakeserve - Ultrafast, realtime SQL engine for Apache Iceberg. Faster than ClickHouse, DuckDB and (github)
-3. Postgres Is Healthy. Can My Agent Use Its Database Yet? (devto)
+3. My Thoughts on the Rust Rewrite of Postgres (hackernews)
 
 Full top 10, refreshed every morning from public sources (GitHub, Hacker News, DEV Community):
 https://prafullsaxena1.github.io/data-bi-trends-daily/

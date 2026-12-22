@@ -1,11 +1,11 @@
 date,rank,title,source,url,score,points,momentum,topic
-2026-12-21,1,hugues31/duckpad - The data transformation tool the open-source community deserves.  Build visual DuckDB pipe,github,https://github.com/hugues31/duckpad,0.8645,470,8.239,duckdb
-2026-12-21,2,"contrastdata/lakeserve - Ultrafast, realtime SQL engine for Apache Iceberg. Faster than ClickHouse, DuckDB and Snow",github,https://github.com/contrastdata/lakeserve,0.8066,169,9.329,sql
-2026-12-21,3,Postgres Is Healthy. Can My Agent Use Its Database Yet?,devto,https://dev.to/gde/postgres-is-healthy-can-my-agent-use-its-database-yet-3133,0.8,27,9.789,
-2026-12-21,4,My Thoughts on the Rust Rewrite of Postgres,hackernews,https://philippemnoel.posthaven.com/my-thoughts-on-the-rust-rewrite-of-postgres,0.8,18,33.485,
-2026-12-21,5,stackblitz/query-new - query: open source analytics agent,github,https://github.com/stackblitz/query-new,0.7384,87,9.09,sql
-2026-12-21,6,One PostgreSQL Table. From 100 to 1 Billion Requests per Second.,devto,https://dev.to/adamthedeveloper/one-postgresql-table-from-100-to-1-billion-requests-per-second-57cl,0.6956,25,4.291,sql
-2026-12-21,7,GeeseLabs/goosedb - Analytical SQL engine in Rust with native .goose columnar format and Apache Iceberg suppor,github,https://github.com/GeeseLabs/goosedb,0.5867,100,4.035,sql
-2026-12-21,8,Deploy an Express app with PostgreSQL then verify the deployment,devto,https://dev.to/robertpaschal/deploy-an-express-app-with-postgresql-then-verify-the-deployment-4e6,0.5457,13,4.613,sql
-2026-12-21,9,duskly-jpg/data-agent - 业务 DataAgent：自然语言问数 → 自动出 SQL 和结论；四道闸+三裁判把 LLM 幻觉治理做实（ODS→ADS 分层 + 10 指标口径收口，零凭证可跑）,github,https://github.com/duskly-jpg/data-agent,0.5443,104,2.623,sql
-2026-12-21,10,Understanding compression trade-offs with Apache Parquet and DuckDB,devto,https://dev.to/nishikantaray/understanding-compression-trade-offs-with-apache-parquet-and-duckdb-5ccf,0.4167,5,7.315,duckdb
+2026-12-22,1,hugues31/duckpad - The data transformation tool the open-source community deserves.  Build visual DuckDB pipe,github,https://github.com/hugues31/duckpad,0.8721,470,8.131,duckdb
+2026-12-22,2,"contrastdata/lakeserve - Ultrafast, realtime SQL engine for Apache Iceberg. Faster than ClickHouse, DuckDB and Snow",github,https://github.com/contrastdata/lakeserve,0.8066,169,8.955,sql
+2026-12-22,3,My Thoughts on the Rust Rewrite of Postgres,hackernews,https://philippemnoel.posthaven.com/my-thoughts-on-the-rust-rewrite-of-postgres,0.8,21,16.221,
+2026-12-22,4,stackblitz/query-new - query: open source analytics agent,github,https://github.com/stackblitz/query-new,0.7325,88,8.52,sql
+2026-12-22,5,How to Run a Postgres Job Queue Alongside an Axum API,devto,https://dev.to/encore/how-to-run-a-postgres-job-queue-alongside-an-axum-api-8pf,0.7181,20,45.516,
+2026-12-22,6,One PostgreSQL Table. From 100 to 1 Billion Requests per Second.,devto,https://dev.to/adamthedeveloper/one-postgresql-table-from-100-to-1-billion-requests-per-second-57cl,0.5928,25,3.798,sql
+2026-12-22,7,GeeseLabs/goosedb - Analytical SQL engine in Rust with native .goose columnar format and Apache Iceberg suppor,github,https://github.com/GeeseLabs/goosedb,0.5881,100,3.915,sql
+2026-12-22,8,How to Retry a FastAPI Background Job Without Duplicating a Write,devto,https://dev.to/encore/how-to-retry-a-fastapi-background-job-without-duplicating-a-write-54d2,0.5601,15,32.245,
+2026-12-22,9,duskly-jpg/data-agent - 业务 DataAgent：自然语言问数 → 自动出 SQL 和结论；四道闸+三裁判把 LLM 幻觉治理做实（ODS→ADS 分层 + 10 指标口径收口，零凭证可跑）,github,https://github.com/duskly-jpg/data-agent,0.5546,109,2.697,sql
+2026-12-22,10,Postgres Is Healthy. Can My Agent Use Its Database Yet?,devto,https://dev.to/gde/postgres-is-healthy-can-my-agent-use-its-database-yet-3133,0.5485,28,7.965,
