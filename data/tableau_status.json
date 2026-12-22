@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-21 05:30 UTC",
+  "checked": "2026-12-22 05:07 UTC",
   "stale_after_days": 2,
   "note": "",
   "vizzes": [
@@ -8,14 +8,14 @@
       "title": "Data & BI Trends, Daily",
       "status": "stale",
       "last_published": "2026-12-18 07:48 UTC",
-      "age_days": 2.9
+      "age_days": 3.9
     },
     {
       "viz": "DataBISkillsDemandWhatToLearnNext",
       "title": "Data & BI Skills Demand",
       "status": "stale",
       "last_published": "2026-12-18 12:35 UTC",
-      "age_days": 2.7
+      "age_days": 3.7
     }
   ]
 }
