@@ -2,21 +2,24 @@ name: tableau-check
 on:
   workflow_dispatch: {}
 permissions:
-  contents: read
+  contents: write
 jobs:
   check:
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
+      - uses: actions/checkout@v4
       - name: Fetch viz images and API data
         run: |
-          mkdir -p out
+          mkdir -p data/check
           for v in DataBITrendsDaily_17979158893890:Top10today DataBISkillsDemandWhatToLearnNext_17979173139660:Skills DataBITrendsDaily:Top10today DataBISkillsDemandWhatToLearnNext:Skills; do
             n=${v%%:*}; s=${v##*:}; p=$(echo "$n" | cut -c1-2)
-            curl -sL -m 40 -A "Mozilla/5.0" -o "out/$n.png" -w "$n png %{http_code} %{size_download}\n" "https://public.tableau.com/static/images/$p/$n/$s/1.png" || true
-            curl -sL -m 40 -A "Mozilla/5.0" -H "Accept: application/json" -o "out/$n.json" -w "$n api %{http_code} %{size_download}\n" "https://public.tableau.com/profile/api/single_workbook/$n" || true
+            curl -sL -m 40 -A "Mozilla/5.0" -o "data/check/$n.png" -w "$n png %{http_code} %{size_download}\n" "https://public.tableau.com/static/images/$p/$n/$s/1.png" || true
+            curl -sL -m 40 -A "Mozilla/5.0" -H "Accept: application/json" -o "data/check/$n.json" -w "$n api %{http_code} %{size_download}\n" "https://public.tableau.com/profile/api/single_workbook/$n" || true
           done
-      - uses: actions/upload-artifact@v4
-        with:
-          name: tableau-check
-          path: out
+      - name: Save results
+        run: |
+          git config user.name "Prafull Saxena"; git config user.email "prafullsaxena1@gmail.com"
+          git add data/check; git commit -m "Tableau check" || exit 0
+          git pull --rebase -q || true
+          git push
