@@ -58,3 +58,13 @@ date,rank,title,source,url,score,points,momentum,topic
 2026-12-22,8,How to Retry a FastAPI Background Job Without Duplicating a Write,devto,https://dev.to/encore/how-to-retry-a-fastapi-background-job-without-duplicating-a-write-54d2,0.5601,15,32.245,
 2026-12-22,9,duskly-jpg/data-agent - 业务 DataAgent：自然语言问数 → 自动出 SQL 和结论；四道闸+三裁判把 LLM 幻觉治理做实（ODS→ADS 分层 + 10 指标口径收口，零凭证可跑）,github,https://github.com/duskly-jpg/data-agent,0.5546,109,2.697,sql
 2026-12-22,10,Postgres Is Healthy. Can My Agent Use Its Database Yet?,devto,https://dev.to/gde/postgres-is-healthy-can-my-agent-use-its-database-yet-3133,0.5485,28,7.965,
+2026-12-23,1,"contrastdata/lakeserve - Ultrafast, realtime SQL engine for Apache Iceberg. Faster than ClickHouse, DuckDB and Snow",github,https://github.com/contrastdata/lakeserve,0.9076,171,8.605,sql
+2026-12-23,2,hugues31/duckpad - The data transformation tool the open-source community deserves.  Build visual DuckDB pipe,github,https://github.com/hugues31/duckpad,0.8784,470,7.993,duckdb
+2026-12-23,3,stackblitz/query-new - query: open source analytics agent,github,https://github.com/stackblitz/query-new,0.8219,89,7.858,sql
+2026-12-23,4,How to Run a Postgres Job Queue Alongside an Axum API,devto,https://dev.to/encore/how-to-run-a-postgres-job-queue-alongside-an-axum-api-8pf,0.7723,25,17.385,
+2026-12-23,5,GeeseLabs/goosedb - Analytical SQL engine in Rust with native .goose columnar format and Apache Iceberg suppor,github,https://github.com/GeeseLabs/goosedb,0.6882,100,3.768,sql
+2026-12-23,6,duskly-jpg/data-agent - 业务 DataAgent：自然语言问数 → 自动出 SQL 和结论；四道闸+三裁判把 LLM 幻觉治理做实（ODS→ADS 分层 + 10 指标口径收口，零凭证可跑）,github,https://github.com/duskly-jpg/data-agent,0.6593,111,2.681,sql
+2026-12-23,7,"""LLM-unassisted development for PostgreSQL is no longer viable""",hackernews,https://www.postgresql.org/message-id/flat/CA%2BTgmoaX%3D51j7nyJkLpoy%2BnggcK%3DxP31v8Om9Ff_Pxo-Pzt7Lw%40mail.gmail.com#b377a445ba0f0ba791c1caa610fd1b20,0.6,11,14.932,sql
+2026-12-23,8,Postgres Is Healthy. Can My Agent Use Its Database Yet?,devto,https://dev.to/gde/postgres-is-healthy-can-my-agent-use-its-database-yet-3133,0.5993,28,6.203,
+2026-12-23,9,Deploy an Express app with PostgreSQL then verify the deployment,devto,https://dev.to/robertpaschal/deploy-an-express-app-with-postgresql-then-verify-the-deployment-4e6,0.5541,13,2.842,sql
+2026-12-23,10,My Thoughts on the Rust Rewrite of Postgres,hackernews,https://philippemnoel.posthaven.com/my-thoughts-on-the-rust-rewrite-of-postgres,0.5,21,9.157,
