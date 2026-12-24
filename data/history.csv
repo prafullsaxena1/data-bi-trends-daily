@@ -68,3 +68,13 @@ date,rank,title,source,url,score,points,momentum,topic
 2026-12-23,8,Postgres Is Healthy. Can My Agent Use Its Database Yet?,devto,https://dev.to/gde/postgres-is-healthy-can-my-agent-use-its-database-yet-3133,0.5993,28,6.203,
 2026-12-23,9,Deploy an Express app with PostgreSQL then verify the deployment,devto,https://dev.to/robertpaschal/deploy-an-express-app-with-postgresql-then-verify-the-deployment-4e6,0.5541,13,2.842,sql
 2026-12-23,10,My Thoughts on the Rust Rewrite of Postgres,hackernews,https://philippemnoel.posthaven.com/my-thoughts-on-the-rust-rewrite-of-postgres,0.5,21,9.157,
+2026-12-24,1,"contrastdata/lakeserve - Ultrafast, realtime SQL engine for Apache Iceberg. Faster than ClickHouse, DuckDB and Snow",github,https://github.com/contrastdata/lakeserve,1.0,172,8.24,sql
+2026-12-24,2,"""LLM-unassisted development for PostgreSQL is no longer viable""",hackernews,https://www.postgresql.org/message-id/flat/CA%2BTgmoaX%3D51j7nyJkLpoy%2BnggcK%3DxP31v8Om9Ff_Pxo-Pzt7Lw%40mail.gmail.com#b377a445ba0f0ba791c1caa610fd1b20,1.0,11,6.326,sql
+2026-12-24,3,stackblitz/query-new - query: open source analytics agent,github,https://github.com/stackblitz/query-new,0.8846,89,7.219,sql
+2026-12-24,4,GeeseLabs/goosedb - Analytical SQL engine in Rust with native .goose columnar format and Apache Iceberg suppor,github,https://github.com/GeeseLabs/goosedb,0.7686,101,3.667,sql
+2026-12-24,5,duskly-jpg/data-agent - 业务 DataAgent：自然语言问数 → 自动出 SQL 和结论；四道闸+三裁判把 LLM 幻觉治理做实（ODS→ADS 分层 + 10 指标口径收口，零凭证可跑）,github,https://github.com/duskly-jpg/data-agent,0.7544,118,2.782,sql
+2026-12-24,6,Healthcare-AI-Guy/openpipe-health-data-pipeline - Open-source US healthcare data infrastructure. Build 108 DuckDB tables from CMS and other,github,https://github.com/Healthcare-AI-Guy/openpipe-health-data-pipeline,0.7044,82,5.304,duckdb
+2026-12-24,7,How to Run a Postgres Job Queue Alongside an Axum API,devto,https://dev.to/encore/how-to-run-a-postgres-job-queue-alongside-an-axum-api-8pf,0.699,26,10.655,
+2026-12-24,8,Postgres Is Healthy. Can My Agent Use Its Database Yet?,devto,https://dev.to/gde/postgres-is-healthy-can-my-agent-use-its-database-yet-3133,0.5951,28,5.076,
+2026-12-24,9,Deploy an Express app with PostgreSQL then verify the deployment,devto,https://dev.to/robertpaschal/deploy-an-express-app-with-postgresql-then-verify-the-deployment-4e6,0.5501,13,2.331,sql
+2026-12-24,10,AWS Data Services I'd Stop Paying For in 2027,devto,https://dev.to/aws-builders/aws-data-services-id-stop-paying-for-in-2027-2h2,0.5029,8,14.44,data warehouse

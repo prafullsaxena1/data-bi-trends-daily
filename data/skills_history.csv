@@ -227,3 +227,41 @@ date,source,thread,skill,posts_with_skill,total_posts,share_pct,data_role_posts_
 2026-12-23,arbeitnow,"Arbeitnow job board (Germany/EU), latest 1196 jobs",Tableau,14,1196,1.2,6,106,5.7
 2026-12-23,arbeitnow,"Arbeitnow job board (Germany/EU), latest 1196 jobs",Airflow,9,1196,0.8,8,106,7.5
 2026-12-23,arbeitnow,"Arbeitnow job board (Germany/EU), latest 1196 jobs",Redshift,0,1196,0.0,0,106,0.0
+2026-12-24,hackernews,Ask HN: Who is hiring? (December 2026),Python,59,226,26.1,7,17,41.2
+2026-12-24,hackernews,Ask HN: Who is hiring? (December 2026),Postgres,41,226,18.1,3,17,17.6
+2026-12-24,hackernews,Ask HN: Who is hiring? (December 2026),LLM,37,226,16.4,4,17,23.5
+2026-12-24,hackernews,Ask HN: Who is hiring? (December 2026),Machine learning,37,226,16.4,7,17,41.2
+2026-12-24,hackernews,Ask HN: Who is hiring? (December 2026),SQL,14,226,6.2,4,17,23.5
+2026-12-24,hackernews,Ask HN: Who is hiring? (December 2026),ETL/ELT,8,226,3.5,5,17,29.4
+2026-12-24,hackernews,Ask HN: Who is hiring? (December 2026),Snowflake,5,226,2.2,3,17,17.6
+2026-12-24,hackernews,Ask HN: Who is hiring? (December 2026),Dashboards,4,226,1.8,0,17,0.0
+2026-12-24,hackernews,Ask HN: Who is hiring? (December 2026),Excel,4,226,1.8,0,17,0.0
+2026-12-24,hackernews,Ask HN: Who is hiring? (December 2026),Kafka,3,226,1.3,1,17,5.9
+2026-12-24,hackernews,Ask HN: Who is hiring? (December 2026),Databricks,2,226,0.9,1,17,5.9
+2026-12-24,hackernews,Ask HN: Who is hiring? (December 2026),Spark,2,226,0.9,0,17,0.0
+2026-12-24,hackernews,Ask HN: Who is hiring? (December 2026),dbt,2,226,0.9,1,17,5.9
+2026-12-24,hackernews,Ask HN: Who is hiring? (December 2026),Airflow,1,226,0.4,0,17,0.0
+2026-12-24,hackernews,Ask HN: Who is hiring? (December 2026),BigQuery,1,226,0.4,0,17,0.0
+2026-12-24,hackernews,Ask HN: Who is hiring? (December 2026),Looker,0,226,0.0,0,17,0.0
+2026-12-24,hackernews,Ask HN: Who is hiring? (December 2026),Power BI,0,226,0.0,0,17,0.0
+2026-12-24,hackernews,Ask HN: Who is hiring? (December 2026),Redshift,0,226,0.0,0,17,0.0
+2026-12-24,hackernews,Ask HN: Who is hiring? (December 2026),Tableau,0,226,0.0,0,17,0.0
+2026-12-24,arbeitnow,"Arbeitnow job board (Germany/EU), latest 1200 jobs",Python,187,1200,15.6,49,99,49.5
+2026-12-24,arbeitnow,"Arbeitnow job board (Germany/EU), latest 1200 jobs",SQL,114,1200,9.5,48,99,48.5
+2026-12-24,arbeitnow,"Arbeitnow job board (Germany/EU), latest 1200 jobs",Machine learning,96,1200,8.0,23,99,23.2
+2026-12-24,arbeitnow,"Arbeitnow job board (Germany/EU), latest 1200 jobs",Excel,84,1200,7.0,12,99,12.1
+2026-12-24,arbeitnow,"Arbeitnow job board (Germany/EU), latest 1200 jobs",LLM,64,1200,5.3,11,99,11.1
+2026-12-24,arbeitnow,"Arbeitnow job board (Germany/EU), latest 1200 jobs",Dashboards,47,1200,3.9,14,99,14.1
+2026-12-24,arbeitnow,"Arbeitnow job board (Germany/EU), latest 1200 jobs",ETL/ELT,40,1200,3.3,25,99,25.3
+2026-12-24,arbeitnow,"Arbeitnow job board (Germany/EU), latest 1200 jobs",Postgres,38,1200,3.2,9,99,9.1
+2026-12-24,arbeitnow,"Arbeitnow job board (Germany/EU), latest 1200 jobs",Spark,19,1200,1.6,6,99,6.1
+2026-12-24,arbeitnow,"Arbeitnow job board (Germany/EU), latest 1200 jobs",Kafka,18,1200,1.5,5,99,5.1
+2026-12-24,arbeitnow,"Arbeitnow job board (Germany/EU), latest 1200 jobs",Databricks,17,1200,1.4,14,99,14.1
+2026-12-24,arbeitnow,"Arbeitnow job board (Germany/EU), latest 1200 jobs",Power BI,17,1200,1.4,11,99,11.1
+2026-12-24,arbeitnow,"Arbeitnow job board (Germany/EU), latest 1200 jobs",Snowflake,17,1200,1.4,8,99,8.1
+2026-12-24,arbeitnow,"Arbeitnow job board (Germany/EU), latest 1200 jobs",Tableau,17,1200,1.4,10,99,10.1
+2026-12-24,arbeitnow,"Arbeitnow job board (Germany/EU), latest 1200 jobs",dbt,16,1200,1.3,16,99,16.2
+2026-12-24,arbeitnow,"Arbeitnow job board (Germany/EU), latest 1200 jobs",Looker,11,1200,0.9,8,99,8.1
+2026-12-24,arbeitnow,"Arbeitnow job board (Germany/EU), latest 1200 jobs",Airflow,9,1200,0.8,7,99,7.1
+2026-12-24,arbeitnow,"Arbeitnow job board (Germany/EU), latest 1200 jobs",BigQuery,6,1200,0.5,4,99,4.0
+2026-12-24,arbeitnow,"Arbeitnow job board (Germany/EU), latest 1200 jobs",Redshift,2,1200,0.2,2,99,2.0
