@@ -7,20 +7,20 @@ By **Prafull Saxena** · [Live site](https://prafullsaxena1.github.io/data-bi-tr
 ## Today
 
 <!-- TOP10:START -->
-**Top 10 on 2026-12-24**
+**Top 10 on 2026-12-25**
 
 | # | Trend | Source | Score |
 |---|---|---|---|
-| 1 | [contrastdata/lakeserve - Ultrafast, realtime SQL engine for Apache Iceberg. Faster than ClickHouse, DuckDB and Snow](https://github.com/contrastdata/lakeserve) | github | 1.0 |
-| 2 | ["LLM-unassisted development for PostgreSQL is no longer viable"](https://www.postgresql.org/message-id/flat/CA%2BTgmoaX%3D51j7nyJkLpoy%2BnggcK%3DxP31v8Om9Ff_Pxo-Pzt7Lw%40mail.gmail.com#b377a445ba0f0ba791c1caa610fd1b20) | hackernews | 1.0 |
-| 3 | [stackblitz/query-new - query: open source analytics agent](https://github.com/stackblitz/query-new) | github | 0.8846 |
-| 4 | [GeeseLabs/goosedb - Analytical SQL engine in Rust with native .goose columnar format and Apache Iceberg suppor](https://github.com/GeeseLabs/goosedb) | github | 0.7686 |
-| 5 | [duskly-jpg/data-agent - 业务 DataAgent：自然语言问数 → 自动出 SQL 和结论；四道闸+三裁判把 LLM 幻觉治理做实（ODS→ADS 分层 + 10 指标口径收口，零凭证可跑）](https://github.com/duskly-jpg/data-agent) | github | 0.7544 |
-| 6 | [Healthcare-AI-Guy/openpipe-health-data-pipeline - Open-source US healthcare data infrastructure. Build 108 DuckDB tables from CMS and other](https://github.com/Healthcare-AI-Guy/openpipe-health-data-pipeline) | github | 0.7044 |
-| 7 | [How to Run a Postgres Job Queue Alongside an Axum API](https://dev.to/encore/how-to-run-a-postgres-job-queue-alongside-an-axum-api-8pf) | devto | 0.699 |
-| 8 | [Postgres Is Healthy. Can My Agent Use Its Database Yet?](https://dev.to/gde/postgres-is-healthy-can-my-agent-use-its-database-yet-3133) | devto | 0.5951 |
-| 9 | [Deploy an Express app with PostgreSQL then verify the deployment](https://dev.to/robertpaschal/deploy-an-express-app-with-postgresql-then-verify-the-deployment-4e6) | devto | 0.5501 |
-| 10 | [AWS Data Services I'd Stop Paying For in 2027](https://dev.to/aws-builders/aws-data-services-id-stop-paying-for-in-2027-2h2) | devto | 0.5029 |
+| 1 | [French court forces public DNS providers to censor data visualization site [pdf]](https://mafrance.app/jugementOVMF.pdf) | hackernews | 0.9 |
+| 2 | [contrastdata/lakeserve - Ultrafast, realtime SQL engine for Apache Iceberg. Faster than ClickHouse, DuckDB and Snow](https://github.com/contrastdata/lakeserve) | github | 0.7323 |
+| 3 | [The hacker group bmulclan has breached the Dnipro water utility.](https://dev.to/cyberstories123/the-hacker-group-bmulclan-has-breached-the-dnipro-water-utility-o4a) | devto | 0.6927 |
+| 4 | [duskly-jpg/data-agent - 业务 DataAgent：自然语言问数 → 自动出 SQL 和结论；四道闸+三裁判把 LLM 幻觉治理做实（ODS→ADS 分层 + 10 指标口径收口，零凭证可跑）](https://github.com/duskly-jpg/data-agent) | github | 0.6728 |
+| 5 | [GeeseLabs/goosedb - Analytical SQL engine in Rust with native .goose columnar format and Apache Iceberg suppor](https://github.com/GeeseLabs/goosedb) | github | 0.6528 |
+| 6 | [stackblitz/query-new - query: open source analytics agent](https://github.com/stackblitz/query-new) | github | 0.6496 |
+| 7 | [How to Run a Postgres Job Queue Alongside an Axum API](https://dev.to/encore/how-to-run-a-postgres-job-queue-alongside-an-axum-api-8pf) | devto | 0.6495 |
+| 8 | [Postgres Is Healthy. Can My Agent Use Its Database Yet?](https://dev.to/gde/postgres-is-healthy-can-my-agent-use-its-database-yet-3133) | devto | 0.586 |
+| 9 | [chowderai/chowder - Chowder is an AI-native SQL engine for multimodal data analytics](https://github.com/chowderai/chowder) | github | 0.5688 |
+| 10 | [Deploy an Express app with PostgreSQL then verify the deployment](https://dev.to/robertpaschal/deploy-an-express-app-with-postgresql-then-verify-the-deployment-4e6) | devto | 0.543 |
 <!-- TOP10:END -->
 
 ## How the ranking works

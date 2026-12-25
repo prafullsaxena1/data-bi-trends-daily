@@ -1,8 +1,8 @@
-Data & BI trends for 2026-12-24: what practitioners are reading and building today.
+Data & BI trends for 2026-12-25: what practitioners are reading and building today.
 
-1. contrastdata/lakeserve - Ultrafast, realtime SQL engine for Apache Iceberg. Faster than ClickHouse, DuckDB and (github)
-2. "LLM-unassisted development for PostgreSQL is no longer viable" (hackernews)
-3. stackblitz/query-new - query: open source analytics agent (github)
+1. French court forces public DNS providers to censor data visualization site [pdf] (hackernews)
+2. contrastdata/lakeserve - Ultrafast, realtime SQL engine for Apache Iceberg. Faster than ClickHouse, DuckDB and (github)
+3. The hacker group bmulclan has breached the Dnipro water utility. (devto)
 
 Full top 10, refreshed every morning from public sources (GitHub, Hacker News, DEV Community):
 https://prafullsaxena1.github.io/data-bi-trends-daily/

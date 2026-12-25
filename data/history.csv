@@ -78,3 +78,13 @@ date,rank,title,source,url,score,points,momentum,topic
 2026-12-24,8,Postgres Is Healthy. Can My Agent Use Its Database Yet?,devto,https://dev.to/gde/postgres-is-healthy-can-my-agent-use-its-database-yet-3133,0.5951,28,5.076,
 2026-12-24,9,Deploy an Express app with PostgreSQL then verify the deployment,devto,https://dev.to/robertpaschal/deploy-an-express-app-with-postgresql-then-verify-the-deployment-4e6,0.5501,13,2.331,sql
 2026-12-24,10,AWS Data Services I'd Stop Paying For in 2027,devto,https://dev.to/aws-builders/aws-data-services-id-stop-paying-for-in-2027-2h2,0.5029,8,14.44,data warehouse
+2026-12-25,1,French court forces public DNS providers to censor data visualization site [pdf],hackernews,https://mafrance.app/jugementOVMF.pdf,0.9,77,122.777,data visualization
+2026-12-25,2,"contrastdata/lakeserve - Ultrafast, realtime SQL engine for Apache Iceberg. Faster than ClickHouse, DuckDB and Snow",github,https://github.com/contrastdata/lakeserve,0.7323,172,7.863,sql
+2026-12-25,3,The hacker group bmulclan has breached the Dnipro water utility.,devto,https://dev.to/cyberstories123/the-hacker-group-bmulclan-has-breached-the-dnipro-water-utility-o4a,0.6927,20,11.835,data warehouse
+2026-12-25,4,duskly-jpg/data-agent - 业务 DataAgent：自然语言问数 → 自动出 SQL 和结论；四道闸+三裁判把 LLM 幻觉治理做实（ODS→ADS 分层 + 10 指标口径收口，零凭证可跑）,github,https://github.com/duskly-jpg/data-agent,0.6728,124,2.856,sql
+2026-12-25,5,GeeseLabs/goosedb - Analytical SQL engine in Rust with native .goose columnar format and Apache Iceberg suppor,github,https://github.com/GeeseLabs/goosedb,0.6528,102,3.574,sql
+2026-12-25,6,stackblitz/query-new - query: open source analytics agent,github,https://github.com/stackblitz/query-new,0.6496,89,6.678,sql
+2026-12-25,7,How to Run a Postgres Job Queue Alongside an Axum API,devto,https://dev.to/encore/how-to-run-a-postgres-job-queue-alongside-an-axum-api-8pf,0.6495,26,7.559,
+2026-12-25,8,Postgres Is Healthy. Can My Agent Use Its Database Yet?,devto,https://dev.to/gde/postgres-is-healthy-can-my-agent-use-its-database-yet-3133,0.586,28,4.298,
+2026-12-25,9,chowderai/chowder - Chowder is an AI-native SQL engine for multimodal data analytics,github,https://github.com/chowderai/chowder,0.5688,54,1.341,sql
+2026-12-25,10,Deploy an Express app with PostgreSQL then verify the deployment,devto,https://dev.to/robertpaschal/deploy-an-express-app-with-postgresql-then-verify-the-deployment-4e6,0.543,13,1.977,sql
