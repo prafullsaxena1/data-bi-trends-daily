@@ -5,6 +5,6 @@ history.csv
 latest.csv
 updating dataset metadata
 Starting upload for file dataset-cover-image.png
-  0%|          | 0.00/62.7k [00:00<?, ?B/s]100%|██████████| 62.7k/62.7k [00:00<00:00, 225kB/s]
-Upload successful: dataset-cover-image.png (63KB)
+  0%|          | 0.00/61.4k [00:00<?, ?B/s]100%|██████████| 61.4k/61.4k [00:00<00:00, 102kB/s]
+Upload successful: dataset-cover-image.png (61KB)
 successfully updated dataset metadata
