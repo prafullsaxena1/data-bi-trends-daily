@@ -1,7 +1,7 @@
-Data & BI trends for 2026-12-25: what practitioners are reading and building today.
+Data & BI trends for 2026-12-26: what practitioners are reading and building today.
 
 1. French court forces public DNS providers to censor data visualization site [pdf] (hackernews)
-2. contrastdata/lakeserve - Ultrafast, realtime SQL engine for Apache Iceberg. Faster than ClickHouse, DuckDB and (github)
+2. joranemla/duckdb - duckdb — adapted from a trending project (github)
 3. The hacker group bmulclan has breached the Dnipro water utility. (devto)
 
 Full top 10, refreshed every morning from public sources (GitHub, Hacker News, DEV Community):
