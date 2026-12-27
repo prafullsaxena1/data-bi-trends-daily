@@ -7,20 +7,20 @@ By **Prafull Saxena** · [Live site](https://prafullsaxena1.github.io/data-bi-tr
 ## Today
 
 <!-- TOP10:START -->
-**Top 10 on 2026-12-26**
+**Top 10 on 2026-12-27**
 
 | # | Trend | Source | Score |
 |---|---|---|---|
 | 1 | [French court forces public DNS providers to censor data visualization site [pdf]](https://mafrance.app/jugementOVMF.pdf) | hackernews | 0.9 |
-| 2 | [joranemla/duckdb - duckdb — adapted from a trending project](https://github.com/joranemla/duckdb) | github | 0.8893 |
-| 3 | [The hacker group bmulclan has breached the Dnipro water utility.](https://dev.to/cyberstories123/the-hacker-group-bmulclan-has-breached-the-dnipro-water-utility-o4a) | devto | 0.7332 |
-| 4 | [How to Run a Postgres Job Queue Alongside an Axum API](https://dev.to/encore/how-to-run-a-postgres-job-queue-alongside-an-axum-api-8pf) | devto | 0.7292 |
-| 5 | [contrastdata/lakeserve - Ultrafast, realtime SQL engine for Apache Iceberg. Faster than ClickHouse, DuckDB and Snow](https://github.com/contrastdata/lakeserve) | github | 0.6748 |
-| 6 | [stackblitz/query-new - query: open source analytics agent](https://github.com/stackblitz/query-new) | github | 0.583 |
-| 7 | [duskly-jpg/data-agent - 业务 DataAgent：自然语言问数 → 自动出 SQL 和结论；四道闸+三裁判把 LLM 幻觉治理做实（ODS→ADS 分层 + 10 指标口径收口，零凭证可跑）](https://github.com/duskly-jpg/data-agent) | github | 0.5818 |
-| 8 | [GeeseLabs/goosedb - GooseDB by GeeseLabs — Analytical SQL engine in Rust with native .goose columnar format an](https://github.com/GeeseLabs/goosedb) | github | 0.5743 |
-| 9 | [AWS Data Services I'd Stop Paying For in 2027](https://dev.to/aws-builders/aws-data-services-id-stop-paying-for-in-2027-2h2) | devto | 0.4831 |
-| 10 | [Neon Branch per AI Agent Task: 20 Parallel Agents, Measured](https://dev.to/devopsdaily/neon-branch-per-ai-agent-task-20-parallel-agents-measured-2h8i) | devto | 0.4439 |
+| 2 | [joranemla/duckdb - duckdb — adapted from a trending project](https://github.com/joranemla/duckdb) | github | 0.8894 |
+| 3 | [Mass and Energy in Quantum Physics](https://dev.to/qp/mass-and-energy-in-quantum-physics-57ii) | devto | 0.8 |
+| 4 | [contrastdata/lakeserve - Ultrafast, realtime SQL engine for Apache Iceberg. Faster than ClickHouse, DuckDB and Snow](https://github.com/contrastdata/lakeserve) | github | 0.6853 |
+| 5 | [stackblitz/query-new - query: open source analytics agent](https://github.com/stackblitz/query-new) | github | 0.5889 |
+| 6 | [duskly-jpg/data-agent - 业务 DataAgent：自然语言问数 → 自动出 SQL 和结论；四道闸+三裁判把 LLM 幻觉治理做实（ODS→ADS 分层 + 10 指标口径收口，零凭证可跑）](https://github.com/duskly-jpg/data-agent) | github | 0.5865 |
+| 7 | [GeeseLabs/goosedb - GooseDB by GeeseLabs — Analytical SQL engine in Rust with native .goose columnar format an](https://github.com/GeeseLabs/goosedb) | github | 0.5817 |
+| 8 | [How to Run a Postgres Job Queue Alongside an Axum API](https://dev.to/encore/how-to-run-a-postgres-job-queue-alongside-an-axum-api-8pf) | devto | 0.4865 |
+| 9 | [The hacker group bmulclan has breached the Dnipro water utility.](https://dev.to/cyberstories123/the-hacker-group-bmulclan-has-breached-the-dnipro-water-utility-o4a) | devto | 0.4285 |
+| 10 | [Neon Branch per AI Agent Task: 20 Parallel Agents, Measured](https://dev.to/devopsdaily/neon-branch-per-ai-agent-task-20-parallel-agents-measured-2h8i) | devto | 0.3161 |
 <!-- TOP10:END -->
 
 ## How the ranking works
