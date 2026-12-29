@@ -1,11 +1,11 @@
 date,rank,title,source,url,score,points,momentum,topic
-2026-12-28,1,"contrastdata/lakeserve - Ultrafast, realtime SQL engine for Apache Iceberg. Faster than ClickHouse, DuckDB and Snow",github,https://github.com/contrastdata/lakeserve,1.0,174,6.995,sql
-2026-12-28,2,Query Git with SQL,hackernews,https://github.com/patrickdevivo/askgit,1.0,26,23.647,sql
-2026-12-28,3,stackblitz/query-new - query: open source analytics agent,github,https://github.com/stackblitz/query-new,0.8538,89,5.451,sql
-2026-12-28,4,Mass and Energy in Quantum Physics,devto,https://dev.to/qp/mass-and-energy-in-quantum-physics-57ii,0.8,30,20.084,
-2026-12-28,5,GeeseLabs/goosedb - GooseDB by GeeseLabs — Analytical SQL engine in Rust with native .goose columnar format an,github,https://github.com/GeeseLabs/goosedb,0.7907,109,3.456,sql
-2026-12-28,6,DamienDrash/ferris-idea - Open-source IDE written in Rust with a built-in SQL client and an MCP server for AI coding,github,https://github.com/DamienDrash/ferris-idea,0.7799,121,2.925,sql
-2026-12-28,7,duskly-jpg/data-agent - 业务 DataAgent：自然语言问数 → 自动出 SQL 和结论；四道闸+三裁判把 LLM 幻觉治理做实（ODS→ADS 分层 + 10 指标口径收口，零凭证可跑）,github,https://github.com/duskly-jpg/data-agent,0.7792,128,2.758,sql
-2026-12-28,8,How to Run a Postgres Job Queue Alongside an Axum API,devto,https://dev.to/encore/how-to-run-a-postgres-job-queue-alongside-an-axum-api-8pf,0.5152,26,4.038,
-2026-12-28,9,The hacker group bmulclan has breached the Dnipro water utility.,devto,https://dev.to/cyberstories123/the-hacker-group-bmulclan-has-breached-the-dnipro-water-utility-o4a,0.4575,20,4.265,data warehouse
-2026-12-28,10,AI-Style Text Programming in SQL: How Far Can You Get Without an LLM?,devto,https://dev.to/esproc_spl/ai-style-text-programming-in-sql-how-far-can-you-get-without-an-llm-1fij,0.3389,6,1.001,sql
+2026-12-29,1,"contrastdata/lakeserve - Ultrafast, realtime SQL engine for Apache Iceberg. Faster than ClickHouse, DuckDB and Snow",github,https://github.com/contrastdata/lakeserve,1.0,175,6.75,sql
+2026-12-29,2,Query Git with SQL,hackernews,https://github.com/patrickdevivo/askgit,1.0,26,12.079,sql
+2026-12-29,3,"My SQL Query Took 121ms. Why Did Node.js Take 1,465ms?",devto,https://dev.to/taqui/my-sql-query-took-121ms-why-did-nodejs-take-1465ms-23l9,0.9051,20,22.297,sql
+2026-12-29,4,stackblitz/query-new - query: open source analytics agent,github,https://github.com/stackblitz/query-new,0.8509,90,5.178,sql
+2026-12-29,5,DamienDrash/ferris-idea - Open-source IDE written in Rust with a built-in SQL client and an MCP server for AI coding,github,https://github.com/DamienDrash/ferris-idea,0.8064,134,3.158,sql
+2026-12-29,6,GeeseLabs/goosedb - GooseDB by GeeseLabs — Analytical SQL engine in Rust with native .goose columnar format an,github,https://github.com/GeeseLabs/goosedb,0.7954,111,3.406,sql
+2026-12-29,7,duskly-jpg/data-agent - 业务 DataAgent：自然语言问数 → 自动出 SQL 和结论；四道闸+三裁判把 LLM 幻觉治理做实（ODS→ADS 分层 + 10 指标口径收口，零凭证可跑）,github,https://github.com/duskly-jpg/data-agent,0.7839,130,2.739,sql
+2026-12-29,8,Mass and Energy in Quantum Physics,devto,https://dev.to/qp/mass-and-energy-in-quantum-physics-57ii,0.6534,30,11.78,
+2026-12-29,9,"SQL JOINs Explained Visually: INNER, LEFT, RIGHT, FULL & CROSS",devto,https://dev.to/visualeaf/sql-joins-explained-visually-inner-left-right-full-cross-22cj,0.4991,7,10.031,sql
+2026-12-29,10,The hacker group bmulclan has breached the Dnipro water utility.,devto,https://dev.to/cyberstories123/the-hacker-group-bmulclan-has-breached-the-dnipro-water-utility-o4a,0.443,20,3.483,data warehouse

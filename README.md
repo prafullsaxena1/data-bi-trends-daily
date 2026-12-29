@@ -7,20 +7,20 @@ By **Prafull Saxena** · [Live site](https://prafullsaxena1.github.io/data-bi-tr
 ## Today
 
 <!-- TOP10:START -->
-**Top 10 on 2026-12-28**
+**Top 10 on 2026-12-29**
 
 | # | Trend | Source | Score |
 |---|---|---|---|
 | 1 | [contrastdata/lakeserve - Ultrafast, realtime SQL engine for Apache Iceberg. Faster than ClickHouse, DuckDB and Snow](https://github.com/contrastdata/lakeserve) | github | 1.0 |
 | 2 | [Query Git with SQL](https://github.com/patrickdevivo/askgit) | hackernews | 1.0 |
-| 3 | [stackblitz/query-new - query: open source analytics agent](https://github.com/stackblitz/query-new) | github | 0.8538 |
-| 4 | [Mass and Energy in Quantum Physics](https://dev.to/qp/mass-and-energy-in-quantum-physics-57ii) | devto | 0.8 |
-| 5 | [GeeseLabs/goosedb - GooseDB by GeeseLabs — Analytical SQL engine in Rust with native .goose columnar format an](https://github.com/GeeseLabs/goosedb) | github | 0.7907 |
-| 6 | [DamienDrash/ferris-idea - Open-source IDE written in Rust with a built-in SQL client and an MCP server for AI coding](https://github.com/DamienDrash/ferris-idea) | github | 0.7799 |
-| 7 | [duskly-jpg/data-agent - 业务 DataAgent：自然语言问数 → 自动出 SQL 和结论；四道闸+三裁判把 LLM 幻觉治理做实（ODS→ADS 分层 + 10 指标口径收口，零凭证可跑）](https://github.com/duskly-jpg/data-agent) | github | 0.7792 |
-| 8 | [How to Run a Postgres Job Queue Alongside an Axum API](https://dev.to/encore/how-to-run-a-postgres-job-queue-alongside-an-axum-api-8pf) | devto | 0.5152 |
-| 9 | [The hacker group bmulclan has breached the Dnipro water utility.](https://dev.to/cyberstories123/the-hacker-group-bmulclan-has-breached-the-dnipro-water-utility-o4a) | devto | 0.4575 |
-| 10 | [AI-Style Text Programming in SQL: How Far Can You Get Without an LLM?](https://dev.to/esproc_spl/ai-style-text-programming-in-sql-how-far-can-you-get-without-an-llm-1fij) | devto | 0.3389 |
+| 3 | [My SQL Query Took 121ms. Why Did Node.js Take 1,465ms?](https://dev.to/taqui/my-sql-query-took-121ms-why-did-nodejs-take-1465ms-23l9) | devto | 0.9051 |
+| 4 | [stackblitz/query-new - query: open source analytics agent](https://github.com/stackblitz/query-new) | github | 0.8509 |
+| 5 | [DamienDrash/ferris-idea - Open-source IDE written in Rust with a built-in SQL client and an MCP server for AI coding](https://github.com/DamienDrash/ferris-idea) | github | 0.8064 |
+| 6 | [GeeseLabs/goosedb - GooseDB by GeeseLabs — Analytical SQL engine in Rust with native .goose columnar format an](https://github.com/GeeseLabs/goosedb) | github | 0.7954 |
+| 7 | [duskly-jpg/data-agent - 业务 DataAgent：自然语言问数 → 自动出 SQL 和结论；四道闸+三裁判把 LLM 幻觉治理做实（ODS→ADS 分层 + 10 指标口径收口，零凭证可跑）](https://github.com/duskly-jpg/data-agent) | github | 0.7839 |
+| 8 | [Mass and Energy in Quantum Physics](https://dev.to/qp/mass-and-energy-in-quantum-physics-57ii) | devto | 0.6534 |
+| 9 | [SQL JOINs Explained Visually: INNER, LEFT, RIGHT, FULL & CROSS](https://dev.to/visualeaf/sql-joins-explained-visually-inner-left-right-full-cross-22cj) | devto | 0.4991 |
+| 10 | [The hacker group bmulclan has breached the Dnipro water utility.](https://dev.to/cyberstories123/the-hacker-group-bmulclan-has-breached-the-dnipro-water-utility-o4a) | devto | 0.443 |
 <!-- TOP10:END -->
 
 ## How the ranking works
