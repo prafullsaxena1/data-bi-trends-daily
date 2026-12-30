@@ -1,11 +1,11 @@
 date,rank,title,source,url,score,points,momentum,topic
-2026-12-29,1,"contrastdata/lakeserve - Ultrafast, realtime SQL engine for Apache Iceberg. Faster than ClickHouse, DuckDB and Snow",github,https://github.com/contrastdata/lakeserve,1.0,175,6.75,sql
-2026-12-29,2,Query Git with SQL,hackernews,https://github.com/patrickdevivo/askgit,1.0,26,12.079,sql
-2026-12-29,3,"My SQL Query Took 121ms. Why Did Node.js Take 1,465ms?",devto,https://dev.to/taqui/my-sql-query-took-121ms-why-did-nodejs-take-1465ms-23l9,0.9051,20,22.297,sql
-2026-12-29,4,stackblitz/query-new - query: open source analytics agent,github,https://github.com/stackblitz/query-new,0.8509,90,5.178,sql
-2026-12-29,5,DamienDrash/ferris-idea - Open-source IDE written in Rust with a built-in SQL client and an MCP server for AI coding,github,https://github.com/DamienDrash/ferris-idea,0.8064,134,3.158,sql
-2026-12-29,6,GeeseLabs/goosedb - GooseDB by GeeseLabs — Analytical SQL engine in Rust with native .goose columnar format an,github,https://github.com/GeeseLabs/goosedb,0.7954,111,3.406,sql
-2026-12-29,7,duskly-jpg/data-agent - 业务 DataAgent：自然语言问数 → 自动出 SQL 和结论；四道闸+三裁判把 LLM 幻觉治理做实（ODS→ADS 分层 + 10 指标口径收口，零凭证可跑）,github,https://github.com/duskly-jpg/data-agent,0.7839,130,2.739,sql
-2026-12-29,8,Mass and Energy in Quantum Physics,devto,https://dev.to/qp/mass-and-energy-in-quantum-physics-57ii,0.6534,30,11.78,
-2026-12-29,9,"SQL JOINs Explained Visually: INNER, LEFT, RIGHT, FULL & CROSS",devto,https://dev.to/visualeaf/sql-joins-explained-visually-inner-left-right-full-cross-22cj,0.4991,7,10.031,sql
-2026-12-29,10,The hacker group bmulclan has breached the Dnipro water utility.,devto,https://dev.to/cyberstories123/the-hacker-group-bmulclan-has-breached-the-dnipro-water-utility-o4a,0.443,20,3.483,data warehouse
+2026-12-30,1,"My SQL Query Took 121ms. Why Did Node.js Take 1,465ms?",devto,https://dev.to/taqui/my-sql-query-took-121ms-why-did-nodejs-take-1465ms-23l9,0.8273,22,11.923,sql
+2026-12-30,2,How Postgres Gets Developed,hackernews,https://www.snowflake.com/en/blog/engineering/how-postgres-actually-gets-built/,0.8,44,150.011,
+2026-12-30,3,"contrastdata/lakeserve - Ultrafast, realtime SQL engine for Apache Iceberg. Faster than ClickHouse, DuckDB and Snow",github,https://github.com/contrastdata/lakeserve,0.7255,175,6.512,sql
+2026-12-30,4,Mass and Energy in Quantum Physics,devto,https://dev.to/qp/mass-and-energy-in-quantum-physics-57ii,0.7091,30,8.584,
+2026-12-30,5,DamienDrash/ferris-idea - Open-source IDE written in Rust with a built-in SQL client and an MCP server for AI coding,github,https://github.com/DamienDrash/ferris-idea,0.6336,139,3.205,sql
+2026-12-30,6,Healthcare-AI-Guy/openpipe-health-data-pipeline - Open-source US healthcare data infrastructure. Build 108 DuckDB tables from CMS and other,github,https://github.com/Healthcare-AI-Guy/openpipe-health-data-pipeline,0.6214,99,4.613,duckdb
+2026-12-30,7,duskly-jpg/data-agent - 业务 DataAgent：自然语言问数 → 自动出 SQL 和结论；四道闸+三裁判把 LLM 幻觉治理做实（ODS→ADS 分层 + 10 指标口径收口，零凭证可跑）,github,https://github.com/duskly-jpg/data-agent,0.6208,134,2.768,sql
+2026-12-30,8,stackblitz/query-new - query: open source analytics agent,github,https://github.com/stackblitz/query-new,0.616,90,4.91,sql
+2026-12-30,9,The hacker group bmulclan has breached the Dnipro water utility.,devto,https://dev.to/cyberstories123/the-hacker-group-bmulclan-has-breached-the-dnipro-water-utility-o4a,0.4619,20,2.989,data warehouse
+2026-12-30,10,"""Hey! Listen!"" Five Notes, Twelve Songs and a Nintendo 64 Controller",devto,https://dev.to/yuridevat/hey-listen-five-notes-twelve-songs-and-a-nintendo-64-controller-2242,0.4068,16,2.855,
