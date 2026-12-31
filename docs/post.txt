@@ -1,8 +1,8 @@
-Data & BI trends for 2026-12-30: what practitioners are reading and building today.
+Data & BI trends for 2026-12-31: what practitioners are reading and building today.
 
-1. My SQL Query Took 121ms. Why Did Node.js Take 1,465ms? (devto)
-2. How Postgres Gets Developed (hackernews)
-3. contrastdata/lakeserve - Ultrafast, realtime SQL engine for Apache Iceberg. Faster than ClickHouse, DuckDB and (github)
+1. How Postgres Gets Developed (hackernews)
+2. contrastdata/lakeserve - Ultrafast, realtime SQL engine for Apache Iceberg. Faster than ClickHouse, DuckDB and (github)
+3. I Optimized My Database. Then PostgreSQL Made Me Ask Better Questions. (devto)
 
 Full top 10, refreshed every morning from public sources (GitHub, Hacker News, DEV Community):
 https://prafullsaxena1.github.io/data-bi-trends-daily/
