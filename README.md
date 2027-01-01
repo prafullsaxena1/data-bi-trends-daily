@@ -7,20 +7,20 @@ By **Prafull Saxena** · [Live site](https://prafullsaxena1.github.io/data-bi-tr
 ## Today
 
 <!-- TOP10:START -->
-**Top 10 on 2026-12-31**
+**Top 10 on 2027-01-01**
 
 | # | Trend | Source | Score |
 |---|---|---|---|
-| 1 | [How Postgres Gets Developed](https://www.snowflake.com/en/blog/engineering/how-postgres-actually-gets-built/) | hackernews | 0.8 |
-| 2 | [contrastdata/lakeserve - Ultrafast, realtime SQL engine for Apache Iceberg. Faster than ClickHouse, DuckDB and Snow](https://github.com/contrastdata/lakeserve) | github | 0.7716 |
-| 3 | [I Optimized My Database. Then PostgreSQL Made Me Ask Better Questions.](https://dev.to/sneha_kumari/i-optimized-my-database-then-postgresql-made-me-ask-better-questions-10pd) | devto | 0.6688 |
-| 4 | [DamienDrash/ferris-idea - Open-source IDE written in Rust with a built-in SQL client and an MCP server for AI coding](https://github.com/DamienDrash/ferris-idea) | github | 0.6675 |
-| 5 | [Healthcare-AI-Guy/openpipe-health-data-pipeline - Open-source US healthcare data infrastructure. Build 108 DuckDB tables from CMS and other](https://github.com/Healthcare-AI-Guy/openpipe-health-data-pipeline) | github | 0.6563 |
-| 6 | [stackblitz/query-new - query: open source analytics agent](https://github.com/stackblitz/query-new) | github | 0.6472 |
-| 7 | [crafter-station/tabla - A quiet SQL client for your terminal: Postgres, MySQL, PlanetScale and DuckDB, with charts](https://github.com/crafter-station/tabla) | github | 0.6458 |
-| 8 | [My SQL Query Took 121ms. Why Did Node.js Take 1,465ms?](https://dev.to/taqui/my-sql-query-took-121ms-why-did-nodejs-take-1465ms-23l9) | devto | 0.6116 |
-| 9 | [Mass and Energy in Quantum Physics](https://dev.to/qp/mass-and-energy-in-quantum-physics-57ii) | devto | 0.5584 |
-| 10 | ["Hey! Listen!" Five Notes, Twelve Songs and a Nintendo 64 Controller](https://dev.to/yuridevat/hey-listen-five-notes-twelve-songs-and-a-nintendo-64-controller-2242) | devto | 0.4099 |
+| 1 | [contrastdata/lakeserve - Ultrafast, realtime SQL engine for Apache Iceberg. Faster than ClickHouse, DuckDB and Snow](https://github.com/contrastdata/lakeserve) | github | 0.8146 |
+| 2 | [How Postgres Gets Developed](https://www.snowflake.com/en/blog/engineering/how-postgres-actually-gets-built/) | hackernews | 0.8 |
+| 3 | [I Optimized My Database. Then PostgreSQL Made Me Ask Better Questions.](https://dev.to/sneha_kumari/i-optimized-my-database-then-postgresql-made-me-ask-better-questions-10pd) | devto | 0.7537 |
+| 4 | [DamienDrash/ferris-idea - Open-source IDE written in Rust with a built-in SQL client and an MCP server for AI coding](https://github.com/DamienDrash/ferris-idea) | github | 0.6959 |
+| 5 | [Healthcare-AI-Guy/openpipe-health-data-pipeline - Open-source US healthcare data infrastructure. Build 108 DuckDB tables from CMS and other](https://github.com/Healthcare-AI-Guy/openpipe-health-data-pipeline) | github | 0.6853 |
+| 6 | [LALUARIFTA/dashboard-vitalix-health-record - Vitalix — health dashboard template built with vanilla JavaScript, Tailwind CSS and Chart.](https://github.com/LALUARIFTA/dashboard-vitalix-health-record) | github | 0.6833 |
+| 7 | [stackblitz/query-new - query: open source analytics agent](https://github.com/stackblitz/query-new) | github | 0.6762 |
+| 8 | [My SQL Query Took 121ms. Why Did Node.js Take 1,465ms?](https://dev.to/taqui/my-sql-query-took-121ms-why-did-nodejs-take-1465ms-23l9) | devto | 0.6762 |
+| 9 | [Mass and Energy in Quantum Physics](https://dev.to/qp/mass-and-energy-in-quantum-physics-57ii) | devto | 0.6235 |
+| 10 | [They Say Half the Work of Reporting Is Writing SQL? Then This Is the Productivity Tool](https://dev.to/esproc_spl/they-say-half-the-work-of-reporting-is-writing-sql-then-this-is-the-productivity-tool-3898) | devto | 0.4757 |
 <!-- TOP10:END -->
 
 ## How the ranking works

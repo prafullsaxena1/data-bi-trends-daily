@@ -1,39 +1,39 @@
 date,source,thread,skill,posts_with_skill,total_posts,share_pct,data_role_posts_with_skill,data_role_posts,data_role_share_pct
-2026-12-31,hackernews,Ask HN: Who is hiring? (December 2026),Python,58,224,25.9,7,17,41.2
-2026-12-31,hackernews,Ask HN: Who is hiring? (December 2026),Postgres,40,224,17.9,3,17,17.6
-2026-12-31,hackernews,Ask HN: Who is hiring? (December 2026),LLM,37,224,16.5,4,17,23.5
-2026-12-31,hackernews,Ask HN: Who is hiring? (December 2026),Machine learning,37,224,16.5,7,17,41.2
-2026-12-31,hackernews,Ask HN: Who is hiring? (December 2026),SQL,13,224,5.8,4,17,23.5
-2026-12-31,hackernews,Ask HN: Who is hiring? (December 2026),ETL/ELT,7,224,3.1,5,17,29.4
-2026-12-31,hackernews,Ask HN: Who is hiring? (December 2026),Snowflake,5,224,2.2,3,17,17.6
-2026-12-31,hackernews,Ask HN: Who is hiring? (December 2026),Excel,4,224,1.8,0,17,0.0
-2026-12-31,hackernews,Ask HN: Who is hiring? (December 2026),Dashboards,3,224,1.3,0,17,0.0
-2026-12-31,hackernews,Ask HN: Who is hiring? (December 2026),Kafka,3,224,1.3,1,17,5.9
-2026-12-31,hackernews,Ask HN: Who is hiring? (December 2026),Databricks,2,224,0.9,1,17,5.9
-2026-12-31,hackernews,Ask HN: Who is hiring? (December 2026),Spark,2,224,0.9,0,17,0.0
-2026-12-31,hackernews,Ask HN: Who is hiring? (December 2026),dbt,1,224,0.4,1,17,5.9
-2026-12-31,hackernews,Ask HN: Who is hiring? (December 2026),Airflow,0,224,0.0,0,17,0.0
-2026-12-31,hackernews,Ask HN: Who is hiring? (December 2026),BigQuery,0,224,0.0,0,17,0.0
-2026-12-31,hackernews,Ask HN: Who is hiring? (December 2026),Looker,0,224,0.0,0,17,0.0
-2026-12-31,hackernews,Ask HN: Who is hiring? (December 2026),Power BI,0,224,0.0,0,17,0.0
-2026-12-31,hackernews,Ask HN: Who is hiring? (December 2026),Redshift,0,224,0.0,0,17,0.0
-2026-12-31,hackernews,Ask HN: Who is hiring? (December 2026),Tableau,0,224,0.0,0,17,0.0
-2026-12-31,arbeitnow,"Arbeitnow job board (Germany/EU), latest 1177 jobs",Python,167,1177,14.2,41,90,45.6
-2026-12-31,arbeitnow,"Arbeitnow job board (Germany/EU), latest 1177 jobs",SQL,98,1177,8.3,33,90,36.7
-2026-12-31,arbeitnow,"Arbeitnow job board (Germany/EU), latest 1177 jobs",Machine learning,91,1177,7.7,28,90,31.1
-2026-12-31,arbeitnow,"Arbeitnow job board (Germany/EU), latest 1177 jobs",Excel,87,1177,7.4,11,90,12.2
-2026-12-31,arbeitnow,"Arbeitnow job board (Germany/EU), latest 1177 jobs",LLM,78,1177,6.6,14,90,15.6
-2026-12-31,arbeitnow,"Arbeitnow job board (Germany/EU), latest 1177 jobs",Dashboards,56,1177,4.8,19,90,21.1
-2026-12-31,arbeitnow,"Arbeitnow job board (Germany/EU), latest 1177 jobs",ETL/ELT,39,1177,3.3,25,90,27.8
-2026-12-31,arbeitnow,"Arbeitnow job board (Germany/EU), latest 1177 jobs",Postgres,37,1177,3.1,7,90,7.8
-2026-12-31,arbeitnow,"Arbeitnow job board (Germany/EU), latest 1177 jobs",Databricks,27,1177,2.3,14,90,15.6
-2026-12-31,arbeitnow,"Arbeitnow job board (Germany/EU), latest 1177 jobs",Snowflake,22,1177,1.9,9,90,10.0
-2026-12-31,arbeitnow,"Arbeitnow job board (Germany/EU), latest 1177 jobs",BigQuery,18,1177,1.5,15,90,16.7
-2026-12-31,arbeitnow,"Arbeitnow job board (Germany/EU), latest 1177 jobs",Power BI,18,1177,1.5,12,90,13.3
-2026-12-31,arbeitnow,"Arbeitnow job board (Germany/EU), latest 1177 jobs",Kafka,16,1177,1.4,8,90,8.9
-2026-12-31,arbeitnow,"Arbeitnow job board (Germany/EU), latest 1177 jobs",dbt,16,1177,1.4,14,90,15.6
-2026-12-31,arbeitnow,"Arbeitnow job board (Germany/EU), latest 1177 jobs",Spark,15,1177,1.3,8,90,8.9
-2026-12-31,arbeitnow,"Arbeitnow job board (Germany/EU), latest 1177 jobs",Airflow,12,1177,1.0,11,90,12.2
-2026-12-31,arbeitnow,"Arbeitnow job board (Germany/EU), latest 1177 jobs",Looker,12,1177,1.0,5,90,5.6
-2026-12-31,arbeitnow,"Arbeitnow job board (Germany/EU), latest 1177 jobs",Tableau,12,1177,1.0,1,90,1.1
-2026-12-31,arbeitnow,"Arbeitnow job board (Germany/EU), latest 1177 jobs",Redshift,1,1177,0.1,1,90,1.1
+2027-01-01,hackernews,Ask HN: Who is hiring? (December 2026),Python,58,224,25.9,7,17,41.2
+2027-01-01,hackernews,Ask HN: Who is hiring? (December 2026),Postgres,40,224,17.9,3,17,17.6
+2027-01-01,hackernews,Ask HN: Who is hiring? (December 2026),LLM,37,224,16.5,4,17,23.5
+2027-01-01,hackernews,Ask HN: Who is hiring? (December 2026),Machine learning,37,224,16.5,7,17,41.2
+2027-01-01,hackernews,Ask HN: Who is hiring? (December 2026),SQL,13,224,5.8,4,17,23.5
+2027-01-01,hackernews,Ask HN: Who is hiring? (December 2026),ETL/ELT,7,224,3.1,5,17,29.4
+2027-01-01,hackernews,Ask HN: Who is hiring? (December 2026),Snowflake,5,224,2.2,3,17,17.6
+2027-01-01,hackernews,Ask HN: Who is hiring? (December 2026),Excel,4,224,1.8,0,17,0.0
+2027-01-01,hackernews,Ask HN: Who is hiring? (December 2026),Dashboards,3,224,1.3,0,17,0.0
+2027-01-01,hackernews,Ask HN: Who is hiring? (December 2026),Kafka,3,224,1.3,1,17,5.9
+2027-01-01,hackernews,Ask HN: Who is hiring? (December 2026),Databricks,2,224,0.9,1,17,5.9
+2027-01-01,hackernews,Ask HN: Who is hiring? (December 2026),Spark,2,224,0.9,0,17,0.0
+2027-01-01,hackernews,Ask HN: Who is hiring? (December 2026),dbt,1,224,0.4,1,17,5.9
+2027-01-01,hackernews,Ask HN: Who is hiring? (December 2026),Airflow,0,224,0.0,0,17,0.0
+2027-01-01,hackernews,Ask HN: Who is hiring? (December 2026),BigQuery,0,224,0.0,0,17,0.0
+2027-01-01,hackernews,Ask HN: Who is hiring? (December 2026),Looker,0,224,0.0,0,17,0.0
+2027-01-01,hackernews,Ask HN: Who is hiring? (December 2026),Power BI,0,224,0.0,0,17,0.0
+2027-01-01,hackernews,Ask HN: Who is hiring? (December 2026),Redshift,0,224,0.0,0,17,0.0
+2027-01-01,hackernews,Ask HN: Who is hiring? (December 2026),Tableau,0,224,0.0,0,17,0.0
+2027-01-01,arbeitnow,"Arbeitnow job board (Germany/EU), latest 1155 jobs",Python,215,1155,18.6,61,107,57.0
+2027-01-01,arbeitnow,"Arbeitnow job board (Germany/EU), latest 1155 jobs",Machine learning,106,1155,9.2,40,107,37.4
+2027-01-01,arbeitnow,"Arbeitnow job board (Germany/EU), latest 1155 jobs",SQL,100,1155,8.7,33,107,30.8
+2027-01-01,arbeitnow,"Arbeitnow job board (Germany/EU), latest 1155 jobs",LLM,83,1155,7.2,20,107,18.7
+2027-01-01,arbeitnow,"Arbeitnow job board (Germany/EU), latest 1155 jobs",Excel,77,1155,6.7,12,107,11.2
+2027-01-01,arbeitnow,"Arbeitnow job board (Germany/EU), latest 1155 jobs",Dashboards,64,1155,5.5,14,107,13.1
+2027-01-01,arbeitnow,"Arbeitnow job board (Germany/EU), latest 1155 jobs",Postgres,55,1155,4.8,20,107,18.7
+2027-01-01,arbeitnow,"Arbeitnow job board (Germany/EU), latest 1155 jobs",ETL/ELT,42,1155,3.6,29,107,27.1
+2027-01-01,arbeitnow,"Arbeitnow job board (Germany/EU), latest 1155 jobs",Databricks,34,1155,2.9,24,107,22.4
+2027-01-01,arbeitnow,"Arbeitnow job board (Germany/EU), latest 1155 jobs",Snowflake,26,1155,2.3,7,107,6.5
+2027-01-01,arbeitnow,"Arbeitnow job board (Germany/EU), latest 1155 jobs",Spark,25,1155,2.2,14,107,13.1
+2027-01-01,arbeitnow,"Arbeitnow job board (Germany/EU), latest 1155 jobs",Kafka,21,1155,1.8,12,107,11.2
+2027-01-01,arbeitnow,"Arbeitnow job board (Germany/EU), latest 1155 jobs",Power BI,18,1155,1.6,9,107,8.4
+2027-01-01,arbeitnow,"Arbeitnow job board (Germany/EU), latest 1155 jobs",Tableau,15,1155,1.3,7,107,6.5
+2027-01-01,arbeitnow,"Arbeitnow job board (Germany/EU), latest 1155 jobs",BigQuery,13,1155,1.1,8,107,7.5
+2027-01-01,arbeitnow,"Arbeitnow job board (Germany/EU), latest 1155 jobs",Airflow,12,1155,1.0,11,107,10.3
+2027-01-01,arbeitnow,"Arbeitnow job board (Germany/EU), latest 1155 jobs",dbt,11,1155,1.0,9,107,8.4
+2027-01-01,arbeitnow,"Arbeitnow job board (Germany/EU), latest 1155 jobs",Looker,10,1155,0.9,3,107,2.8
+2027-01-01,arbeitnow,"Arbeitnow job board (Germany/EU), latest 1155 jobs",Redshift,4,1155,0.3,4,107,3.7
