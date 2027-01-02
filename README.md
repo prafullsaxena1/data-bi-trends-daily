@@ -7,20 +7,20 @@ By **Prafull Saxena** · [Live site](https://prafullsaxena1.github.io/data-bi-tr
 ## Today
 
 <!-- TOP10:START -->
-**Top 10 on 2027-01-01**
+**Top 10 on 2027-01-02**
 
 | # | Trend | Source | Score |
 |---|---|---|---|
-| 1 | [contrastdata/lakeserve - Ultrafast, realtime SQL engine for Apache Iceberg. Faster than ClickHouse, DuckDB and Snow](https://github.com/contrastdata/lakeserve) | github | 0.8146 |
-| 2 | [How Postgres Gets Developed](https://www.snowflake.com/en/blog/engineering/how-postgres-actually-gets-built/) | hackernews | 0.8 |
-| 3 | [I Optimized My Database. Then PostgreSQL Made Me Ask Better Questions.](https://dev.to/sneha_kumari/i-optimized-my-database-then-postgresql-made-me-ask-better-questions-10pd) | devto | 0.7537 |
-| 4 | [DamienDrash/ferris-idea - Open-source IDE written in Rust with a built-in SQL client and an MCP server for AI coding](https://github.com/DamienDrash/ferris-idea) | github | 0.6959 |
-| 5 | [Healthcare-AI-Guy/openpipe-health-data-pipeline - Open-source US healthcare data infrastructure. Build 108 DuckDB tables from CMS and other](https://github.com/Healthcare-AI-Guy/openpipe-health-data-pipeline) | github | 0.6853 |
-| 6 | [LALUARIFTA/dashboard-vitalix-health-record - Vitalix — health dashboard template built with vanilla JavaScript, Tailwind CSS and Chart.](https://github.com/LALUARIFTA/dashboard-vitalix-health-record) | github | 0.6833 |
-| 7 | [stackblitz/query-new - query: open source analytics agent](https://github.com/stackblitz/query-new) | github | 0.6762 |
-| 8 | [My SQL Query Took 121ms. Why Did Node.js Take 1,465ms?](https://dev.to/taqui/my-sql-query-took-121ms-why-did-nodejs-take-1465ms-23l9) | devto | 0.6762 |
-| 9 | [Mass and Energy in Quantum Physics](https://dev.to/qp/mass-and-energy-in-quantum-physics-57ii) | devto | 0.6235 |
-| 10 | [They Say Half the Work of Reporting Is Writing SQL? Then This Is the Productivity Tool](https://dev.to/esproc_spl/they-say-half-the-work-of-reporting-is-writing-sql-then-this-is-the-productivity-tool-3898) | devto | 0.4757 |
+| 1 | [Lisp Interpreter in SQL (2025)](https://explainextended.com/2025/12/31/happy-new-year-17/) | hackernews | 1.0 |
+| 2 | [contrastdata/lakeserve - Ultrafast, realtime SQL engine for Apache Iceberg. Faster than ClickHouse, DuckDB and Snow](https://github.com/contrastdata/lakeserve) | github | 0.9397 |
+| 3 | [DamienDrash/ferris-idea - Open-source IDE written in Rust with a built-in SQL client and an MCP server for AI coding](https://github.com/DamienDrash/ferris-idea) | github | 0.8147 |
+| 4 | [stackblitz/query-new - query: open source analytics agent](https://github.com/stackblitz/query-new) | github | 0.7905 |
+| 5 | [duskly-jpg/data-agent - 业务 DataAgent：自然语言问数 → 自动出 SQL 和结论；四道闸+三裁判把 LLM 幻觉治理做实（ODS→ADS 分层 + 10 指标口径收口，零凭证可跑）](https://github.com/duskly-jpg/data-agent) | github | 0.7856 |
+| 6 | [GeeseLabs/goosedb - GooseDB by GeeseLabs — Analytical SQL engine in Rust with native .goose columnar format an](https://github.com/GeeseLabs/goosedb) | github | 0.7772 |
+| 7 | [My SQL Query Took 121ms. Why Did Node.js Take 1,465ms?](https://dev.to/taqui/my-sql-query-took-121ms-why-did-nodejs-take-1465ms-23l9) | devto | 0.7428 |
+| 8 | [I overstated what my agent's rejected model showed](https://dev.to/mzee04/i-overstated-what-my-agents-rejected-model-showed-2pm0) | devto | 0.6988 |
+| 9 | [I Optimized My Database. Then PostgreSQL Made Me Ask Better Questions.](https://dev.to/sneha_kumari/i-optimized-my-database-then-postgresql-made-me-ask-better-questions-10pd) | devto | 0.6918 |
+| 10 | [Mass and Energy in Quantum Physics](https://dev.to/qp/mass-and-energy-in-quantum-physics-57ii) | devto | 0.587 |
 <!-- TOP10:END -->
 
 ## How the ranking works

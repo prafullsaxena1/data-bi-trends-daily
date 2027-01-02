@@ -1,8 +1,8 @@
-Data & BI trends for 2027-01-01: what practitioners are reading and building today.
+Data & BI trends for 2027-01-02: what practitioners are reading and building today.
 
-1. contrastdata/lakeserve - Ultrafast, realtime SQL engine for Apache Iceberg. Faster than ClickHouse, DuckDB and (github)
-2. How Postgres Gets Developed (hackernews)
-3. I Optimized My Database. Then PostgreSQL Made Me Ask Better Questions. (devto)
+1. Lisp Interpreter in SQL (2025) (hackernews)
+2. contrastdata/lakeserve - Ultrafast, realtime SQL engine for Apache Iceberg. Faster than ClickHouse, DuckDB and (github)
+3. DamienDrash/ferris-idea - Open-source IDE written in Rust with a built-in SQL client and an MCP server for AI  (github)
 
 Full top 10, refreshed every morning from public sources (GitHub, Hacker News, DEV Community):
 https://prafullsaxena1.github.io/data-bi-trends-daily/

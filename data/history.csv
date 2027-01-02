@@ -158,3 +158,13 @@ date,rank,title,source,url,score,points,momentum,topic
 2027-01-01,8,"My SQL Query Took 121ms. Why Did Node.js Take 1,465ms?",devto,https://dev.to/taqui/my-sql-query-took-121ms-why-did-nodejs-take-1465ms-23l9,0.6762,23,5.984,sql
 2027-01-01,9,Mass and Energy in Quantum Physics,devto,https://dev.to/qp/mass-and-energy-in-quantum-physics-57ii,0.6235,30,5.461,
 2027-01-01,10,They Say Half the Work of Reporting Is Writing SQL? Then This Is the Productivity Tool,devto,https://dev.to/esproc_spl/they-say-half-the-work-of-reporting-is-writing-sql-then-this-is-the-productivity-tool-3898,0.4757,7,8.309,sql
+2027-01-02,1,Lisp Interpreter in SQL (2025),hackernews,https://explainextended.com/2025/12/31/happy-new-year-17/,1.0,64,21.964,sql
+2027-01-02,2,"contrastdata/lakeserve - Ultrafast, realtime SQL engine for Apache Iceberg. Faster than ClickHouse, DuckDB and Snow",github,https://github.com/contrastdata/lakeserve,0.9397,177,5.925,sql
+2027-01-02,3,DamienDrash/ferris-idea - Open-source IDE written in Rust with a built-in SQL client and an MCP server for AI coding,github,https://github.com/DamienDrash/ferris-idea,0.8147,153,3.299,sql
+2027-01-02,4,stackblitz/query-new - query: open source analytics agent,github,https://github.com/stackblitz/query-new,0.7905,90,4.22,sql
+2027-01-02,5,duskly-jpg/data-agent - 业务 DataAgent：自然语言问数 → 自动出 SQL 和结论；四道闸+三裁判把 LLM 幻觉治理做实（ODS→ADS 分层 + 10 指标口径收口，零凭证可跑）,github,https://github.com/duskly-jpg/data-agent,0.7856,143,2.782,sql
+2027-01-02,6,GeeseLabs/goosedb - GooseDB by GeeseLabs — Analytical SQL engine in Rust with native .goose columnar format an,github,https://github.com/GeeseLabs/goosedb,0.7772,116,3.175,sql
+2027-01-02,7,"My SQL Query Took 121ms. Why Did Node.js Take 1,465ms?",devto,https://dev.to/taqui/my-sql-query-took-121ms-why-did-nodejs-take-1465ms-23l9,0.7428,24,4.957,sql
+2027-01-02,8,I overstated what my agent's rejected model showed,devto,https://dev.to/mzee04/i-overstated-what-my-agents-rejected-model-showed-2pm0,0.6988,8,13.381,sql
+2027-01-02,9,I Optimized My Database. Then PostgreSQL Made Me Ask Better Questions.,devto,https://dev.to/sneha_kumari/i-optimized-my-database-then-postgresql-made-me-ask-better-questions-10pd,0.6918,16,6.723,sql
+2027-01-02,10,Mass and Energy in Quantum Physics,devto,https://dev.to/qp/mass-and-energy-in-quantum-physics-57ii,0.587,30,4.621,
