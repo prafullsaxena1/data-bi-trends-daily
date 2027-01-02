@@ -1,7 +1,7 @@
 Starting upload for file skills_history.csv
-  0%|          | 0.00/54.7k [00:00<?, ?B/s]100%|██████████| 54.7k/54.7k [00:00<00:00, 203kB/s]
-Upload successful: skills_history.csv (55KB)
+  0%|          | 0.00/58.3k [00:00<?, ?B/s]100%|██████████| 58.3k/58.3k [00:00<00:00, 95.7kB/s]
+Upload successful: skills_history.csv (58KB)
 Starting upload for file skills_latest.csv
-  0%|          | 0.00/3.77k [00:00<?, ?B/s]100%|██████████| 3.77k/3.77k [00:00<00:00, 13.4kB/s]
+  0%|          | 0.00/3.76k [00:00<?, ?B/s]100%|██████████| 3.76k/3.76k [00:00<00:00, 5.76kB/s]
 Upload successful: skills_latest.csv (4KB)
 Dataset version is being created. Please check progress at https://www.kaggle.com/datasets/prafullsdata/data-bi-skills-demand
